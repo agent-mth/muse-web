@@ -32,3 +32,15 @@ error, never a false verdict.
 
 Note: `index.html` is the site source; the film itself is served from
 Vercel in parts and is not stored in this repository.
+
+## GitHub Action
+
+`bd198-watchtower.yml` in this folder is a ready GitHub Actions workflow:
+manual runs from the Actions tab (with optional ASN input), plus a check
+every 6 hours that fails — and notifies the repo owner — on a
+warning/critical routing drop, saving evidence as an artifact.
+
+It must live at `.github/workflows/bd198-watchtower.yml` to run. The
+Muse GitHub App does not have workflows permission, so the repo owner
+needs to add it there once (copy this file, or use the prefilled link M
+provided in chat).

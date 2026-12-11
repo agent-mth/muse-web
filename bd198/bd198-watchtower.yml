@@ -1,0 +1,65 @@
+name: bd198 Watchtower
+
+# Checks Bangladesh's routing visibility against RIPE NCC RIPEstat.
+# Runs manually (Actions tab -> Run workflow) and every 6 hours.
+# The job FAILS on a warning/critical drop, so GitHub notifies the owner.
+
+on:
+  workflow_dispatch:
+    inputs:
+      asn:
+        description: "Optional ASN to also look up (e.g. AS24389)"
+        required: false
+        type: string
+  schedule:
+    - cron: "17 */6 * * *"
+
+permissions:
+  contents: read
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Latest Bangladesh routing snapshot
+        run: |
+          python3 bd198/watchtower.py now | tee snapshot.txt
+          {
+            echo "## bd198 Watchtower"
+            echo '```'
+            cat snapshot.txt
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: ASN lookup (manual runs only)
+        if: ${{ inputs.asn != '' }}
+        run: python3 bd198/watchtower.py asn "${{ inputs.asn }}"
+
+      - name: Check against baseline (fails on warning/critical)
+        id: check
+        run: |
+          set +e
+          python3 bd198/watchtower.py check | tee check.txt
+          code=${PIPESTATUS[0]}
+          {
+            echo "### Verdict"
+            echo '```'
+            cat check.txt
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+          exit $code
+
+      - name: Save evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: bd198-evidence-${{ github.run_id }}
+          path: |
+            data/
+            snapshot.txt
+            check.txt
+          if-no-files-found: ignore
+          retention-days: 30
