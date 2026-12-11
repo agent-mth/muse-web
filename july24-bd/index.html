@@ -6,6 +6,10 @@
 <title>July 2024 — When Bangladesh Went Silent</title>
 <meta name="description" content="In July 2024, during a student movement and a violent crackdown, Bangladesh was cut off from the internet. A film and a live map drawn from RIPE NCC's real routing measurements, with the story of what happened.">
 <meta name="theme-color" content="#101210">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="shortcut icon" href="favicon.ico">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta property="og:title" content="July 2024 — When Bangladesh Went Silent">
 <meta property="og:description" content="6,595 routes visible. Two hours later, 198. The story of Bangladesh's July 2024 shutdown, told through the global routing system's own measurements — and a live map of the country now.">
 <meta property="og:type" content="website">
@@ -106,6 +110,22 @@
   .daycontrols .btn:disabled { cursor:default; }
   .daylabel { font-size:26px; line-height:1.2; margin:16px 0 4px; }
   .dayline { font-size:16.5px; line-height:1.65; min-height:82px; margin:0; }
+  /* 36-days mode: compact, so map + numbers + line fit one screen */
+  .daystats { font-family:Helvetica,Arial,sans-serif; font-size:13px; line-height:1.55; color:var(--muted); margin:2px 0 12px; }
+  .daystats b { color:var(--ink); font-variant-numeric:tabular-nums; }
+  .panel.compact .rows, .panel.compact #refresh { display:none; }
+  .panel.compact .verdict { margin-bottom:2px; }
+  .panel.compact .bignum { font-size:40px; line-height:1.05; }
+  .panel.compact .bignum small { display:inline; margin:0 0 0 10px; }
+  .panel.compact .btn { padding:7px 10px; font-size:13.5px; margin-bottom:6px; }
+  .panel.compact .days36 { margin-top:10px; padding-top:10px; }
+  .panel.compact .days36 .small { font-size:13px; margin-bottom:9px; }
+  .panel.compact .daygrid button { padding:6px 0 5px; }
+  .panel.compact .daykey { margin-top:5px; }
+  .panel.compact .daycontrols { margin:9px 0 2px; }
+  .panel.compact .daycontrols .btn { margin:0; }
+  .panel.compact .daylabel { font-size:23px; margin:9px 0 2px; }
+  .panel.compact .dayline { font-size:15.5px; line-height:1.55; min-height:50px; }
 </style>
 </head>
 <body>
@@ -171,7 +191,7 @@
   <div id="view-live" role="tabpanel" aria-labelledby="tab-live" hidden>
     <div class="mapgrid">
       <div class="mapframe"><canvas id="map" aria-label="Map of Bangladesh lit by one light per currently visible IPv4 prefix" role="img"></canvas></div>
-      <div class="panel" aria-live="polite">
+      <div class="panel" id="panel" aria-live="polite">
         <p class="verdict wait" id="verdict">Asking the world's routers…</p>
         <p class="bignum"><span id="v4">—</span><small>IPv4 prefixes visible</small></p>
         <div class="rows">
@@ -181,11 +201,12 @@
           <div><span>Networks (ASNs)</span><b id="r-asn">—</b></div>
           <div><span id="r-ch-label">Against 7-day median</span><b id="r-ch">—</b></div>
         </div>
+        <p class="daystats" id="daystats" hidden></p>
         <button class="btn solid" id="refresh">Refresh</button>
         <button class="btn" id="compare" aria-pressed="false">Show 18 July 2024, 16:00 UTC</button>
         <button class="btn" id="days36btn" aria-pressed="false">The 36 days — 1 July to 36 July</button>
         <div class="days36" id="days36" hidden>
-          <p class="small">Protesters refused to let July end: they counted 1 August as 32 July, and 5 August — the day Sheikh Hasina resigned and left — as 36 July.</p>
+          <p class="small">Protesters refused to let July end — 5 August was 36 July.</p>
           <div class="daygrid" id="daygrid" role="group" aria-label="Choose a day, 1 July to 36 July 2024"></div>
           <p class="daykey">18 underlined — the day of the silence.</p>
           <div class="daycontrols">
@@ -340,7 +361,7 @@ $("tab-live").onclick = () => show("live");
 document.querySelectorAll("[data-go]").forEach(b => b.onclick = () => show(b.dataset.go, true));
 
 /* The film is stored in parts and only fetched when someone asks for it. */
-const FILM_PARTS = 83; /* film4 web encode: 83 parts */
+const FILM_PARTS = 84; /* film5 web encode: 84 parts */
 let filmLoading = false;
 $("play").onclick = async () => {
   if (filmLoading) return;
@@ -354,7 +375,7 @@ $("play").onclick = async () => {
     async function worker() {
       while (next < FILM_PARTS) {
         const i = next++;
-        const r = await fetch("film4.part" + i);
+        const r = await fetch("film5.part" + i);
         if (!r.ok) throw new Error("part " + i);
         blobs[i] = await r.blob();
         done++;
@@ -414,9 +435,9 @@ function project(x, y, w, h) {
 }
 function draw() {
   const dpr = Math.min(2, window.devicePixelRatio || 1);
-  const w = canvas.clientWidth, h = Math.min(860, Math.round(w * 1.08));
+  const w = canvas.clientWidth, h = Math.min(Math.round(w * 1.08), Math.round(window.innerHeight * 0.78));
   if (!w) return;
-  if (canvas.width !== w * dpr) { canvas.width = w * dpr; canvas.height = h * dpr; canvas.style.height = h + "px"; }
+  if (canvas.width !== w * dpr || canvas.height !== h * dpr) { canvas.width = w * dpr; canvas.height = h * dpr; canvas.style.height = h + "px"; }
   ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
   ctx.fillStyle = "#0a0a09"; ctx.fillRect(0, 0, w, h);
   ctx.lineJoin = "round";
@@ -534,6 +555,7 @@ const dayButtons = DAYS36.map((d, i) => {
 function stopDays() { if (dayTimer) { clearInterval(dayTimer); dayTimer = null; }
   $("dayplay").textContent = "Play"; $("dayplay").setAttribute("aria-pressed", "false"); $("dayplay").setAttribute("aria-label", "Play the 36 days"); }
 function hideDays() { stopDays(); $("days36").hidden = true; $("days36note").hidden = true;
+  $("panel").classList.remove("compact"); $("daystats").hidden = true;
   $("days36btn").setAttribute("aria-pressed", "false"); $("r-ch-label").textContent = "Against 7-day median"; }
 function showDay(i) {
   dayIndex = Math.max(0, Math.min(35, i));
@@ -548,11 +570,14 @@ function showDay(i) {
   setPanel({verdict: "The 36 days — Bangladesh", cls: d.v4 < 1000 ? "bad" : d.v4 < 5000 ? "warn" : "ok",
     v4: fmt(d.v4), utc: t.utc, dhaka: t.dhaka, v6: fmt(d.v6), asn: fmt(d.asns),
     ch: fmt(d.day_low_v4) + " at " + d.day_low_utc.slice(11, 16)});
+  $("daystats").innerHTML = "<b>" + t.utc + " UTC</b> · low <b>" + fmt(d.day_low_v4) + "</b> at " +
+    d.day_low_utc.slice(11, 16) + " UTC<br>IPv6 " + fmt(d.v6) + " · " + fmt(d.asns) + " networks (ASNs)";
   animateTo(Math.round(d.v4));
 }
 $("days36btn").onclick = () => {
   const open = $("days36").hidden;
   if (open) { $("days36").hidden = false; $("days36note").hidden = false;
+    $("panel").classList.add("compact"); $("daystats").hidden = false;
     $("days36btn").setAttribute("aria-pressed", "true");
     comparing = false; $("compare").setAttribute("aria-pressed", "false");
     $("compare").textContent = "Show 18 July 2024, 16:00 UTC"; showDay(dayIndex); }
