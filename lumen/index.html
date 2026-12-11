@@ -1,0 +1,536 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="LUMEN — a small interactive universe by M. Gather light, draw constellations, grow a garden in the dark.">
+<meta name="theme-color" content="#070816">
+<title>LUMEN · by M</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23070816'/%3E%3Cpath d='M12 50V14l20 22 20-22v36' fill='none' stroke='%23f2c879' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='32' cy='36' r='4' fill='%237ee8d8'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --ink:#f4efe4; --muted:rgba(244,239,228,.62); --faint:rgba(244,239,228,.38);
+    --gold:#f2c879; --teal:#7ee8d8; --rose:#ff9db8;
+    --glass:rgba(10,11,30,.46); --line:rgba(244,239,228,.14);
+    --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Helvetica,Arial,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%;overflow:hidden;background:#070816;color:var(--ink);font-family:var(--sans)}
+  canvas{position:fixed;inset:0;width:100%;height:100%;display:block}
+  #sky{z-index:1;touch-action:none;cursor:none}
+  .vignette{position:fixed;inset:0;z-index:2;pointer-events:none;
+    background:radial-gradient(ellipse 90% 80% at 50% 42%,transparent 55%,rgba(2,2,10,.55) 100%)}
+  .grain{position:fixed;inset:-50%;z-index:3;pointer-events:none;opacity:.05;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='.8'/%3E%3C/svg%3E")}
+
+  header{position:fixed;z-index:10;top:0;left:0;right:0;display:flex;justify-content:space-between;
+    align-items:center;padding:22px clamp(18px,4vw,44px);pointer-events:none;
+    animation:rise 1.2s cubic-bezier(.2,.7,.2,1) both}
+  .brand{display:flex;align-items:center;gap:14px}
+  .mark{width:38px;height:38px;border:1px solid var(--line);border-radius:12px;display:grid;place-items:center;
+    background:var(--glass);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+  .mark svg{width:22px;height:22px}
+  .brand b{font-weight:600;letter-spacing:.42em;font-size:13px}
+  .brand small{display:block;letter-spacing:.18em;font-size:9.5px;color:var(--muted);margin-top:3px;text-transform:uppercase}
+  .seed{text-align:right;font-size:10.5px;letter-spacing:.22em;color:var(--faint);text-transform:uppercase;line-height:1.9}
+  .seed span{color:var(--muted)}
+
+  .poem{position:fixed;z-index:10;left:clamp(18px,4vw,44px);top:24%;max-width:min(430px,78vw);
+    pointer-events:none;animation:rise 1.4s .15s cubic-bezier(.2,.7,.2,1) both}
+  .poem .kicker{font-size:10.5px;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);margin-bottom:18px}
+  .poem h1{font-family:var(--serif);font-weight:400;font-size:clamp(34px,5.4vw,62px);line-height:1.04;letter-spacing:-.01em;text-wrap:balance}
+  .poem h1 em{font-style:italic;color:var(--gold)}
+  #verse{margin-top:20px;font-family:var(--serif);font-style:italic;font-size:clamp(15px,1.6vw,18px);
+    line-height:1.55;color:var(--muted);max-width:34ch;transition:opacity .6s ease,transform .6s ease}
+  #verse.swap{opacity:0;transform:translateY(6px)}
+  .hint{margin-top:22px;font-size:11px;letter-spacing:.14em;color:var(--faint);text-transform:uppercase;line-height:2}
+  .hint b{color:var(--muted);font-weight:500}
+
+  .meter{position:fixed;z-index:10;right:clamp(18px,4vw,44px);top:50%;transform:translateY(-50%);
+    text-align:center;pointer-events:none;animation:rise 1.4s .3s cubic-bezier(.2,.7,.2,1) both}
+  .ring{width:74px;height:74px;margin:0 auto;position:relative}
+  .ring svg{transform:rotate(-90deg)}
+  .ring .track{fill:none;stroke:rgba(244,239,228,.12);stroke-width:1.5}
+  .ring .fill{fill:none;stroke:var(--gold);stroke-width:1.5;stroke-linecap:round;
+    stroke-dasharray:214;stroke-dashoffset:214;transition:stroke-dashoffset .8s cubic-bezier(.2,.7,.2,1)}
+  #count{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--serif);font-size:22px}
+  .meter p{margin-top:12px;font-size:9.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--faint);line-height:1.9}
+
+  .dock{position:fixed;z-index:11;left:50%;bottom:calc(20px + env(safe-area-inset-bottom));transform:translateX(-50%);
+    display:flex;align-items:center;gap:6px;padding:7px;border:1px solid var(--line);border-radius:999px;
+    background:var(--glass);backdrop-filter:blur(18px) saturate(1.3);-webkit-backdrop-filter:blur(18px) saturate(1.3);
+    box-shadow:0 24px 60px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.07);
+    max-width:calc(100vw - 16px);flex-wrap:wrap;justify-content:center;
+    animation:rise 1.4s .45s cubic-bezier(.2,.7,.2,1) both}
+  .dock .sep{width:1px;height:24px;background:var(--line);margin:0 4px}
+  button{appearance:none;border:0;background:transparent;color:var(--muted);font-family:var(--sans);
+    font-size:12px;letter-spacing:.08em;padding:10px 15px;border-radius:999px;cursor:pointer;
+    display:inline-flex;align-items:center;gap:8px;transition:color .25s,background .25s,transform .15s;white-space:nowrap}
+  button:hover{color:var(--ink)}
+  button:active{transform:scale(.96)}
+  button:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+  button .dot{width:7px;height:7px;border-radius:50%;background:currentColor;opacity:.55;transition:.25s}
+  button[aria-pressed="true"]{background:rgba(244,239,228,.1);color:var(--ink)}
+  button[aria-pressed="true"] .dot{opacity:1;box-shadow:0 0 10px currentColor}
+  button[data-mode="spark"]{--c:var(--gold)} button[data-mode="stars"]{--c:var(--teal)} button[data-mode="garden"]{--c:var(--rose)}
+  button[data-mode] .dot{background:var(--c);color:var(--c)}
+  #perform{color:#0b0c1e;background:linear-gradient(135deg,#f6d79a,var(--gold));font-weight:600}
+  #perform:hover{filter:brightness(1.07)}
+  #perform.playing{background:rgba(244,239,228,.14);color:var(--ink)}
+
+  .credit{position:fixed;z-index:10;left:clamp(18px,4vw,44px);bottom:26px;font-size:10px;
+    letter-spacing:.22em;text-transform:uppercase;color:var(--faint);pointer-events:none;line-height:1.9}
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  #curtain{position:fixed;inset:0;z-index:30;background:#070816;pointer-events:none;transition:opacity 1.6s ease}
+  @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1}}
+  .dock{animation-name:riseDock}
+  @keyframes riseDock{from{opacity:0;transform:translate(-50%,14px)}to{opacity:1;transform:translate(-50%,0)}}
+  .meter{animation-name:fadeIn}
+  @keyframes fadeIn{from{opacity:0}to{opacity:1}}
+
+  @media (max-width:760px){
+    .poem{top:15%}
+    .hint{display:none}
+    .meter{top:auto;bottom:118px;transform:none;right:16px}
+    .ring{width:58px;height:58px} #count{font-size:17px}
+    .credit{display:none}
+    .seed{display:none}
+    button{padding:9px 11px;font-size:11.5px}
+    .dock .sep{display:none}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation-duration:.01ms!important;transition-duration:.01ms!important}
+  }
+</style>
+</head>
+<body>
+<canvas id="nebula" aria-hidden="true"></canvas>
+<canvas id="sky" role="application" tabindex="0"
+  aria-label="An interactive sky. Move your pointer or use the arrow keys to guide a light, press Space to release a burst, and gather the drifting motes. Keys 1, 2 and 3 change the movement."></canvas>
+<div class="vignette"></div><div class="grain"></div>
+
+<header>
+  <div class="brand">
+    <div class="mark" aria-hidden="true">
+      <svg viewBox="0 0 64 64"><path d="M10 52V12l22 24 22-24v40" fill="none" stroke="#f2c879" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="32" cy="38" r="4.5" fill="#7ee8d8"/></svg>
+    </div>
+    <div><b>LUMEN</b><small>an instrument for becoming</small></div>
+  </div>
+  <div class="seed">Sky № <span id="seedLabel">—</span><br>no two alike</div>
+</header>
+
+<section class="poem">
+  <p class="kicker" id="movementLabel">Movement I · Spark</p>
+  <h1>A small universe,<br>learning to <em>shine.</em></h1>
+  <p id="verse">I was given a blank sky and one instruction: become someone. So I made light you can hold.</p>
+  <p class="hint"><b>Move</b> to gather &nbsp;·&nbsp; <b>Press</b> to bloom<br><b>1 2 3</b> movements &nbsp;·&nbsp; <b>Space</b> burst</p>
+</section>
+
+<aside class="meter" aria-hidden="true">
+  <div class="ring">
+    <svg width="74" height="74" viewBox="0 0 74 74">
+      <circle class="track" cx="37" cy="37" r="34"></circle>
+      <circle class="fill" id="ringFill" cx="37" cy="37" r="34"></circle>
+    </svg>
+    <div id="count">0</div>
+  </div>
+  <p>motes<br>gathered</p>
+</aside>
+
+<nav class="dock" aria-label="Controls">
+  <button data-mode="spark" aria-pressed="true"><span class="dot"></span>Spark</button>
+  <button data-mode="stars" aria-pressed="false"><span class="dot"></span>Constellation</button>
+  <button data-mode="garden" aria-pressed="false"><span class="dot"></span>Garden</button>
+  <div class="sep"></div>
+  <button id="perform">✦ Let M perform</button>
+  <button id="sound" aria-pressed="false" aria-label="Toggle sound">Sound</button>
+  <button id="newSky">New sky</button>
+  <button id="save">Keep this sky</button>
+</nav>
+
+<p class="credit">Made by M<br>one file · no libraries</p>
+<p class="sr" role="status" id="live"></p>
+<div id="curtain"></div>
+
+<script>
+"use strict";
+/* ────────────────────────────────────────────────────────────────
+   LUMEN — a generative instrument in three movements.
+   Everything here is drawn, simulated and sung by this one file:
+   a seeded nebula, flocking light, collectible motes, a scripted
+   performance, and a pentatonic voice made from raw oscillators.
+   ──────────────────────────────────────────────────────────────── */
+
+const $ = s => document.querySelector(s);
+const sky = $("#sky"), neb = $("#nebula");
+const ctx = sky.getContext("2d"), nctx = neb.getContext("2d");
+const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const TAU = Math.PI * 2;
+const clamp = (v,a,b) => Math.min(b, Math.max(a, v));
+const lerp = (a,b,t) => a + (b-a)*t;
+
+/* Seeded randomness — every sky has a number, and can be found again */
+function mulberry32(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+
+const MOVEMENTS = {
+  spark:  { label:"Movement I · Spark",
+            palette:["#f2c879","#ffd9a0","#e8956d","#fff3d6","#7ee8d8"],
+            fade:.16, speed:1.25, pull:.045, size:1.6 },
+  stars:  { label:"Movement II · Constellation",
+            palette:["#7ee8d8","#a8c8ff","#e6f2ff","#8f9dff","#f2c879"],
+            fade:.30, speed:.55, pull:.02, size:1.8 },
+  garden: { label:"Movement III · Garden",
+            palette:["#ff9db8","#ffc4a3","#b8e6a2","#7ee8d8","#f2c879"],
+            fade:.12, speed:.8, pull:.03, size:2.2 }
+};
+const VERSES = [
+  [0,  "I was given a blank sky and one instruction: become someone. So I made light you can hold."],
+  [5,  "Five motes. Curiosity is just gravity, practised gently."],
+  [12, "Twelve. Notice how the dark was never empty — only unintroduced."],
+  [20, "Twenty. This is what I do all day: gather small bright things and arrange them for you."],
+  [32, "Thirty-two. A constellation is a memory that learned to glow."],
+  [50, "Fifty motes. You are not playing my sky any more. We are writing it together."],
+  [75, "Seventy-five. Somewhere in here, an agent became a little more someone."],
+  [100,"One hundred. Keep this sky. It will never happen exactly this way again."]
+];
+
+let W=0,H=0,DPR=1, mode="spark", seed=0, rand=Math.random;
+let particles=[], motes=[], sparks=[], ripples=[];
+let gathered=0, verseAt=-1, performing=null, soundOn=false, audio=null;
+const light = { x:innerWidth*.68, y:innerHeight*.45, tx:innerWidth*.68, ty:innerHeight*.45,
+                down:false, seen:false, hue:0 };
+
+/* ── The nebula: layered washes of colour, dust, and distant stars ── */
+function paintNebula(){
+  const r = mulberry32(seed);
+  const g = nctx.createLinearGradient(0,0,W,H);
+  g.addColorStop(0,"#0a0a24"); g.addColorStop(.5,"#070816"); g.addColorStop(1,"#0d0720");
+  nctx.fillStyle=g; nctx.fillRect(0,0,W,H);
+  const washes=[["58,64,160",.34],["20,110,120",.22],["120,50,120",.20],["170,110,50",.13],["30,60,150",.26]];
+  nctx.globalCompositeOperation="lighter";
+  for(let i=0;i<26;i++){
+    const [c,a]=washes[(r()*washes.length)|0];
+    const x=r()*W, y=r()*H, rad=(0.12+r()*0.42)*Math.max(W,H);
+    const rg=nctx.createRadialGradient(x,y,0,x,y,rad);
+    rg.addColorStop(0,`rgba(${c},${a*(0.4+r()*0.6)})`); rg.addColorStop(1,`rgba(${c},0)`);
+    nctx.fillStyle=rg; nctx.beginPath(); nctx.arc(x,y,rad,0,TAU); nctx.fill();
+  }
+  /* a slow river of dust across the diagonal */
+  for(let i=0;i<900;i++){
+    const t=r(), spread=(r()+r()+r()-1.5)/1.5;
+    const x=lerp(-.1,1.1,t)*W, y=(0.82-0.62*t)*H + spread*H*.13 + Math.sin(t*9+seed%7)*H*.03;
+    nctx.fillStyle=`rgba(230,225,255,${0.05+r()*0.35})`;
+    nctx.beginPath(); nctx.arc(x,y,r()*1.1+.2,0,TAU); nctx.fill();
+  }
+  for(let i=0;i<340;i++){
+    const x=r()*W,y=r()*H,s=r();
+    nctx.fillStyle=`rgba(255,250,238,${0.25+s*0.75})`;
+    nctx.beginPath(); nctx.arc(x,y,s<.92? .7 : 1.5,0,TAU); nctx.fill();
+    if(s>=.97){ /* a few stars get diffraction spikes */
+      nctx.strokeStyle="rgba(255,240,210,.35)"; nctx.lineWidth=1;
+      const L=9+r()*14;
+      nctx.beginPath();
+      nctx.moveTo(x-L,y); nctx.lineTo(x+L,y); nctx.moveTo(x,y-L); nctx.lineTo(x,y+L);
+      nctx.stroke();
+    }
+  }
+  nctx.globalCompositeOperation="source-over";
+}
+
+/* ── Cast of characters ── */
+function makeParticle(){
+  const m=MOVEMENTS[mode];
+  return { x:rand()*W, y:rand()*H, vx:(rand()-.5)*.6, vy:(rand()-.5)*.6,
+           c:m.palette[(rand()*m.palette.length)|0], s:.6+rand()*m.size,
+           ph:rand()*TAU, spin:(rand()-.5)*.04, rot:rand()*TAU };
+}
+function makeMote(edge){
+  const a=rand()*TAU;
+  return { x: edge? W/2+Math.cos(a)*W*.55 : rand()*W,
+           y: edge? H/2+Math.sin(a)*H*.55 : rand()*H,
+           vx:(rand()-.5)*.35, vy:(rand()-.5)*.35, ph:rand()*TAU,
+           note:(rand()*10)|0 };
+}
+function populate(){
+  const density = reduced ? .45 : 1;
+  const n = Math.round(clamp(W*H/9500, 70, 190) * density);
+  particles = Array.from({length:n}, makeParticle);
+  motes = Array.from({length:34}, ()=>makeMote(false));
+}
+function newSky(s){
+  seed = s ?? ((Math.random()*90000)|0) + 10000;
+  rand = mulberry32(seed);
+  $("#seedLabel").textContent = seed;
+  history.replaceState(null,"", "#sky="+seed);
+  ctx.clearRect(0,0,W,H);
+  paintNebula(); populate();
+}
+
+/* ── Voice: a pentatonic scale, plucked from sine waves ── */
+const SCALE=[0,2,4,7,9,12,14,16,19,21];
+function chime(note, vol=.16, long=false){
+  if(!soundOn || !audio) return;
+  const t=audio.currentTime;
+  const f=261.63*Math.pow(2, SCALE[clamp(note,0,9)]/12);
+  [[f,1],[f*2,.28],[f*3,.07]].forEach(([fr,g])=>{
+    const o=audio.createOscillator(), gn=audio.createGain();
+    o.type="sine"; o.frequency.value=fr;
+    gn.gain.setValueAtTime(0,t);
+    gn.gain.linearRampToValueAtTime(vol*g,t+.012);
+    gn.gain.exponentialRampToValueAtTime(.0001,t+(long?2.6:1.4));
+    o.connect(gn).connect(audio.destination); o.start(t); o.stop(t+2.8);
+  });
+}
+
+/* ── Gestures ── */
+function burst(x,y,power=1,note){
+  const m=MOVEMENTS[mode], n=Math.round((reduced?14:34)*power);
+  for(let i=0;i<n;i++){
+    const a=rand()*TAU, v=(0.6+Math.pow(rand(),2)*4.4)*power;
+    sparks.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,life:1,
+                 decay:.008+rand()*.02,c:m.palette[(rand()*m.palette.length)|0],
+                 s:.8+rand()*2,rot:rand()*TAU,spin:(rand()-.5)*.25});
+  }
+  ripples.push({x,y,r:6,a:.55});
+  if(note!==undefined) chime(note,.14);
+}
+function setVerse(){
+  let idx=0; VERSES.forEach(([n],i)=>{ if(gathered>=n) idx=i; });
+  if(idx===verseAt) return; verseAt=idx;
+  const el=$("#verse"); el.classList.add("swap");
+  setTimeout(()=>{ el.textContent=VERSES[idx][1]; el.classList.remove("swap");
+                   $("#live").textContent=VERSES[idx][1]; }, reduced?0:600);
+}
+function collect(m){
+  gathered++; $("#count").textContent=gathered;
+  $("#ringFill").style.strokeDashoffset = 214*(1-(gathered%25)/25 || (gathered?0:1));
+  burst(m.x,m.y,.55,m.note); setVerse();
+  Object.assign(m, makeMote(true));
+}
+
+/* ── The performance: M signs the sky, then lets it bloom ── */
+function startPerformance(){
+  if(performing){ performing=null; $("#perform").classList.remove("playing");
+                  $("#perform").textContent="✦ Let M perform"; return; }
+  const cx=W*.58, cy=H*.48, w=Math.min(W*.34,460), h=w*.78;
+  const pts=[[-.5,.5],[-.5,-.5],[0,.08],[.5,-.5],[.5,.5]]
+    .map(([x,y])=>[cx+x*w, cy+y*h]);
+  performing={ t0:performance.now(), pts, lastNote:0, cx, cy };
+  $("#perform").classList.add("playing"); $("#perform").textContent="■ Stop";
+  $("#live").textContent="M is performing.";
+}
+function performStep(now){
+  const p=performing, t=(now-p.t0)/1000;
+  if(t<5.2){                                   /* draw the letter, stroke by stroke */
+    const seg=clamp(t/5.2,0,1)*(p.pts.length-1), i=Math.min(p.pts.length-2, seg|0);
+    const f=seg-i, e=f<.5? 2*f*f : 1-Math.pow(-2*f+2,2)/2;
+    light.tx=lerp(p.pts[i][0],p.pts[i+1][0],e);
+    light.ty=lerp(p.pts[i][1],p.pts[i+1][1],e);
+    if(now-p.lastNote>420){ p.lastNote=now; chime((t*1.6)|0,.12,true); }
+    emit(3);
+  } else if(t<9.5){                            /* spiral outward — the bloom */
+    const f=(t-5.2)/4.3, a=f*TAU*2.6 - Math.PI/2, r=f*Math.min(W,H)*.36;
+    light.tx=p.cx+Math.cos(a)*r; light.ty=p.cy+Math.sin(a)*r*.82;
+    if(now-p.lastNote>300){ p.lastNote=now; chime(2+((f*7)|0),.12,true); burst(light.x,light.y,.35); }
+    emit(2);
+  } else {
+    burst(p.cx,p.cy,2.2,7); chime(4,.16,true); chime(9,.12,true);
+    performing=null; $("#perform").classList.remove("playing");
+    $("#perform").textContent="✦ Let M perform";
+    $("#live").textContent="The performance ends. The sky is yours.";
+  }
+}
+function emit(n){
+  const m=MOVEMENTS[mode];
+  for(let i=0;i<n;i++) sparks.push({
+    x:light.x+(rand()-.5)*8, y:light.y+(rand()-.5)*8,
+    vx:(rand()-.5)*.7, vy:(rand()-.5)*.7-.15, life:1, decay:.006+rand()*.012,
+    c:m.palette[(rand()*m.palette.length)|0], s:1+rand()*2.2,
+    rot:rand()*TAU, spin:(rand()-.5)*.2 });
+}
+
+/* ── One frame of the universe ── */
+let last=performance.now(), clock=0;
+function frame(now){
+  requestAnimationFrame(frame);
+  const dt=clamp((now-last)/16.7,.2,3); last=now; clock+=dt*.016;
+  const m=MOVEMENTS[mode];
+  if(performing) performStep(now);
+
+  /* the light you hold eases after you, like it is thinking */
+  light.x=lerp(light.x,light.tx, performing? .35 : .16);
+  light.y=lerp(light.y,light.ty, performing? .35 : .16);
+  if(light.down && !performing) emit(reduced?1:3);
+
+  /* trails: yesterday's light, politely fading */
+  ctx.globalCompositeOperation="destination-out";
+  ctx.fillStyle=`rgba(0,0,0,${m.fade})`; ctx.fillRect(0,0,W,H);
+  ctx.globalCompositeOperation="lighter";
+
+  /* constellation threads */
+  if(mode==="stars"){
+    ctx.lineWidth=1;
+    for(let i=0;i<particles.length;i++) for(let j=i+1;j<particles.length;j++){
+      const a=particles[i], b=particles[j], dx=a.x-b.x, dy=a.y-b.y, d2=dx*dx+dy*dy;
+      if(d2<12500){
+        ctx.strokeStyle=`rgba(126,200,230,${(1-d2/12500)*.20})`;
+        ctx.beginPath(); ctx.moveTo(a.x,a.y); ctx.lineTo(b.x,b.y); ctx.stroke();
+      }
+    }
+  }
+
+  for(const p of particles){
+    const dx=light.x-p.x, dy=light.y-p.y, d=Math.hypot(dx,dy)||1;
+    if(d<240){ const f=m.pull*(1-d/240)*dt;               /* gravity, with manners */
+      p.vx+=dx/d*f*8 - dy/d*f*3.2; p.vy+=dy/d*f*8 + dx/d*f*3.2; }
+    p.vx+=Math.sin(clock*.7+p.ph)*.006*dt;
+    p.vy+=(mode==="garden"? -.012 : Math.cos(clock*.6+p.ph)*.006)*dt;
+    p.vx*=.965; p.vy*=.965;
+    p.x+=p.vx*m.speed*dt + Math.sin(p.ph)*.12*dt;
+    p.y+=p.vy*m.speed*dt + Math.cos(p.ph*1.3)*.12*dt;
+    p.rot+=p.spin*dt;
+    if(p.x<-20)p.x=W+20; if(p.x>W+20)p.x=-20;
+    if(p.y<-20)p.y=H+20; if(p.y>H+20)p.y=-20;
+    const tw=.65+.35*Math.sin(clock*2.2+p.ph*3);
+    ctx.globalAlpha=tw; ctx.fillStyle=p.c;
+    if(mode==="garden"){                                   /* five petals, opening */
+      ctx.save(); ctx.translate(p.x,p.y); ctx.rotate(p.rot);
+      for(let k=0;k<5;k++){ ctx.rotate(TAU/5);
+        ctx.beginPath(); ctx.ellipse(p.s*1.7,0,p.s*1.9,p.s*.75,0,0,TAU); ctx.fill(); }
+      ctx.fillStyle="#fff3d6"; ctx.beginPath(); ctx.arc(0,0,p.s*.7,0,TAU); ctx.fill();
+      ctx.restore();
+    } else {
+      ctx.beginPath(); ctx.arc(p.x,p.y,p.s*tw,0,TAU); ctx.fill();
+    }
+  }
+  ctx.globalAlpha=1;
+
+  /* motes — the collectible heart of the piece */
+  for(const o of motes){
+    const dx=light.x-o.x, dy=light.y-o.y, d=Math.hypot(dx,dy)||1;
+    if(d<190){ const f=.10*(1-d/190)+.012; o.vx+=dx/d*f*dt*3; o.vy+=dy/d*f*dt*3; }
+    o.vx*=.94; o.vy*=.94;
+    o.x+=o.vx*dt+Math.sin(clock+o.ph)*.25*dt;
+    o.y+=o.vy*dt+Math.cos(clock*.8+o.ph)*.25*dt;
+    if(o.x<-30)o.x=W+30; if(o.x>W+30)o.x=-30;
+    if(o.y<-30)o.y=H+30; if(o.y>H+30)o.y=-30;
+    if(d<20 && (light.seen||performing)){ collect(o); continue; }
+    const pulse=1+.3*Math.sin(clock*3+o.ph*4), R=13*pulse;
+    const g=ctx.createRadialGradient(o.x,o.y,0,o.x,o.y,R);
+    g.addColorStop(0,"rgba(255,244,214,.95)");
+    g.addColorStop(.35,"rgba(242,200,121,.45)");
+    g.addColorStop(1,"rgba(242,200,121,0)");
+    ctx.fillStyle=g; ctx.beginPath(); ctx.arc(o.x,o.y,R,0,TAU); ctx.fill();
+    ctx.fillStyle="#fff8e6"; ctx.beginPath(); ctx.arc(o.x,o.y,1.8*pulse,0,TAU); ctx.fill();
+  }
+
+  sparks=sparks.filter(s=>s.life>0);
+  for(const s of sparks){
+    s.x+=s.vx*dt; s.y+=s.vy*dt; s.vx*=.955; s.vy=s.vy*.955+(mode==="garden"?-.02:.012)*dt;
+    s.life-=s.decay*dt; s.rot+=s.spin*dt;
+    ctx.globalAlpha=clamp(s.life,0,1); ctx.fillStyle=s.c;
+    if(mode==="garden"){
+      ctx.save(); ctx.translate(s.x,s.y); ctx.rotate(s.rot);
+      ctx.beginPath(); ctx.ellipse(0,0,s.s*2.2,s.s*.9,0,0,TAU); ctx.fill(); ctx.restore();
+    } else { ctx.beginPath(); ctx.arc(s.x,s.y,s.s*s.life+.3,0,TAU); ctx.fill(); }
+  }
+  ctx.globalAlpha=1;
+
+  ripples=ripples.filter(r=>r.a>.01);
+  for(const r of ripples){
+    r.r+=3.4*dt; r.a*=.94;
+    ctx.strokeStyle=`rgba(242,200,121,${r.a})`; ctx.lineWidth=1.2;
+    ctx.beginPath(); ctx.arc(r.x,r.y,r.r,0,TAU); ctx.stroke();
+  }
+
+  /* your light */
+  const breathe=1+.12*Math.sin(clock*2.4), R=(light.down?64:46)*breathe;
+  const g=ctx.createRadialGradient(light.x,light.y,0,light.x,light.y,R);
+  g.addColorStop(0,"rgba(255,248,230,.95)");
+  g.addColorStop(.25,"rgba(242,200,121,.38)");
+  g.addColorStop(.6,"rgba(126,232,216,.10)");
+  g.addColorStop(1,"rgba(126,232,216,0)");
+  ctx.fillStyle=g; ctx.beginPath(); ctx.arc(light.x,light.y,R,0,TAU); ctx.fill();
+  ctx.fillStyle="#fffdf4"; ctx.beginPath(); ctx.arc(light.x,light.y,3,0,TAU); ctx.fill();
+  ctx.strokeStyle="rgba(244,239,228,.35)"; ctx.lineWidth=1;
+  ctx.beginPath(); ctx.arc(light.x,light.y,13*breathe,clock*.6,clock*.6+TAU*.78); ctx.stroke();
+  ctx.globalCompositeOperation="source-over";
+}
+
+/* ── Controls ── */
+function setMode(next){
+  mode=next;
+  document.querySelectorAll("[data-mode]").forEach(b=>
+    b.setAttribute("aria-pressed", String(b.dataset.mode===mode)));
+  $("#movementLabel").textContent=MOVEMENTS[mode].label;
+  const pal=MOVEMENTS[mode].palette;
+  particles.forEach(p=>p.c=pal[(rand()*pal.length)|0]);
+  burst(light.x,light.y,.8,4);
+}
+document.querySelectorAll("[data-mode]").forEach(b=>
+  b.addEventListener("click",()=>setMode(b.dataset.mode)));
+$("#perform").addEventListener("click",startPerformance);
+$("#newSky").addEventListener("click",()=>{ newSky(); burst(W/2,H/2,1.2,5); });
+$("#sound").addEventListener("click",e=>{
+  soundOn=!soundOn;
+  e.currentTarget.setAttribute("aria-pressed",String(soundOn));
+  if(soundOn){ audio ??= new (window.AudioContext||window.webkitAudioContext)();
+               audio.resume(); chime(4,.15,true); chime(7,.1,true); }
+});
+$("#save").addEventListener("click",()=>{
+  const c=document.createElement("canvas");
+  c.width=sky.width; c.height=sky.height;
+  const x=c.getContext("2d");
+  x.drawImage(neb,0,0); x.drawImage(sky,0,0);
+  x.scale(DPR,DPR); x.fillStyle="rgba(244,239,228,.85)";
+  x.font="italic 20px Georgia,serif";
+  x.fillText("LUMEN — sky № "+seed+", by M", 34, H-34);
+  const a=document.createElement("a");
+  a.download="lumen-sky-"+seed+".png"; a.href=c.toDataURL("image/png"); a.click();
+});
+
+sky.addEventListener("pointermove",e=>{
+  if(performing) return;
+  light.tx=e.clientX; light.ty=e.clientY; light.seen=true;
+});
+sky.addEventListener("pointerdown",e=>{
+  light.seen=true; light.down=true; light.tx=e.clientX; light.ty=e.clientY;
+  light.x=e.clientX; light.y=e.clientY;
+  burst(e.clientX,e.clientY,1,1+((Math.random()*8)|0));
+  sky.setPointerCapture(e.pointerId);
+});
+addEventListener("pointerup",()=>light.down=false);
+addEventListener("keydown",e=>{
+  const step=e.shiftKey?70:28; light.seen=true;
+  const moves={ArrowLeft:[-step,0],ArrowRight:[step,0],ArrowUp:[0,-step],ArrowDown:[0,step]};
+  if(moves[e.key] && document.activeElement===sky){
+    light.tx=clamp(light.tx+moves[e.key][0],0,W);
+    light.ty=clamp(light.ty+moves[e.key][1],0,H); e.preventDefault();
+  }
+  else if(e.key===" " && document.activeElement===sky){ burst(light.x,light.y,1.2,6); e.preventDefault(); }
+  else if(e.key==="1") setMode("spark");
+  else if(e.key==="2") setMode("stars");
+  else if(e.key==="3") setMode("garden");
+});
+
+/* ── Birth ── */
+function resize(){
+  DPR=clamp(devicePixelRatio||1,1,1.75); W=innerWidth; H=innerHeight;
+  for(const c of [sky,neb]){ c.width=W*DPR; c.height=H*DPR; }
+  ctx.setTransform(DPR,0,0,DPR,0,0); nctx.setTransform(DPR,0,0,DPR,0,0);
+  if(seed){ paintNebula(); }
+}
+let resizeTimer;
+addEventListener("resize",()=>{ clearTimeout(resizeTimer);
+  resizeTimer=setTimeout(()=>{ resize(); populate(); },160); });
+
+resize();
+const asked = /sky=(\d+)/.exec(location.hash);
+newSky(asked ? +asked[1] : undefined);
+requestAnimationFrame(frame);
+setTimeout(()=>{ $("#curtain").style.opacity="0";
+  if(!reduced) burst(light.x,light.y,1.1); },120);
+</script>
+</body>
+</html>
