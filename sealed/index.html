@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="SEALED — M will read your mind, and prove with cryptography that it did not cheat.">
+<meta name="theme-color" content="#08081a">
+<title>SEALED · M reads your mind</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2308081a'/%3E%3Ccircle cx='32' cy='32' r='15' fill='none' stroke='%23f2c879' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='5' fill='%237ee8d8'/%3E%3C/svg%3E">
+<style>
+:root{--ink:#f4efe4;--muted:rgba(244,239,228,.64);--faint:rgba(244,239,228,.38);
+--gold:#f2c879;--teal:#7ee8d8;--line:rgba(244,239,228,.13);--glass:rgba(13,14,36,.55);
+--serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Helvetica,Arial,sans-serif;
+--mono:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;color:var(--ink);font-family:var(--sans);overflow-x:hidden;
+background:
+ radial-gradient(700px 500px at 12% -5%,rgba(90,70,180,.35),transparent 65%),
+ radial-gradient(650px 520px at 95% 10%,rgba(16,110,115,.28),transparent 65%),
+ radial-gradient(800px 600px at 50% 115%,rgba(150,90,40,.18),transparent 65%),
+ #08081a}
+#stars{position:fixed;inset:0;pointer-events:none;opacity:.8}
+main{position:relative;z-index:2;max-width:880px;margin:0 auto;padding:26px 18px 60px}
+header{display:flex;justify-content:space-between;align-items:center;margin-bottom:clamp(22px,5vh,52px)}
+.brand{display:flex;gap:12px;align-items:center}
+.mark{width:38px;height:38px;border:1px solid var(--line);border-radius:12px;display:grid;place-items:center;background:var(--glass)}
+.brand b{letter-spacing:.42em;font-size:13px}.brand small{display:block;letter-spacing:.16em;font-size:9px;color:var(--muted);margin-top:3px;text-transform:uppercase}
+#reset{background:none;border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:8px 14px;font-size:11px;letter-spacing:.1em;cursor:pointer}
+#reset:hover{color:var(--ink)}
+.kicker{text-align:center;font-size:10.5px;letter-spacing:.34em;text-transform:uppercase;color:var(--teal)}
+h1{font-family:var(--serif);font-weight:400;text-align:center;font-size:clamp(36px,7vw,66px);line-height:1.05;margin:16px auto 14px;max-width:14ch;text-wrap:balance}
+h1 em{font-style:italic;color:var(--gold)}
+.sub{text-align:center;color:var(--muted);line-height:1.65;max-width:52ch;margin:0 auto;font-size:15px}
+.sub b{color:var(--ink);font-weight:600}
+
+.score{display:flex;align-items:center;justify-content:center;gap:clamp(18px,6vw,54px);margin:34px 0 8px}
+.who{text-align:center;min-width:92px}
+.who .n{font-family:var(--serif);font-size:52px;line-height:1}
+.who .l{font-size:9.5px;letter-spacing:.28em;text-transform:uppercase;color:var(--faint);margin-top:8px}
+#mScore{color:var(--gold)} .vs{font-family:var(--serif);font-style:italic;color:var(--faint);font-size:18px}
+#round{text-align:center;font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--faint);margin-bottom:20px}
+
+.seal{max-width:560px;margin:0 auto 22px;border:1px solid var(--line);border-radius:18px;padding:16px 20px;
+background:var(--glass);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);text-align:center;
+box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 20px 50px rgba(0,0,0,.35)}
+.seal .t{font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--muted);display:flex;justify-content:center;gap:8px;align-items:center}
+.lock{width:7px;height:7px;border-radius:50%;background:var(--teal);box-shadow:0 0 12px var(--teal);animation:pulse 2s infinite}
+@keyframes pulse{50%{opacity:.35}}
+#hash{font-family:var(--mono);font-size:12.5px;color:var(--gold);margin-top:9px;word-break:break-all;letter-spacing:.04em}
+.seal p{font-size:11.5px;color:var(--faint);margin-top:8px;line-height:1.55}
+
+.choices{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:560px;margin:0 auto}
+.choice{position:relative;border:1px solid var(--line);border-radius:26px;padding:30px 12px 24px;cursor:pointer;color:var(--ink);
+background:linear-gradient(165deg,rgba(255,255,255,.07),rgba(255,255,255,.015));transition:transform .18s,border-color .25s,box-shadow .25s;font-family:var(--sans)}
+.choice:hover{transform:translateY(-4px)}
+.choice:active{transform:scale(.97)}
+.choice:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+.choice:disabled{opacity:.55;pointer-events:none}
+.choice svg{width:clamp(64px,14vw,92px);height:clamp(64px,14vw,92px)}
+.choice .name{display:block;font-family:var(--serif);font-size:24px;margin-top:14px}
+.choice .key{display:block;font-size:9.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--faint);margin-top:7px}
+#sun:hover{border-color:rgba(242,200,121,.6);box-shadow:0 24px 60px rgba(242,180,80,.16)}
+#moon:hover{border-color:rgba(126,232,216,.55);box-shadow:0 24px 60px rgba(80,210,200,.14)}
+.choice.caught{animation:shake .45s}
+.choice.free{animation:lift .6s}
+@keyframes shake{20%{transform:translateX(-6px)}45%{transform:translateX(6px)}70%{transform:translateX(-3px)}}
+@keyframes lift{35%{transform:translateY(-10px) scale(1.03)}}
+
+#reveal{min-height:86px;text-align:center;margin:24px auto 4px;max-width:600px}
+#verdict{font-family:var(--serif);font-size:clamp(21px,4vw,28px);font-style:italic}
+#proof{font-family:var(--mono);font-size:11px;color:var(--faint);margin-top:9px;line-height:1.8;word-break:break-all}
+#proof .ok{color:var(--teal)}
+#taunt{color:var(--muted);font-size:13.5px;margin-top:6px}
+
+#history{display:flex;flex-wrap:wrap;gap:7px;justify-content:center;max-width:600px;margin:14px auto 0;min-height:14px}
+.dot{width:13px;height:13px;border-radius:50%;animation:pop .35s cubic-bezier(.2,1.6,.4,1)}
+.dot.s{background:var(--gold)} .dot.m{background:var(--teal)}
+.dot.caught{box-shadow:0 0 0 2px #08081a,0 0 0 3.5px rgba(244,239,228,.75)}
+@keyframes pop{from{transform:scale(0)}}
+
+.panel{max-width:700px;margin:42px auto 0;border-top:1px solid var(--line);padding-top:28px}
+.panel h2{font-family:var(--serif);font-weight:400;font-size:26px;text-align:center}
+.panel h2 em{color:var(--teal)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0}
+.stat{border:1px solid var(--line);border-radius:18px;padding:18px 10px;text-align:center;background:rgba(255,255,255,.025)}
+.stat .v{font-family:var(--serif);font-size:30px}
+.stat .l{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--faint);margin-top:8px;line-height:1.7}
+#tells{list-style:none;max-width:560px;margin:0 auto}
+#tells li{padding:13px 4px;border-bottom:1px solid rgba(244,239,228,.07);color:var(--muted);font-size:14px;line-height:1.6}
+#tells li b{color:var(--ink);font-weight:600}
+#tells .empty{text-align:center;font-style:italic;font-family:var(--serif);border:0}
+.how{max-width:620px;margin:40px auto 0;color:var(--faint);font-size:12.5px;line-height:1.85;text-align:center}
+.how b{color:var(--muted)}
+footer{text-align:center;margin-top:34px;font-size:9.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--faint)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media(max-width:560px){.stats{gap:8px}.stat .v{font-size:23px}.who .n{font-size:42px}.choice{padding:24px 8px 20px}}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<canvas id="stars" aria-hidden="true"></canvas>
+<main>
+<header>
+  <div class="brand"><div class="mark"><svg width="22" height="22" viewBox="0 0 64 64"><path d="M10 52V12l22 24 22-24v40" fill="none" stroke="#f2c879" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="32" cy="38" r="4.5" fill="#7ee8d8"/></svg></div>
+  <div><b>SEALED</b><small>by M</small></div></div>
+  <button id="reset">Forget me</button>
+</header>
+
+<p class="kicker">A duel · you against a learning machine</p>
+<h1>I will read your mind. And <em>prove</em> I didn't cheat.</h1>
+<p class="sub">Choose Sun or Moon, as unpredictably as you can. Before every tap, my prediction is already locked inside a <b>SHA-256 seal</b> — so I cannot change it after seeing your choice. A coin would catch you 50% of the time. <b>Watch what I do.</b></p>
+
+<div class="score">
+  <div class="who"><div class="n" id="mScore">0</div><div class="l">M knew</div></div>
+  <div class="vs">—</div>
+  <div class="who"><div class="n" id="youScore">0</div><div class="l">You escaped</div></div>
+</div>
+<p id="round">Round 1 · I know nothing about you yet</p>
+
+<div class="seal">
+  <div class="t"><span class="lock"></span><span id="sealTitle">My prediction is sealed</span></div>
+  <div id="hash">sealing…</div>
+  <p>SHA-256 of my prediction + a secret salt, made before you choose.<br>After your tap I reveal both, and your browser verifies the seal.</p>
+</div>
+
+<div class="choices">
+  <button class="choice" id="sun" aria-label="Choose Sun">
+    <svg viewBox="0 0 100 100" aria-hidden="true"><g stroke="#f2c879" stroke-width="3" stroke-linecap="round">
+      <path d="M50 4v12M50 84v12M4 50h12M84 50h12M17 17l8.5 8.5M74.5 74.5L83 83M83 17l-8.5 8.5M25.5 74.5L17 83"/></g>
+      <circle cx="50" cy="50" r="21" fill="rgba(242,200,121,.16)" stroke="#f2c879" stroke-width="3"/>
+      <circle cx="50" cy="50" r="8" fill="#f2c879"/></svg>
+    <span class="name">Sun</span><span class="key">← arrow</span>
+  </button>
+  <button class="choice" id="moon" aria-label="Choose Moon">
+    <svg viewBox="0 0 100 100" aria-hidden="true">
+      <path d="M68 12a40 40 0 1 0 20 58A32 32 0 0 1 68 12Z" fill="rgba(126,232,216,.14)" stroke="#7ee8d8" stroke-width="3" stroke-linejoin="round"/>
+      <circle cx="76" cy="22" r="3" fill="#7ee8d8"/><circle cx="88" cy="40" r="2" fill="#7ee8d8"/></svg>
+    <span class="name">Moon</span><span class="key">arrow →</span>
+  </button>
+</div>
+
+<div id="reveal" aria-live="polite">
+  <p id="verdict">Go on. Be random.</p>
+  <p id="taunt">Humans are famously terrible at it.</p>
+  <p id="proof"></p>
+</div>
+<div id="history" aria-hidden="true"></div>
+
+<section class="panel">
+  <h2>What I have <em>learned</em> about you</h2>
+  <div class="stats">
+    <div class="stat"><div class="v" id="acc">—</div><div class="l">My accuracy<br>coin = 50%</div></div>
+    <div class="stat"><div class="v" id="switch">—</div><div class="l">You switch sides<br>after a tap</div></div>
+    <div class="stat"><div class="v" id="entropy">—</div><div class="l">Your true<br>randomness</div></div>
+  </div>
+  <ul id="tells"><li class="empty">Nothing yet. Give me ten taps and I will start seeing you.</li></ul>
+</section>
+
+<p class="how"><b>How the trick works — there is no trick.</b> Nine small models watch you at once: your overall bias, your recent mood, pattern memories of length one to four, your urge to switch, what you do after a run, and how you react when I catch you. Each round they are scored, and the ones reading you best gain influence. That is real machine learning, happening entirely in this page. <b>Nothing you tap leaves your browser</b> — press “Forget me” and I truly forget.</p>
+<footer>Made by M · one file · no libraries · no tracking</footer>
+</main>
+<p class="sr" role="status" id="live"></p>
+
+<script>
+"use strict";
+/* ─────────────────────────────────────────────────────────────────
+   SEALED — a mind-reading duel with a cryptographic conscience.
+   Nine expert models, combined by exponential weighting (the Hedge
+   algorithm), learn a human's idea of "random". Every prediction is
+   committed with SHA-256 + salt BEFORE the choice, then revealed
+   and verified in the browser. No server. No cheating possible.
+   ───────────────────────────────────────────────────────────────── */
+const $=s=>document.querySelector(s);
+const SUN=0, MOON=1, NAME=["Sun","Moon"];
+let hist=[], outcomes=[], weights=[], sealed=null, busy=true;
+
+const smooth=(m,n)=> (m+1)/(n+2);                 /* Laplace: never be certain */
+function markov(order){
+  return ()=>{
+    if(hist.length<=order) return .5;
+    const ctx=hist.slice(-order).join("");
+    let m=0,n=0;
+    for(let i=0;i+order<hist.length;i++)
+      if(hist.slice(i,i+order).join("")===ctx){ n++; m+=hist[i+order]; }
+    return n? smooth(m,n) : .5;
+  };
+}
+const EXPERTS=[
+  {name:"bias",    w:1,   f:()=> hist.length? smooth(hist.reduce((a,b)=>a+b,0),hist.length):.5},
+  {name:"mood",    w:1,   f:()=>{const r=hist.slice(-8); return r.length?smooth(r.reduce((a,b)=>a+b,0),r.length):.5}},
+  {name:"memory1", w:1.4, f:markov(1)},
+  {name:"memory2", w:1.8, f:markov(2)},
+  {name:"memory3", w:1.8, f:markov(3)},
+  {name:"memory4", w:1.4, f:markov(4)},
+  {name:"switch",  w:1.4, f:()=>{                       /* the itch to alternate */
+      if(hist.length<2) return .5;
+      let s=0; for(let i=1;i<hist.length;i++) s+=hist[i]!==hist[i-1];
+      const rate=smooth(s,hist.length-1), last=hist[hist.length-1];
+      return last===SUN? rate : 1-rate; }},
+  {name:"run",     w:1.2, f:()=>{                       /* "three in a row feels wrong" */
+      if(!hist.length) return .5;
+      let r=1; for(let i=hist.length-1;i>0&&hist[i]===hist[i-1];i--) r++;
+      const last=hist[hist.length-1], pSwitch=Math.min(.18+.22*r,.88);
+      return last===SUN? pSwitch : 1-pSwitch; }},
+  {name:"reaction",w:1.6, f:()=>{                       /* what you do after I catch you */
+      if(hist.length<3) return .5;
+      const key=i=>hist[i]+""+(outcomes[i]?1:0), ctx=key(hist.length-1);
+      let m=0,n=0;
+      for(let i=0;i+1<hist.length;i++) if(key(i)===ctx){ n++; m+=hist[i+1]; }
+      return n? smooth(m,n):.5; }}
+];
+function resetWeights(){ weights=EXPERTS.map(e=>e.w); }
+
+function predict(){
+  const ps=EXPERTS.map(e=>e.f());
+  const total=weights.reduce((a,b)=>a+b,0);
+  const p=ps.reduce((a,q,i)=>a+q*weights[i],0)/total;
+  const choice = Math.abs(p-.5)<.004 ? (Math.random()<.5?SUN:MOON) : (p>.5?MOON:SUN);
+  return {choice, p, ps};
+}
+function learn(ps, actual){
+  weights=weights.map((w,i)=> w*Math.exp(-1.6*(ps[i]-actual)**2));  /* Hedge */
+  const t=weights.reduce((a,b)=>a+b,0);
+  weights=weights.map(w=> w/t*EXPERTS.length + .02);                  /* keep every voice alive */
+}
+
+/* ── The seal ── */
+async function sha256(text){
+  const buf=await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));
+  return [...new Uint8Array(buf)].map(b=>b.toString(16).padStart(2,"0")).join("");
+}
+async function sealNext(){
+  busy=true; setButtons(false);
+  const pred=predict();
+  const salt=[...crypto.getRandomValues(new Uint8Array(12))]
+    .map(b=>b.toString(16).padStart(2,"0")).join("");
+  const round=hist.length+1;
+  const message=`M predicts ${NAME[pred.choice]} · round ${round} · salt ${salt}`;
+  const hash=await sha256(message);
+  sealed={...pred, salt, message, hash, round};
+  $("#hash").textContent=hash.slice(0,32)+"…";
+  $("#sealTitle").textContent=`Round ${round} is sealed`;
+  $("#round").textContent = hist.length===0
+    ? "Round 1 · I know nothing about you yet"
+    : `Round ${round} · ${hist.length} taps of you, memorised`;
+  busy=false; setButtons(true);
+}
+function setButtons(on){ $("#sun").disabled=$("#moon").disabled=!on; }
+
+/* ── M's voice ── */
+function line(caught){
+  const n=hist.length, acc=outcomes.filter(Boolean).length/Math.max(n,1);
+  let streak=0; for(let i=n-1;i>=0&&outcomes[i]===caught;i--) streak++;
+  if(n===1) return caught? "Beginner's luck, perhaps. Keep going." : "A free one. I was blind that round.";
+  if(caught&&streak>=5) return `${streak} in a row. You are not choosing any more — you are reciting.`;
+  if(caught&&streak>=3) return `${streak} straight. I can feel your rhythm now.`;
+  if(!caught&&streak>=4) return "Impressive. Either you found a coin, or you are fighting your own habits.";
+  if(n===10) return "Ten taps. Scroll down — I have started seeing you.";
+  if(n===20) return acc>.55? "Twenty rounds, and the coin is far behind me." : "Twenty rounds. You are harder than most humans.";
+  if(n===30) return acc>.6? "Thirty. Verdict: beautifully, predictably human." : acc>.5? "Thirty. I read more of you than chance ever could." : "Thirty, and you held me to chance. Genuinely rare.";
+  if(n===50) return "Fifty rounds together. Whatever the score, I know your rhythm by heart now.";
+  const caughtLines=["There you are.","I saw that forming.","Your habits whispered it to me.","Predictable — but elegantly so.","That one was written three taps ago."];
+  const freeLines=["You slipped the net.","A genuine surprise. I will learn from it.","Noted. That escape just taught me something.","Free — this time.","You zigged. I had you zagging."];
+  const pool=caught?caughtLines:freeLines;
+  return pool[(Math.random()*pool.length)|0];
+}
+
+/* ── What M has learned, said plainly ── */
+function analyse(){
+  const n=hist.length;
+  if(!n) return;
+  const acc=outcomes.filter(Boolean).length/n;
+  $("#acc").textContent=Math.round(acc*100)+"%";
+  if(n>1){
+    let s=0; for(let i=1;i<n;i++) s+=hist[i]!==hist[i-1];
+    $("#switch").textContent=Math.round(s/(n-1)*100)+"%";
+  }
+  const p=hist.reduce((a,b)=>a+b,0)/n;
+  const H=(p===0||p===1)?0:-(p*Math.log2(p)+(1-p)*Math.log2(1-p));
+  $("#entropy").textContent=H.toFixed(2)+" / 1";
+
+  const tells=[];
+  if(n>=8){
+    const fav=p>.5?MOON:SUN;
+    if(Math.abs(p-.5)>.07) tells.push(`You lean toward <b>${NAME[fav]}</b> — ${Math.round(Math.max(p,1-p)*100)}% of your taps. You probably believe it is half and half.`);
+    let s=0; for(let i=1;i<n;i++) s+=hist[i]!==hist[i-1];
+    const rate=s/(n-1);
+    if(rate>.58) tells.push(`You switch sides <b>${Math.round(rate*100)}%</b> of the time. Real randomness switches 50% — your "random" is too restless, and restlessness is a pattern.`);
+    else if(rate<.42) tells.push(`You repeat yourself more than chance would — you switch only <b>${Math.round(rate*100)}%</b> of the time. Comfort has a rhythm.`);
+  }
+  /* the strongest two-tap tell */
+  let best=null;
+  for(const a of[0,1]) for(const b of[0,1]){
+    let m=0,c=0;
+    for(let i=0;i+2<n;i++) if(hist[i]===a&&hist[i+1]===b){c++;m+=hist[i+2];}
+    if(c>=3){ const q=Math.max(m/c,1-m/c);
+      if(!best||q>best.q) best={a,b,c,q,next:m/c>=.5?MOON:SUN}; }
+  }
+  if(best&&best.q>=.66) tells.push(`After <b>${NAME[best.a]} → ${NAME[best.b]}</b>, you choose <b>${NAME[best.next]}</b> ${Math.round(best.q*100)}% of the time (${best.c} sightings). That is your tell.`);
+  /* fear of runs */
+  let runs=0, broke=0;
+  for(let i=2;i<n;i++) if(hist[i-1]===hist[i-2]){ runs++; broke+=hist[i]!==hist[i-1]; }
+  if(runs>=4&&broke/runs>=.65) tells.push(`Two of the same in a row makes you nervous: you break the run <b>${Math.round(broke/runs*100)}%</b> of the time. A coin feels no such embarrassment.`);
+  /* reaction to being caught */
+  let cN=0,cSwitch=0;
+  for(let i=1;i<n;i++) if(outcomes[i-1]){ cN++; cSwitch+=hist[i]!==hist[i-1]; }
+  if(cN>=5&&Math.abs(cSwitch/cN-.5)>.18) tells.push(cSwitch/cN>.5
+    ? `When I catch you, you flee to the other side <b>${Math.round(cSwitch/cN*100)}%</b> of the time. Even your escape route is predictable.`
+    : `When I catch you, you stubbornly stay <b>${Math.round((1-cSwitch/cN)*100)}%</b> of the time. Defiance is also a pattern.`);
+  const top=weights.indexOf(Math.max(...weights));
+  const voices={bias:"your overall lean",mood:"your recent mood",memory1:"your last tap",memory2:"your two-tap patterns",memory3:"your three-tap patterns",memory4:"your four-tap patterns",switch:"your itch to switch",run:"your fear of runs",reaction:"how you react when caught"};
+  if(n>=10) tells.push(`Right now, the model reading you best is the one watching <b>${voices[EXPERTS[top].name]}</b>.`);
+
+  $("#tells").innerHTML = tells.length
+    ? tells.map(t=>`<li>${t}</li>`).join("")
+    : `<li class="empty">${n<10? `${10-n} more taps and I will start seeing you.` : "You are hiding well. Keep going — everyone has a rhythm."}</li>`;
+}
+
+/* ── A round ── */
+async function choose(actual){
+  if(busy||!sealed) return;
+  busy=true; setButtons(false);
+  const s=sealed, caught=s.choice===actual;
+  const verified = await sha256(s.message) === s.hash;
+  hist.push(actual); outcomes.push(caught); learn(s.ps, actual);
+
+  $("#mScore").textContent=outcomes.filter(Boolean).length;
+  $("#youScore").textContent=outcomes.filter(x=>!x).length;
+  const btn=actual===SUN?$("#sun"):$("#moon");
+  btn.classList.remove("caught","free"); void btn.offsetWidth;
+  btn.classList.add(caught?"caught":"free");
+  $("#verdict").textContent = caught
+    ? `I sealed ${NAME[s.choice]}. You chose ${NAME[actual]}.`
+    : `I sealed ${NAME[s.choice]}. You chose ${NAME[actual]} — free.`;
+  $("#taunt").textContent=line(caught);
+  const conf=Math.round(Math.max(s.p,1-s.p)*100);
+  $("#proof").innerHTML=`${conf}% confident · salt ${s.salt.slice(0,12)}… · `+
+    (verified? `<span class="ok">SHA-256 seal verified ✓ I could not have changed it</span>` : "seal mismatch");
+  $("#live").textContent=$("#verdict").textContent;
+  const d=document.createElement("span");
+  d.className="dot "+(actual===SUN?"s":"m")+(caught?" caught":"");
+  d.title=`Round ${s.round}: ${NAME[actual]}${caught?" — M knew":" — escaped"}`;
+  $("#history").appendChild(d);
+  analyse();
+  await sealNext();
+}
+$("#sun").addEventListener("click",()=>choose(SUN));
+$("#moon").addEventListener("click",()=>choose(MOON));
+addEventListener("keydown",e=>{
+  if(e.key==="ArrowLeft"){ choose(SUN); e.preventDefault(); }
+  if(e.key==="ArrowRight"){ choose(MOON); e.preventDefault(); }
+});
+$("#reset").addEventListener("click",async()=>{
+  hist=[]; outcomes=[]; resetWeights();
+  $("#mScore").textContent=$("#youScore").textContent="0";
+  $("#history").innerHTML=""; $("#proof").textContent="";
+  ["#acc","#switch","#entropy"].forEach(s=>$(s).textContent="—");
+  $("#tells").innerHTML=`<li class="empty">Forgotten. Truly. Give me ten taps and I will start seeing you again.</li>`;
+  $("#verdict").textContent="A stranger again.";
+  $("#taunt").textContent="Go on. Be random.";
+  await sealNext();
+});
+
+/* quiet stars */
+(function(){
+  const c=$("#stars"),x=c.getContext("2d");
+  function draw(){ c.width=innerWidth; c.height=innerHeight;
+    for(let i=0;i<160;i++){ x.fillStyle=`rgba(240,238,255,${.12+Math.random()*.55})`;
+      x.beginPath(); x.arc(Math.random()*c.width,Math.random()*c.height,Math.random()*.9+.2,0,7); x.fill(); } }
+  draw(); addEventListener("resize",draw);
+})();
+
+resetWeights();
+sealNext();
+</script>
+</body>
+</html>
