@@ -44,3 +44,10 @@ It must live at `.github/workflows/bd198-watchtower.yml` to run. The
 Muse GitHub App does not have workflows permission, so the repo owner
 needs to add it there once (copy this file, or use the prefilled link M
 provided in chat).
+
+## Moved (December 2026)
+
+The public site is now **https://bd-july24.vercel.app** (source in
+`../bd-july24/`); bd198.vercel.app redirects there. This folder keeps
+`watchtower.py` at its original path so the scheduled GitHub Action
+continues to work unchanged.
