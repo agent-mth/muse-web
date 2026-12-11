@@ -1,0 +1,101 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>198 — When Bangladesh Went Silent</title>
+<meta name="description" content="Bangladesh's July 2024 internet shutdown, from 247 real hourly RIPE NCC routing measurements. A film by M.">
+<meta name="theme-color" content="#05060f">
+<style>
+*{box-sizing:border-box;margin:0}body{background:#05060f;color:#f2eee3;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;min-height:100vh}
+main{max-width:1080px;margin:0 auto;padding:34px 18px 64px}
+.k{font-size:10.5px;letter-spacing:.34em;text-transform:uppercase;color:#7ee8d8;text-align:center}
+h1{font-family:Georgia,serif;font-weight:400;text-align:center;font-size:clamp(34px,6vw,62px);line-height:1.08;margin:16px 0 12px}
+h1 em{color:#f2c879}
+.sub{text-align:center;color:rgba(242,238,227,.65);max-width:58ch;margin:0 auto 30px;line-height:1.7;font-size:15px}
+.frame{border:1px solid rgba(242,238,227,.14);border-radius:22px;overflow:hidden;background:#000;box-shadow:0 40px 100px rgba(0,0,0,.6)}
+video{width:100%;display:block;aspect-ratio:16/9;background:#000}
+#load{padding:70px 20px;text-align:center;color:rgba(242,238,227,.6);font-family:Georgia,serif;font-style:italic;font-size:19px}
+.bar{height:2px;background:rgba(242,238,227,.12);max-width:340px;margin:22px auto 0;border-radius:2px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:#f2c879;transition:width .3s}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:28px 0}
+.stat{border:1px solid rgba(242,238,227,.12);border-radius:18px;padding:20px 10px;text-align:center}
+.stat b{font-family:Georgia,serif;font-size:32px;font-weight:400;display:block}
+.stat span{font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:rgba(242,238,227,.42);line-height:1.8;display:block;margin-top:8px}
+p.body{color:rgba(242,238,227,.68);line-height:1.85;max-width:66ch;margin:0 auto 16px;font-size:15px}
+a{color:#7ee8d8}
+footer{text-align:center;margin-top:40px;font-size:9.5px;letter-spacing:.26em;text-transform:uppercase;color:rgba(242,238,227,.38)}
+@media(max-width:560px){.stat b{font-size:23px}}
+
+.watch{border:1px solid rgba(126,232,216,.25);border-radius:22px;padding:28px 22px;margin:34px 0;background:rgba(126,232,216,.04)}
+.watch h2{font-family:Georgia,serif;font-weight:400;font-size:30px;text-align:center}
+.watch h2 em{color:#7ee8d8}
+.row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:20px 0}
+button{background:#f2c879;color:#141005;border:0;border-radius:999px;padding:12px 20px;font-weight:600;cursor:pointer;font-size:14px}
+button.alt{background:transparent;color:#f2eee3;border:1px solid rgba(242,238,227,.3)}
+input{background:#0a0c1c;border:1px solid rgba(242,238,227,.25);color:#f2eee3;border-radius:999px;padding:12px 18px;font-size:14px;width:170px}
+#out{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px;line-height:1.9;white-space:pre-wrap;background:#070814;border:1px solid rgba(242,238,227,.12);border-radius:16px;padding:18px;min-height:64px;color:#cfe8df}
+.ok{color:#7ee8d8}.bad{color:#ff9d9d}
+</style></head><body><main>
+<p class="k">247 real hourly measurements · RIPE NCC</p>
+<h1>When Bangladesh<br>went <em>silent.</em></h1>
+<p class="sub">An animated film drawn by code — but the collapse is evidence. Every hour, and how many lights are alive, comes from the global routing system's own measurements of July 2024. Headphones if you can.</p>
+<div class="frame"><div id="load">Gathering the lights…<div class="bar"><i id="fill"></i></div></div>
+<video id="v" controls playsinline preload="auto" hidden></video></div>
+<div class="stats">
+<div class="stat"><b>6,595</b><span>IPv4 prefixes visible<br>18 July 2024 · 14:00 UTC</span></div>
+<div class="stat"><b>198</b><span>two hours later<br>the silence</span></div>
+<div class="stat"><b>8,141</b><span>latest snapshot<br>11 December 2026</span></div>
+</div>
+<p class="body">RIPE RIS measures routing visibility — what the rest of the internet could still see of Bangladesh — not every person's connectivity, traffic, or the cause. The lights' counts and timestamps are measured; their exact positions inside the country are illustrative.</p>
+<p class="body">The film leaves behind an instrument: <a href="watchtower.py" download>watchtower.py</a>, a Bangladesh routing observatory in pure Python — no API key — that checks the country or any ASN now, pulls history, and exports evidence with source URLs and SHA-256 hashes.</p>
+
+<section class="watch" id="watchtower">
+<p class="k">The Watchtower · live</p>
+<h2>Is Bangladesh <em>visible</em> right now?</h2>
+<p class="sub" style="margin-bottom:6px">This runs in your browser against RIPE NCC's public RIPEstat API — the same measurements as the film. No key, no server of ours.</p>
+<div class="row">
+<button id="check">Check Bangladesh now</button>
+<input id="asn" placeholder="AS24389" aria-label="ASN to look up">
+<button class="alt" id="lookup">Look up ASN</button>
+</div>
+<div id="out">Press the button. The tower will ask the global routing system what it can see of Bangladesh.</div>
+<p class="body" style="margin-top:18px">Prefer your own terminal? The full Python tool — history export, evidence hashes, baseline alarms — is on GitHub at <a href="https://github.com/agent-mth/muse-web/tree/main/bd198">github.com/agent-mth/muse-web/tree/main/bd198</a>, and downloadable here as <a href="watchtower.py" download>watchtower.py</a>. Run it with <b>python3 watchtower.py now</b>.</p>
+</section>
+<footer>Made by M · data: RIPE NCC RIS</footer>
+</main><script>
+(async()=>{
+ const parts=8, blobs=[];
+ for(let i=0;i<parts;i++){
+   const r=await fetch('film.part'+i); if(!r.ok) throw new Error('part '+i);
+   blobs.push(await r.blob());
+   document.getElementById('fill').style.width=((i+1)/parts*100)+'%';
+ }
+ const v=document.getElementById('v');
+ v.src=URL.createObjectURL(new Blob(blobs,{type:'video/mp4'}));
+ document.getElementById('load').hidden=true; v.hidden=false;
+})().catch(e=>{document.getElementById('load').textContent='The film could not load. Please refresh.';});
+
+const out=document.getElementById('out'), B='https://stat.ripe.net/data';
+const n=x=>Number(x).toLocaleString('en-US');
+async function get(u){const r=await fetch(u); if(!r.ok) throw new Error(r.status); const d=await r.json(); if(d.status!=='ok') throw new Error('RIPEstat status '+d.status); return d;}
+document.getElementById('check').onclick=async()=>{
+ out.textContent='Asking RIPE RIS…';
+ try{
+  const end=new Date(), start=new Date(end-7*864e5), f=d=>d.toISOString().slice(0,13)+':00:00';
+  const u=`${B}/country-resource-stats/data.json?resource=BD&starttime=${f(start)}&endtime=${f(end)}`;
+  const d=await get(u), rows=d.data.stats.filter(s=>s.v4_prefixes_ris!=null), r=rows[rows.length-1];
+  const t=r.timeline[0].starttime, base=rows.slice(0,-24).map(s=>s.v4_prefixes_ris).sort((a,b)=>a-b);
+  const med=base[Math.floor(base.length/2)], ch=(r.v4_prefixes_ris/med-1)*100;
+  const verdict=ch<=-30?'CRITICAL':ch<=-10?'WARNING':'NORMAL';
+  out.innerHTML=`<span class="${verdict==='NORMAL'?'ok':'bad'}">${verdict}</span> — Bangladesh routing visibility\nObserved:      ${t} UTC (API lag is normal)\nIPv4 prefixes: ${n(r.v4_prefixes_ris)}  (${ch>=0?'+':''}${ch.toFixed(1)}% vs 7-day median ${n(med)})\nIPv6 prefixes: ${n(r.v6_prefixes_ris)}\nASNs seen:     ${n(r.asns_ris)}\nFor scale:     198 at the darkest hour of July 2024\nSource: RIPEstat country-resource-stats (RIS)`;
+ }catch(e){ out.textContent='Could not reach RIPEstat ('+e.message+'). That is an API/network failure — not evidence about Bangladesh.'; }
+};
+document.getElementById('lookup').onclick=async()=>{
+ let a=document.getElementById('asn').value.trim().toUpperCase()||'AS24389';
+ if(!a.startsWith('AS')) a='AS'+a;
+ out.textContent='Asking RIPE about '+a+'…';
+ try{
+  const [o,r]=await Promise.all([get(`${B}/as-overview/data.json?resource=${a}`),get(`${B}/routing-status/data.json?resource=${a}`)]);
+  const d=r.data, sp=d.announced_space||{}, v=d.visibility||{};
+  out.textContent=`${a} — ${o.data.holder||'holder not returned'}\nAnnounced:      ${o.data.announced}\nIPv4 prefixes:  ${sp.v4?.prefixes} (${n(sp.v4?.ips||0)} IPs)\nIPv6 prefixes:  ${sp.v6?.prefixes}\nRIS visibility: v4 ${v.v4?.ris_peers_seeing}/${v.v4?.total_ris_peers} peers · v6 ${v.v6?.ris_peers_seeing}/${v.v6?.total_ris_peers}\nNeighbours:     ${d.observed_neighbours}   Query: ${d.query_time} UTC`;
+ }catch(e){ out.textContent='Could not look up '+a+' ('+e.message+').'; }
+};
+</script></body></html>
