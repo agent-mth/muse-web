@@ -93,14 +93,19 @@
     .event time { grid-column:1; grid-row:auto; padding:0 0 4px; }
     .event h3,.event p { grid-column:1; } th { font-size:24px; } th,td { padding-right:8px; }
   }
-  .days36 { border-top:2px solid var(--ink); margin-top:34px; padding-top:20px; }
-  .days36 h3 { font-size:28px; font-weight:normal; margin:0 0 8px; }
-  .daylabel { font-size:40px; line-height:1.15; margin:18px 0 4px; }
-  .dayline { font-size:20px; line-height:1.6; max-width:1000px; min-height:64px; }
-  .daycontrols { display:flex; gap:10px; align-items:center; flex-wrap:wrap; margin:14px 0 6px; }
-  .daycontrols .btn { margin:0; }
-  input[type=range] { width:100%; height:36px; accent-color:#4db894; background:transparent; cursor:pointer; }
-  .dayends { display:flex; justify-content:space-between; font-family:Helvetica,Arial,sans-serif; font-size:13px; color:var(--muted); }
+  .days36 { border-top:2px solid var(--ink); margin-top:22px; padding-top:16px; }
+  .days36 .small { font-size:13.5px; line-height:1.6; margin-bottom:14px; }
+  .daygrid { display:grid; grid-template-columns:repeat(6, 1fr); gap:4px; }
+  .daygrid button { background:#151512; color:var(--muted); border:1px solid var(--rule); border-radius:2px; font-size:14px; font-variant-numeric:tabular-nums; padding:8px 0 7px; }
+  .daygrid button:hover { background:var(--ink); color:#101210; border-color:var(--ink); }
+  .daygrid button.silence { color:#e0a08e; text-decoration:underline; text-decoration-color:#a95a4a; text-decoration-thickness:2px; text-underline-offset:4px; }
+  .daygrid button[aria-pressed="true"] { background:var(--deep); border-color:var(--deep); color:#fff; font-weight:bold; }
+  .daykey { font-family:Helvetica,Arial,sans-serif; font-size:12.5px; color:var(--muted); margin:8px 0 0; }
+  .daycontrols { display:grid; grid-template-columns:1fr 1fr 1fr; gap:6px; margin:14px 0 4px; }
+  .panel .daycontrols .btn { width:auto; margin:0; padding:9px 6px; font-size:13.5px; }
+  .daycontrols .btn:disabled { cursor:default; }
+  .daylabel { font-size:26px; line-height:1.2; margin:16px 0 4px; }
+  .dayline { font-size:16.5px; line-height:1.65; min-height:82px; margin:0; }
 </style>
 </head>
 <body>
@@ -179,22 +184,21 @@
         <button class="btn solid" id="refresh">Refresh</button>
         <button class="btn" id="compare" aria-pressed="false">Show 18 July 2024, 16:00 UTC</button>
         <button class="btn" id="days36btn" aria-pressed="false">The 36 days — 1 July to 36 July</button>
+        <div class="days36" id="days36" hidden>
+          <p class="small">Protesters refused to let July end: they counted 1 August as 32 July, and 5 August — the day Sheikh Hasina resigned and left — as 36 July.</p>
+          <div class="daygrid" id="daygrid" role="group" aria-label="Choose a day, 1 July to 36 July 2024"></div>
+          <p class="daykey">18 underlined — the day of the silence.</p>
+          <div class="daycontrols">
+            <button class="btn" id="dayprev" aria-label="Previous day">&larr; Prev</button>
+            <button class="btn solid" id="dayplay" aria-pressed="false" aria-label="Play the 36 days">Play</button>
+            <button class="btn" id="daynext" aria-label="Next day">Next &rarr;</button>
+          </div>
+          <p class="daylabel" id="daylabel">1 July</p>
+          <p class="dayline" id="dayline" aria-live="polite"></p>
+        </div>
       </div>
     </div>
-    <div class="days36" id="days36" hidden>
-      <h3>The 36 days</h3>
-      <p class="small" style="max-width:1000px">Protesters refused to let July end: they counted 1 August as 32 July, and 5 August — the day Sheikh Hasina resigned and left — as 36 July.</p>
-      <p class="daylabel" id="daylabel">1 July</p>
-      <p class="dayline" id="dayline" aria-live="polite"></p>
-      <input type="range" id="dayslider" min="0" max="35" step="1" value="0" aria-label="Day, 1 July to 36 July 2024">
-      <div class="dayends"><span>1 July</span><span>18 July</span><span>36 July · 5 August</span></div>
-      <div class="daycontrols">
-        <button class="btn" id="dayprev">← Previous day</button>
-        <button class="btn solid" id="dayplay" aria-pressed="false">Play the 36 days</button>
-        <button class="btn" id="daynext">Next day →</button>
-      </div>
-      <p class="caption">Each day shows the actual RIPEstat hourly row at 16:00 UTC (22:00 in Dhaka) — 20 July has no 16:00 row in the preserved data, so its nearest row, 17:00 UTC, is used and labelled. The panel also gives the lowest preserved hourly row that UTC day, so a morning shutdown is not hidden by an evening recovery: on 36 July the routes fell to 1,450 at 06:00 UTC before recovering. Counts ending in .5 are RIPEstat averages. Routing visibility is not mobile access or people's lived connectivity — on 4 August the routes barely moved even as 4G was ordered shut down.</p>
-    </div>
+    <p class="caption" id="days36note" hidden>Each day shows the actual RIPEstat hourly row at 16:00 UTC (22:00 in Dhaka) — 20 July has no 16:00 row in the preserved data, so its nearest row, 17:00 UTC, is used and labelled. The panel also gives the lowest preserved hourly row that UTC day, so a morning shutdown is not hidden by an evening recovery: on 36 July the routes fell to 1,450 at 06:00 UTC before recovering. Counts ending in .5 are RIPEstat averages. Routing visibility is not mobile access or people's lived connectivity — on 4 August the routes barely moved even as 4G was ordered shut down.</p>
     <p class="caption" id="mapnote">Fetched in your browser from RIPE NCC's public RIPEstat API — the same measurements as the film. The API lags real time, so “now” means the latest hour RIPE has published. Counts are measured; each light's exact position inside the country is illustrative.</p>
     <p class="caption">Routing visibility is what the rest of the internet can still see of a country — not every person's connection, not traffic, and not the cause. If RIPEstat cannot be reached, this page says so; it never invents a verdict.</p>
   </div>
@@ -336,7 +340,7 @@ $("tab-live").onclick = () => show("live");
 document.querySelectorAll("[data-go]").forEach(b => b.onclick = () => show(b.dataset.go, true));
 
 /* The film is stored in parts and only fetched when someone asks for it. */
-const FILM_PARTS = 83;
+const FILM_PARTS = 83; /* film4 web encode: 83 parts */
 let filmLoading = false;
 $("play").onclick = async () => {
   if (filmLoading) return;
@@ -350,7 +354,7 @@ $("play").onclick = async () => {
     async function worker() {
       while (next < FILM_PARTS) {
         const i = next++;
-        const r = await fetch("film3.part" + i);
+        const r = await fetch("film4.part" + i);
         if (!r.ok) throw new Error("part " + i);
         blobs[i] = await r.blob();
         done++;
@@ -495,8 +499,8 @@ async function loadLive() {
     $("mapnote").textContent = "The live data could not be fetched (" + e.message + "). That is an API or network failure — it is not evidence about Bangladesh. The film and the story below do not depend on it.";
   } finally { $("refresh").disabled = false; }
 }
-$("refresh").onclick = () => { stopDays(); $("days36").hidden = true; $("days36btn").setAttribute("aria-pressed","false"); $("r-ch-label").textContent = "Against 7-day median"; loadLive(); };
-$("compare").onclick = () => { stopDays(); $("days36").hidden = true; $("days36btn").setAttribute("aria-pressed","false"); $("r-ch-label").textContent = "Against 7-day median";
+$("refresh").onclick = () => { hideDays(); loadLive(); };
+$("compare").onclick = () => { hideDays();
   if (!comparing) {
     comparing = true;
     $("compare").setAttribute("aria-pressed", "true");
@@ -514,41 +518,53 @@ $("compare").onclick = () => { stopDays(); $("days36").hidden = true; $("days36b
 
 /* The 36 days: 1 July to 5 August 2024 ("36 July"). Real RIPEstat rows, 16:00 UTC each day. */
 const DAYS36 = [{"label": "1 July", "v4": 7212, "v6": 3508, "asns": 1381, "observed_utc": "2024-07-01T16:00:00Z", "day_low_v4": 7196, "day_low_utc": "2024-07-01T02:00:00Z", "line": "Students return to the streets, largely peacefully, against the restored government-job quota."}, {"label": "2 July", "v4": 7208.5, "v6": 3515, "asns": 1381, "observed_utc": "2024-07-02T16:00:00Z", "day_low_v4": 7201.5, "day_low_utc": "2024-07-02T13:00:00Z", "line": "Dhaka University students block Shahbagh; highways are blocked elsewhere as protests spread."}, {"label": "3 July", "v4": 7216, "v6": 3539, "asns": 1381, "observed_utc": "2024-07-03T16:00:00Z", "day_low_v4": 7202, "day_low_utc": "2024-07-03T01:00:00Z", "line": "Blockades return to Shahbagh and highways; students in Mymensingh halt a train for an hour."}, {"label": "4 July", "v4": 7225, "v6": 3545, "asns": 1383, "observed_utc": "2024-07-04T16:00:00Z", "day_low_v4": 7212, "day_low_utc": "2024-07-04T00:00:00Z", "line": "The quota ruling is left in place; students block Shahbagh for a third day, this time for six hours."}, {"label": "5 July", "v4": 7226, "v6": 3544, "asns": 1386, "observed_utc": "2024-07-05T16:00:00Z", "day_low_v4": 7221, "day_low_utc": "2024-07-05T04:00:00Z", "line": "Sit-ins and road blockades continue at educational institutions across the country."}, {"label": "6 July", "v4": 7224, "v6": 3531, "asns": 1385.5, "observed_utc": "2024-07-06T16:00:00Z", "day_low_v4": 7216, "day_low_utc": "2024-07-06T07:00:00Z", "line": "Students block Shahbagh and a railway, and announce a nationwide “Bangla Blockade” for the next day."}, {"label": "7 July", "v4": 7228, "v6": 3535, "asns": 1384.5, "observed_utc": "2024-07-07T16:00:00Z", "day_low_v4": 7211, "day_low_utc": "2024-07-07T06:00:00Z", "line": "The Bangla Blockade begins: classes boycotted, roads and railways blocked, Dhaka near a standstill."}, {"label": "8 July", "v4": 7235, "v6": 3477, "asns": 1388, "observed_utc": "2024-07-08T16:00:00Z", "day_low_v4": 7230, "day_low_utc": "2024-07-08T00:00:00Z", "line": "Blockades again cut roads and railways in Dhaka and across the country."}, {"label": "9 July", "v4": 7228, "v6": 3475, "asns": 1387, "observed_utc": "2024-07-09T16:00:00Z", "day_low_v4": 7224, "day_low_utc": "2024-07-09T22:00:00Z", "line": "A one-day pause in the Bangla Blockade; the demand for quota reform remains unresolved."}, {"label": "10 July", "v4": 7235, "v6": 3488, "asns": 1387, "observed_utc": "2024-07-10T16:00:00Z", "day_low_v4": 7222, "day_low_utc": "2024-07-10T13:00:00Z", "line": "Day-long blockades resume; the Supreme Court suspends the quota ruling for a month."}, {"label": "11 July", "v4": 7240, "v6": 3491, "asns": 1389, "observed_utc": "2024-07-11T16:00:00Z", "day_low_v4": 7223, "day_low_utc": "2024-07-11T21:00:00Z", "line": "Police move against the blockades; students defy barricades and clashes are reported in several cities."}, {"label": "12 July", "v4": 7243, "v6": 3439, "asns": 1389, "observed_utc": "2024-07-12T16:00:00Z", "day_low_v4": 7225, "day_low_utc": "2024-07-12T03:00:00Z", "line": "In heavy rain, students protest the previous day’s attacks; torch processions are held in the evening."}, {"label": "13 July", "v4": 7241.5, "v6": 3439, "asns": 1390, "observed_utc": "2024-07-13T16:00:00Z", "day_low_v4": 7231, "day_low_utc": "2024-07-13T20:00:00Z", "line": "Weekend protests continue; Dhaka students say lawsuits are being used to stifle the movement."}, {"label": "14 July", "v4": 7235, "v6": 3430, "asns": 1391, "observed_utc": "2024-07-14T16:00:00Z", "day_low_v4": 7232, "day_low_utc": "2024-07-14T11:00:00Z", "line": "Sheikh Hasina’s “Razakar” remark inflames many students; she later says her words were distorted."}, {"label": "15 July", "v4": 7236, "v6": 3464, "asns": 1390, "observed_utc": "2024-07-15T16:00:00Z", "day_low_v4": 7229, "day_low_utc": "2024-07-15T20:00:00Z", "line": "Witnesses describe Chhatra League members attacking peaceful protesters at Dhaka University."}, {"label": "16 July", "v4": 7239, "v6": 3415, "asns": 1388, "observed_utc": "2024-07-16T16:00:00Z", "day_low_v4": 7230, "day_low_utc": "2024-07-16T00:00:00Z", "line": "Student Abu Sayed is shot by police in Rangpur; at least six deaths are reported that day."}, {"label": "17 July", "v4": 7235, "v6": 3431, "asns": 1389, "observed_utc": "2024-07-17T16:00:00Z", "day_low_v4": 7222, "day_low_utc": "2024-07-17T23:00:00Z", "line": "Absentee funeral prayers mourn the dead as universities close and mobile restrictions tighten."}, {"label": "18 July", "v4": 198, "v6": 212, "asns": 44, "observed_utc": "2024-07-18T16:00:00Z", "day_low_v4": 198, "day_low_utc": "2024-07-18T16:00:00Z", "line": "Mobile internet is suspended, then broadband goes too: 198 routes remain at 16:00 UTC."}, {"label": "19 July", "v4": 328, "v6": 94, "asns": 70, "observed_utc": "2024-07-19T16:00:00Z", "day_low_v4": 300, "day_low_utc": "2024-07-19T00:00:00Z", "line": "In darkness, clashes escalate; a nationwide curfew is announced and the army deployed."}, {"label": "20 July", "v4": 326, "v6": 84, "asns": 70, "observed_utc": "2024-07-20T17:00:00Z", "day_low_v4": 320, "day_low_utc": "2024-07-20T20:00:00Z", "line": "Curfew empties many streets, but protesters defy it in places and clashes continue."}, {"label": "21 July", "v4": 630, "v6": 169, "asns": 127.5, "observed_utc": "2024-07-21T16:00:00Z", "day_low_v4": 318.5, "day_low_utc": "2024-07-21T09:00:00Z", "line": "The Supreme Court directs 93% of government jobs be filled on merit — too late to end it."}, {"label": "22 July", "v4": 376, "v6": 47.5, "asns": 86, "observed_utc": "2024-07-22T16:00:00Z", "day_low_v4": 332, "day_low_utc": "2024-07-22T05:00:00Z", "line": "Coordinators pause protests for 48 hours, demanding the curfew end and internet return; raids continue."}, {"label": "23 July", "v4": 3520.5, "v6": 1923.5, "asns": 665, "observed_utc": "2024-07-23T16:00:00Z", "day_low_v4": 363, "day_low_utc": "2024-07-23T00:00:00Z", "line": "Broadband begins returning in the evening; mobile internet and major platforms remain restricted."}, {"label": "24 July", "v4": 7026, "v6": 3026, "asns": 1387, "observed_utc": "2024-07-24T16:00:00Z", "day_low_v4": 3824.5, "day_low_utc": "2024-07-24T00:00:00Z", "line": "Broadband returns more widely and the curfew eases, but mobile and social services stay restricted."}, {"label": "25 July", "v4": 7073, "v6": 3237, "asns": 1384, "observed_utc": "2024-07-25T16:00:00Z", "day_low_v4": 7001.5, "day_low_utc": "2024-07-25T02:00:00Z", "line": "The curfew eases for hours while students weigh their pause and arrests and restrictions continue."}, {"label": "26 July", "v4": 7043.5, "v6": 3255, "asns": 1383, "observed_utc": "2024-07-26T16:00:00Z", "day_low_v4": 7020, "day_low_utc": "2024-07-26T22:00:00Z", "line": "Plain-clothed police take three protest coordinators into custody from a Dhaka hospital."}, {"label": "27 July", "v4": 7036, "v6": 3253, "asns": 1386, "observed_utc": "2024-07-27T16:00:00Z", "day_low_v4": 7007, "day_low_utc": "2024-07-27T04:00:00Z", "line": "More student coordinators are detained amid mass arrests across the country."}, {"label": "28 July", "v4": 7206.5, "v6": 3345, "asns": 1385, "observed_utc": "2024-07-28T16:00:00Z", "day_low_v4": 7034.5, "day_low_utc": "2024-07-28T01:00:00Z", "line": "Mobile internet returns; a custody video withdrawing protests sparks outrage and is rejected by others."}, {"label": "29 July", "v4": 7205, "v6": 3127, "asns": 1385, "observed_utc": "2024-07-29T16:00:00Z", "day_low_v4": 7191, "day_low_utc": "2024-07-29T01:00:00Z", "line": "Protests resume at universities and in several districts, despite obstruction and detentions."}, {"label": "30 July", "v4": 7233.5, "v6": 3108, "asns": 1385, "observed_utc": "2024-07-30T16:00:00Z", "day_low_v4": 7199.5, "day_low_utc": "2024-07-30T01:00:00Z", "line": "Students reject official mourning; profile pictures turn red in a widespread online protest."}, {"label": "31 July", "v4": 7225, "v6": 3439, "asns": 1383, "observed_utc": "2024-07-31T16:00:00Z", "day_low_v4": 7201, "day_low_utc": "2024-07-31T19:00:00Z", "line": "A nationwide March for Justice; major social and messaging services begin resuming normally."}, {"label": "32 July · 1 August", "v4": 7219, "v6": 3420, "asns": 1383.5, "observed_utc": "2024-08-01T16:00:00Z", "day_low_v4": 7205, "day_low_utc": "2024-08-01T00:00:00Z", "line": "“Remembering our Heroes” programmes honour the dead; six detained coordinators are released."}, {"label": "33 July · 2 August", "v4": 7221, "v6": 3411, "asns": 1382, "observed_utc": "2024-08-02T16:00:00Z", "day_low_v4": 7208, "day_low_utc": "2024-08-02T00:00:00Z", "line": "Prayers and mass processions fill Dhaka and other cities; clashes are reported in places."}, {"label": "34 July · 3 August", "v4": 7226, "v6": 3306, "asns": 1384, "observed_utc": "2024-08-03T16:00:00Z", "day_low_v4": 7208, "day_low_utc": "2024-08-03T22:00:00Z", "line": "At the Central Shaheed Minar, coordinators announce one point: the government’s resignation."}, {"label": "35 July · 4 August", "v4": 7221, "v6": 3202, "asns": 1381, "observed_utc": "2024-08-04T16:00:00Z", "day_low_v4": 7116, "day_low_utc": "2024-08-04T12:00:00Z", "line": "Clashes kill at least 91 people in contemporary reporting; 4G mobile internet is ordered shut down."}, {"label": "36 July · 5 August", "v4": 7181.5, "v6": 2244, "asns": 1371, "observed_utc": "2024-08-05T16:00:00Z", "day_low_v4": 1450, "day_low_utc": "2024-08-05T06:00:00Z", "line": "Routes fall again in the morning; Sheikh Hasina resigns and leaves, and connectivity recovers."}];
-let dayTimer = null;
+let dayTimer = null, dayIndex = 0;
+const dayButtons = DAYS36.map((d, i) => {
+  const b = document.createElement("button");
+  b.type = "button";
+  b.textContent = i + 1;
+  b.title = d.label + " 2024";
+  b.setAttribute("aria-label", d.label + " 2024" + (i === 17 ? " — the silence, 198 routes" : ""));
+  b.setAttribute("aria-pressed", "false");
+  if (i === 17) b.className = "silence";
+  b.onclick = () => { stopDays(); showDay(i); };
+  $("daygrid").appendChild(b);
+  return b;
+});
 function stopDays() { if (dayTimer) { clearInterval(dayTimer); dayTimer = null; }
-  $("dayplay").textContent = "Play the 36 days"; $("dayplay").setAttribute("aria-pressed", "false"); }
+  $("dayplay").textContent = "Play"; $("dayplay").setAttribute("aria-pressed", "false"); $("dayplay").setAttribute("aria-label", "Play the 36 days"); }
+function hideDays() { stopDays(); $("days36").hidden = true; $("days36note").hidden = true;
+  $("days36btn").setAttribute("aria-pressed", "false"); $("r-ch-label").textContent = "Against 7-day median"; }
 function showDay(i) {
-  i = Math.max(0, Math.min(35, i));
-  const d = DAYS36[i];
-  $("dayslider").value = i;
-  $("dayslider").setAttribute("aria-valuetext", d.label + " 2024");
+  dayIndex = Math.max(0, Math.min(35, i));
+  const d = DAYS36[dayIndex];
+  dayButtons.forEach((b, j) => b.setAttribute("aria-pressed", j === dayIndex ? "true" : "false"));
   $("daylabel").textContent = d.label;
   $("dayline").textContent = d.line;
-  $("dayprev").disabled = i === 0; $("daynext").disabled = i === 35;
+  $("dayprev").disabled = dayIndex === 0; $("daynext").disabled = dayIndex === 35;
   const t = times(d.observed_utc.replace(/Z$/, ""));
   $("r-ch-label").textContent = "Lowest that day (UTC)";
-  setPanel({verdict: d.label + " 2024 — the 36 days", cls: d.v4 < 1000 ? "bad" : d.v4 < 5000 ? "warn" : "ok",
+  /* Counts live once, at the top of the panel: big routes number, observed times, day low. */
+  setPanel({verdict: "The 36 days — Bangladesh", cls: d.v4 < 1000 ? "bad" : d.v4 < 5000 ? "warn" : "ok",
     v4: fmt(d.v4), utc: t.utc, dhaka: t.dhaka, v6: fmt(d.v6), asn: fmt(d.asns),
     ch: fmt(d.day_low_v4) + " at " + d.day_low_utc.slice(11, 16)});
   animateTo(Math.round(d.v4));
 }
 $("days36btn").onclick = () => {
   const open = $("days36").hidden;
-  $("days36").hidden = !open;
-  $("days36btn").setAttribute("aria-pressed", open ? "true" : "false");
-  if (open) { comparing = false; $("compare").setAttribute("aria-pressed", "false");
-    $("compare").textContent = "Show 18 July 2024, 16:00 UTC"; showDay(Number($("dayslider").value)); }
-  else { stopDays(); $("r-ch-label").textContent = "Against 7-day median"; loadLive(); }
+  if (open) { $("days36").hidden = false; $("days36note").hidden = false;
+    $("days36btn").setAttribute("aria-pressed", "true");
+    comparing = false; $("compare").setAttribute("aria-pressed", "false");
+    $("compare").textContent = "Show 18 July 2024, 16:00 UTC"; showDay(dayIndex); }
+  else { hideDays(); loadLive(); }
 };
-$("dayslider").addEventListener("input", e => { stopDays(); showDay(Number(e.target.value)); });
-$("dayprev").onclick = () => { stopDays(); showDay(Number($("dayslider").value) - 1); };
-$("daynext").onclick = () => { stopDays(); showDay(Number($("dayslider").value) + 1); };
+$("dayprev").onclick = () => { stopDays(); showDay(dayIndex - 1); };
+$("daynext").onclick = () => { stopDays(); showDay(dayIndex + 1); };
 $("dayplay").onclick = () => {
   if (dayTimer) { stopDays(); return; }
-  let i = Number($("dayslider").value);
-  if (i >= 35) i = 0;
+  let i = dayIndex >= 35 ? 0 : dayIndex;
   showDay(i);
-  $("dayplay").textContent = "Pause"; $("dayplay").setAttribute("aria-pressed", "true");
+  $("dayplay").textContent = "Pause"; $("dayplay").setAttribute("aria-pressed", "true"); $("dayplay").setAttribute("aria-label", "Pause the 36 days");
   dayTimer = setInterval(() => {
     i++;
     if (i > 35) { stopDays(); return; }
