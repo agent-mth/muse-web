@@ -1,0 +1,535 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>July 2024 — When Bangladesh Went Silent</title>
+<meta name="description" content="In July 2024, during a student movement and a violent crackdown, Bangladesh was cut off from the internet. A film and a live map drawn from RIPE NCC's real routing measurements, with the story of what happened.">
+<meta name="theme-color" content="#faf7f0">
+<meta property="og:title" content="July 2024 — When Bangladesh Went Silent">
+<meta property="og:description" content="6,595 routes visible. Two hours later, 198. The story of Bangladesh's July 2024 shutdown, told through the global routing system's own measurements — and a live map of the country now.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="poster.jpg">
+<style>
+  body {
+    margin: 0;
+    background: #faf7f0;
+    color: #1c1a17;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 17px;
+    line-height: 1.7;
+  }
+  main { max-width: 740px; margin: 0 auto; padding: 0 22px 64px; }
+  a { color: #006a4e; text-underline-offset: 3px; }
+  a:hover { color: #1c1a17; }
+  :focus-visible { outline: 2px solid #006a4e; outline-offset: 3px; }
+  [hidden] { display: none !important; }
+  button { font-family: Helvetica, Arial, sans-serif; cursor: pointer; }
+
+  /* Masthead */
+  header { border-top: 4px solid #1c1a17; margin-top: 18px; padding-top: 10px; }
+  .dateline {
+    display: flex; justify-content: space-between; gap: 16px;
+    font-family: Helvetica, Arial, sans-serif; font-size: 13px; color: #55504a;
+    border-bottom: 1px solid #1c1a17; padding-bottom: 10px;
+  }
+  h1 { font-size: 52px; line-height: 1.12; font-weight: normal; margin: 44px 0 22px; }
+  .lede { font-size: 19px; line-height: 1.75; margin: 0 0 30px; }
+  .choices { margin: 0 0 14px; }
+  .choices button, .btn {
+    border: 1px solid #1c1a17; border-radius: 4px; font-size: 15px;
+    padding: 11px 18px; margin: 0 8px 10px 0; background: #faf7f0; color: #1c1a17;
+  }
+  .choices .primary, .btn.solid { background: #006a4e; border-color: #006a4e; color: #ffffff; }
+  .choices button:hover, .btn:hover { background: #1c1a17; color: #ffffff; }
+  .btn:disabled { opacity: .55; cursor: wait; }
+  .btn[aria-pressed="true"] { background: #1c1a17; color: #ffffff; }
+  .underbuttons { font-size: 15px; color: #55504a; margin: 2px 0 0; }
+
+  section { margin-top: 58px; }
+  h2 {
+    font-size: 30px; line-height: 1.25; font-weight: normal;
+    border-top: 2px solid #1c1a17; padding-top: 16px; margin: 0 0 14px;
+  }
+  h3 { font-size: 20px; line-height: 1.35; margin: 0 0 6px; }
+  p { margin: 0 0 16px; }
+  .small { font-size: 14.5px; line-height: 1.65; color: #55504a; }
+
+  /* Film / map */
+  .tabs { border-bottom: 1px solid #1c1a17; margin-bottom: 20px; }
+  .tabs button {
+    border: 1px solid #1c1a17; border-bottom: 0; border-radius: 4px 4px 0 0;
+    background: #faf7f0; color: #1c1a17; font-size: 15px;
+    padding: 10px 20px; margin-right: 6px;
+  }
+  .tabs button[aria-selected="true"] { background: #1c1a17; color: #ffffff; }
+  .stage { background: #111111; }
+  .stage img, video { width: 100%; display: block; aspect-ratio: 16 / 9; object-fit: cover; background: #111111; }
+  .playrow { padding: 16px 18px 18px; color: #f2eee5; }
+  .playrow p { margin: 0 0 12px; font-size: 16px; }
+  #play {
+    background: #006a4e; color: #ffffff; border: 1px solid #006a4e;
+    border-radius: 4px; font-size: 15px; padding: 11px 20px;
+  }
+  #play:hover { background: #ffffff; color: #111111; }
+  #play:disabled { opacity: .55; cursor: wait; }
+  .bar { height: 6px; background: #3a3a3a; margin-top: 14px; }
+  .bar i { display: block; height: 100%; width: 0; background: #f2eee5; }
+  .caption { font-size: 14.5px; line-height: 1.65; color: #55504a; margin-top: 12px; }
+
+  table { width: 100%; border-collapse: collapse; margin: 26px 0 6px; }
+  th, td { border-top: 1px solid #c9c2b4; border-bottom: 1px solid #c9c2b4; padding: 12px 14px 12px 0; text-align: left; vertical-align: top; }
+  th { font-size: 28px; font-weight: normal; border-bottom: 0; padding-bottom: 2px; }
+  td { font-family: Helvetica, Arial, sans-serif; font-size: 13px; line-height: 1.55; color: #55504a; border-top: 0; }
+
+  details { border-top: 1px solid #c9c2b4; border-bottom: 1px solid #c9c2b4; padding: 14px 0; margin-top: 24px; }
+  summary { cursor: pointer; font-family: Helvetica, Arial, sans-serif; font-size: 15px; }
+  details p { font-size: 15.5px; margin-top: 14px; }
+
+  .mapgrid { display: grid; grid-template-columns: 1fr 250px; gap: 26px; align-items: start; }
+  .mapframe { background: #111111; padding: 10px 6px; }
+  canvas { width: 100%; display: block; }
+  .verdict { font-family: Helvetica, Arial, sans-serif; font-size: 14px; font-weight: bold; color: #006a4e; margin-bottom: 8px; }
+  .verdict.warn, .verdict.bad { color: #1c1a17; }
+  .verdict.wait { color: #55504a; }
+  .bignum { font-size: 46px; line-height: 1.1; margin: 0; }
+  .bignum small { display: block; font-family: Helvetica, Arial, sans-serif; font-size: 13px; color: #55504a; margin: 4px 0 18px; }
+  .rows { border-top: 1px solid #c9c2b4; font-family: Helvetica, Arial, sans-serif; font-size: 13.5px; line-height: 1.5; margin-bottom: 18px; }
+  .rows div { display: flex; justify-content: space-between; gap: 14px; padding: 9px 0; border-bottom: 1px solid #c9c2b4; }
+  .rows span { color: #55504a; }
+  .rows b { text-align: right; font-variant-numeric: tabular-nums; }
+  .panel .btn { display: block; width: 100%; margin: 0 0 10px; }
+
+  /* Chronology, as a newspaper would set it */
+  .event {
+    display: grid; grid-template-columns: 128px 1fr; column-gap: 26px;
+    border-top: 1px solid #c9c2b4; padding: 22px 0 6px;
+  }
+  .event time {
+    grid-column: 1; grid-row: 1 / span 4;
+    font-family: Helvetica, Arial, sans-serif; font-size: 14px; font-weight: bold;
+    color: #006a4e; line-height: 1.5; padding-top: 4px;
+  }
+  .event h3, .event p { grid-column: 2; }
+  .measured { font-size: 15px; line-height: 1.65; color: #3d3a35; border-left: 3px solid #006a4e; padding-left: 14px; }
+
+  .cost { border-top: 2px solid #1c1a17; border-bottom: 1px solid #1c1a17; padding: 22px 0 8px; margin-top: 44px; }
+  .cost h2 { border-top: 0; padding-top: 0; font-size: 27px; }
+  .cost .last { font-size: 19px; }
+
+  ul { padding-left: 22px; margin: 0 0 20px; }
+  li { margin-bottom: 8px; }
+  .sources { font-size: 15.5px; line-height: 1.65; }
+  .sources li { margin-bottom: 12px; }
+
+  footer {
+    margin-top: 64px; border-top: 1px solid #1c1a17; padding-top: 16px;
+    font-family: Helvetica, Arial, sans-serif; font-size: 13.5px; line-height: 1.8; color: #55504a;
+  }
+
+  @media (max-width: 640px) {
+    body { font-size: 16.5px; }
+    h1 { font-size: 38px; margin-top: 32px; }
+    .lede { font-size: 18px; }
+    .mapgrid { grid-template-columns: 1fr; }
+    .event { grid-template-columns: 1fr; }
+    .event time { grid-column: 1; grid-row: auto; padding: 0 0 4px; }
+    .event h3, .event p { grid-column: 1; }
+    th { font-size: 22px; }
+    th, td { padding-right: 8px; }
+  }
+</style>
+</head>
+<body>
+<main>
+
+<header>
+  <div class="dateline"><span>Bangladesh</span><span>July – August 2024</span></div>
+  <h1>When Bangladesh went silent</h1>
+  <p class="lede">In the summer of 2024, students in Bangladesh protested a quota system for government jobs. The protests were met with a violent crackdown — and on <strong>18 July</strong>, the country was cut off from the internet. The world's routers watched it happen: about <strong>6,595 Bangladeshi routes</strong> visible at 14:00 UTC, <strong>198</strong> two hours later. This page tells that story through the measurements themselves.</p>
+  <p class="choices">
+    <button class="primary" data-go="film">Watch the film</button>
+    <button data-go="live">Live map of Bangladesh</button>
+  </p>
+  <p class="underbuttons">The film is 2 minutes 59 seconds long. Or <a href="#story">read what happened</a>.</p>
+</header>
+
+<section id="stage" aria-label="Film and live map">
+  <div class="tabs" role="tablist" aria-label="Choose film or live map">
+    <button role="tab" id="tab-film" aria-selected="true" aria-controls="view-film">Film</button>
+    <button role="tab" id="tab-live" aria-selected="false" aria-controls="view-live">Live map</button>
+  </div>
+
+  <div id="view-film" role="tabpanel" aria-labelledby="tab-film">
+    <div class="stage">
+      <div id="posterwrap">
+        <img src="poster.jpg" alt="Bangladesh outlined in thousands of small lights, from the film">
+        <div class="playrow">
+          <p id="playmsg">When Bangladesh Went Silent — 2 minutes 59 seconds, drawn from RIPE NCC's hourly routing measurements. Headphones if you can.</p>
+          <button id="play">Play the film</button>
+          <div class="bar" id="loadbar" hidden><i id="fill"></i></div>
+        </div>
+      </div>
+      <video id="v" controls playsinline preload="auto" hidden aria-label="When Bangladesh Went Silent, an animated film driven by RIPE NCC routing measurements"></video>
+    </div>
+
+    <table>
+      <tr><th>7,245</th><th>198</th><th>6,977</th></tr>
+      <tr>
+        <td>IPv4 prefixes visible<br>17 July 2024, 15:00 UTC</td>
+        <td>18 July, 16:00 UTC<br>the silence</td>
+        <td>24 July, 12:00 UTC<br>the lights return</td>
+      </tr>
+    </table>
+    <p class="caption">The picture is animation drawn by code; what drives it is evidence. One light stands for each Bangladeshi IPv4 prefix RIPE NCC's collectors could see, hour by hour. The lights are routes, not people.</p>
+
+    <details>
+      <summary>Transcript of the narration</summary>
+      <p><strong>0:00–0:02</strong> — Title card: &quot;July 2024 — When Bangladesh went silent.&quot; The lights come up over the outline of Bangladesh.</p>
+<p><strong>0:02</strong> — &quot;This is Bangladesh, as the world&#x27;s routers could see it. One light for every I P version four prefix: a route announced to the global internet. In early July, twenty twenty-four, there were more than seven thousand, two hundred.&quot;</p>
+<p><strong>0:16</strong> — &quot;It began with jobs. In June, the High Court effectively restored a thirty percent quota in government recruitment for children and grandchildren of freedom fighters. From the first of July, students returned to the streets, at first largely peacefully.&quot;</p>
+<p><strong>0:32</strong> — &quot;On the fourteenth, a remark by Prime Minister Sheikh Hasina, asking whether grandchildren of Razakars should receive quota benefits instead, inflamed many students. She later said her words had been distorted. On the fifteenth, witnesses described Chhatra League members attacking peaceful protesters at Dhaka University. On the sixteenth, student Abu Sayed was shot by police in Rangpur. At least six deaths were reported that day.&quot;</p>
+<p><strong>1:00</strong> — &quot;Mobile throttling and restrictions followed. Yet on the seventeenth, seven thousand two hundred and forty-five routes were still visible. On the eighteenth, mobile internet was suspended, and by evening, broadband had gone too. Listen to the measured hours.&quot;</p>
+<p><strong>1:16–1:22</strong> — No narration. Five measured hours, 18 July 2024, 11:00 → 16:00 UTC. The notes thin with the measured routes: 6,594.5 prefixes at 14:00 UTC → 1,759 at 15:00 → 198 at 16:00.</p>
+<p><strong>1:22–1:26</strong> — Held silence (3.6 seconds). On screen: &quot;The silence — 198 prefixes. 44 networks, where there had been 1,390.&quot; 212 IPv6 prefixes.</p>
+<p><strong>1:26</strong> — &quot;At sixteen hundred U T C, only one hundred and ninety-eight routes remained: forty-four networks, where there had been one thousand three hundred and ninety. A nationwide curfew followed, with the army deployed. On the twenty-first, the Supreme Court directed that ninety-three percent of government jobs be filled on merit. But by then, this was no longer only about quotas. It was about the killings, and justice.&quot;</p>
+<p><strong>1:52</strong> — &quot;Broadband began returning on the twenty-third. By midday on the twenty-fourth, six thousand nine hundred and seventy-seven routes were visible again. Mobile connectivity returned on the twenty-eighth, though major social and messaging services remained blocked or anomalous until the thirty-first.&quot;</p>
+<p><strong>2:10</strong> — &quot;On the third of August, student coordinators announced one point: the resignation of the government. On the fourth, clashes killed at least ninety-one people in contemporary reporting, and four G mobile internet was ordered shut down. On the fifth, the routes fell again. That afternoon, after Sheikh Hasina resigned and left Bangladesh, connectivity recovered.&quot;</p>
+<p><strong>2:32</strong> — &quot;The exact human cost is still disputed. The United Nations Human Rights Office estimated that as many as one thousand four hundred people may have been killed between the fifteenth of July and the fifth of August. Other official counts are lower. The lights here are routes, not people. What went silent was a country of people.&quot;</p>
+<p><strong>2:54–2:59.5</strong> — End card: sources and limits (below). &quot;For the students of July 2024.&quot;</p>
+    </details>
+  </div>
+
+  <div id="view-live" role="tabpanel" aria-labelledby="tab-live" hidden>
+    <div class="mapgrid">
+      <div class="mapframe"><canvas id="map" aria-label="Map of Bangladesh lit by one light per currently visible IPv4 prefix" role="img"></canvas></div>
+      <div class="panel" aria-live="polite">
+        <p class="verdict wait" id="verdict">Asking the world's routers…</p>
+        <p class="bignum"><span id="v4">—</span><small>IPv4 prefixes visible</small></p>
+        <div class="rows">
+          <div><span>Observed (UTC)</span><b id="r-utc">—</b></div>
+          <div><span>Observed (Dhaka)</span><b id="r-dhaka">—</b></div>
+          <div><span>IPv6 prefixes</span><b id="r-v6">—</b></div>
+          <div><span>Networks (ASNs)</span><b id="r-asn">—</b></div>
+          <div><span>Against 7-day median</span><b id="r-ch">—</b></div>
+        </div>
+        <button class="btn solid" id="refresh">Refresh</button>
+        <button class="btn" id="compare" aria-pressed="false">Show 18 July 2024, 16:00 UTC</button>
+      </div>
+    </div>
+    <p class="caption" id="mapnote">Fetched in your browser from RIPE NCC's public RIPEstat API — the same measurements as the film. The API lags real time, so “now” means the latest hour RIPE has published. Counts are measured; each light's exact position inside the country is illustrative.</p>
+    <p class="caption">Routing visibility is what the rest of the internet can still see of a country — not every person's connection, not traffic, and not the cause. If RIPEstat cannot be reached, this page says so; it never invents a verdict.</p>
+  </div>
+</section>
+
+<section id="story">
+  <h2>What happened</h2>
+  <p>The shutdown was not a technical accident. It came in the middle of a student movement and a crackdown that changed Bangladesh. Dates are local (Dhaka) unless a measurement is marked UTC.</p>
+  <div class="timeline">
+    <article class="event">
+      <time>June 2024</time>
+      <h3>A quota returns</h3>
+      <p>After student protests in 2018, the government had abolished quotas in first- and second-class government recruitment. On <strong>5 June 2024</strong>, the High Court declared that decision illegal in relation to the 30% quota for children and grandchildren of freedom fighters, effectively restoring it.</p>
+    </article>
+    <article class="event">
+      <time>Early July</time>
+      <h3>Students take to the streets</h3>
+      <p>Large, initially largely peaceful student protests resumed from 1 July, coordinated under the banner translated as Students Against Discrimination, or the Anti-Discrimination Student Movement — including nationwide “Bangla Blockade” actions.</p>
+    </article>
+    <article class="event">
+      <time>14 July</time>
+      <h3>A remark that inflamed a country</h3>
+      <p>At a press conference, Prime Minister Sheikh Hasina asked whether, if grandchildren of freedom fighters did not receive quota benefits, grandchildren of Razakars — collaborators with Pakistan's army in 1971 — should receive them instead. Many students understood the remark as directed at them; Hasina later said her words had been distorted.</p>
+    </article>
+    <article class="event">
+      <time>15 July</time>
+      <h3>Attack at Dhaka University</h3>
+      <p>Witnesses told Amnesty International that people they identified as Bangladesh Chhatra League members attacked peaceful quota-reform protesters at Dhaka University with rods, sticks and clubs. Amnesty verified videos of attacks on students.</p>
+    </article>
+    <article class="event">
+      <time>16 July</time>
+      <h3>Abu Sayed</h3>
+      <p>Begum Rokeya University student <strong>Abu Sayed</strong> was shot by police in Rangpur; the UN Human Rights Office later found reasonable grounds to believe he was deliberately killed extrajudicially. Contemporary media reported at least six deaths that day. Footage of Abu Sayed standing before the police became one of the movement's defining images.</p>
+    </article>
+    <article class="event">
+      <time>15 – 17 July</time>
+      <h3>The network begins to thin</h3>
+      <p>Restrictions began before the national blackout: reported mobile throttling, area-based 3G/4G shutdowns around universities, and measured interference with Facebook on major mobile networks.</p>
+      <p class="measured">Measured by RIPE: <b>7,245</b> IPv4 prefixes still visible on 17 July at 15:00 UTC — the country, almost fully lit, one day before.</p>
+    </article>
+    <article class="event">
+      <time>18 July</time>
+      <h3>The silence</h3>
+      <p>Mobile internet was suspended in the early hours. By that evening, broadband had gone offline too, and Cloudflare observed national traffic and announced IP space fall to near zero. The ICT state minister at the time pointed to fire affecting Mohakhali data centres; a later ministry-appointed committee's preliminary report said no data-centre fire caused the blackout, and that operators had been directed, through the regulator BTRC, to shut services down.</p>
+      <p class="measured">Measured by RIPE: <b>6,594.5</b> prefixes at 14:00 UTC → <b>1,759</b> at 15:00 → <b>198</b> at 16:00 UTC, with 44 networks where there had been 1,390.</p>
+    </article>
+    <article class="event">
+      <time>19 – 20 July</time>
+      <h3>Curfew</h3>
+      <p>A nationwide curfew was announced on 19 July and took effect at midnight into 20 July, with the army deployed. Contemporary reporting described shoot-on-sight orders; the exact wording of any firing order remains a matter of report, not published record.</p>
+    </article>
+    <article class="event">
+      <time>21 July</time>
+      <h3>The court rules — too late to end it</h3>
+      <p>The Supreme Court's Appellate Division set aside the High Court reinstatement and directed that 93% of government jobs be filled on merit. But by then the movement was no longer only about quotas. It was about the killings, and justice for them.</p>
+    </article>
+    <article class="event">
+      <time>23 – 31 July</time>
+      <h3>The lights return, slowly</h3>
+      <p>Broadband began returning around the evening of 23 July and was more widely restored from 24 July; mobile connectivity returned on 28 July. Major social and messaging services remained blocked or anomalous until they began resuming normally on 31 July.</p>
+      <p class="measured">Measured by RIPE: <b>366</b> prefixes on 23 July at 11:00 UTC → <b>6,977</b> by 24 July at 12:00 UTC.</p>
+    </article>
+    <article class="event">
+      <time>3 August</time>
+      <h3>One point</h3>
+      <p>At Dhaka's Central Shaheed Minar, student coordinators announced a one-point demand: the resignation of the government, alongside a non-cooperation movement.</p>
+    </article>
+    <article class="event">
+      <time>4 August</time>
+      <h3>Darkness again</h3>
+      <p>Clashes across Bangladesh killed at least 91 people in contemporary reporting, including police officers, and authorities again ordered 4G mobile internet shut down.</p>
+    </article>
+    <article class="event">
+      <time>5 August</time>
+      <h3>The country comes back</h3>
+      <p>The army chief announced that Sheikh Hasina had resigned, and she left Bangladesh for India. After a further near-total shutdown that morning, Cloudflare observed broadband recovering around 13:20 local time and mobile connectivity around 14:00. Bangladesh reappeared on the world's routers.</p>
+    </article>
+  </div>
+
+  <div class="cost">
+    <h2>The human cost</h2>
+    <p>The exact toll is still disputed, and this page will not pretend otherwise. In its February 2025 report, the <strong>UN Human Rights Office</strong> estimated that <strong>as many as 1,400 people</strong> may have been killed between 15 July and 5 August 2024, that as many as <strong>12–13% of those killed were children</strong>, and that thousands were injured — the vast majority shot by security forces. It also reported more than 11,700 arbitrary arrests or detentions, and noted that Bangladesh Police reported 44 officers killed.</p>
+    <p>Other counts differ: a Ministry of Health count cited by the UN recorded 841 deaths, and official lists of recognised names have been published and revised since. A list of recognised names is not the same thing as a complete toll.</p>
+    <p class="last">The lights on this page are routes. What went silent in July 2024 was a country of people.</p>
+  </div>
+</section>
+
+<section id="method">
+  <h2>Method, and what this page cannot say</h2>
+  <p>The routing figures come from 832 hourly RIPEstat rows for Bangladesh, 1 July – 10 August 2024 (three hourly segments, each preserved with its source URL and hash). The picture interpolates between hourly rows; the endpoints are exact measurements; counts ending in .5 are RIPEstat averages of adjacent observations, kept as returned.</p>
+  <p>But RIPE RIS sees route announcements, not people, traffic, or causes. The light positions inside the outline are illustrative, the live API lags real time, and the human toll of July 2024 is still contested — so it is shown that way.</p>
+</section>
+
+<section id="sources">
+  <h2>Sources</h2>
+  <p>The routing data is RIPE NCC's; the history is drawn from the reporting and investigations below.</p>
+  <ul class="sources">
+    <li>RIPE NCC RIPEstat, country-resource-stats for Bangladesh (RIS) — hourly rows behind the film (15–28 July segment) and the live map: <a href="https://stat.ripe.net/data/country-resource-stats/data.json?resource=BD&amp;starttime=2024-07-15T00%3A00%3A00&amp;endtime=2024-07-28T00%3A00%3A00">stat.ripe.net</a></li>
+    <li>UN Human Rights Office — <a href="https://www.ohchr.org/en/press-releases/2025/02/bangladesh-un-report-finds-brutal-systematic-repression-protests-calls">UN report finds brutal, systematic repression of protests, calls for justice</a> (February 2025)</li>
+    <li>UN Human Rights Office — <a href="https://www.ohchr.org/en/stories/2025/02/un-human-rights-investigation-may-support-accountability-bangladeshi-student">UN Human Rights investigation may support accountability</a></li>
+    <li>Amnesty International — <a href="https://www.amnesty.org/en/latest/news/2024/07/bangladesh-witness-testimony-video-and-photographic-analysis-confirm-police-used-unlawful-force-against-protesters/">witness testimony, video and photographic analysis confirm police used unlawful force against protesters</a></li>
+    <li>Human Rights Watch — <a href="https://text.hrw.org/news/2024/07/22/bangladesh-security-forces-target-unarmed-students">Bangladesh: Security Forces Target Unarmed Students</a></li>
+    <li>Cloudflare — <a href="https://blog.cloudflare.com/q3-2024-internet-disruption-summary">Forced offline: the Q3 2024 Internet disruption summary</a></li>
+    <li>OONI / Digitally Right — <a href="https://ooni.org/post/2025-bangladesh-report/">The Longest Silence: Internet Shutdowns During Bangladesh's 2024 Uprising</a></li>
+    <li>Internet Society Pulse — <a href="https://pulse.internetsociety.org/en/news/2024/08/bangladeshi-internet-blackout-due-to-government-orders-not-data-center-fire-report/">Bangladeshi Internet Blackout Due to Government Orders, Not Data Center Fire — Report</a></li>
+    <li>European Union Agency for Asylum — <a href="https://www.euaa.europa.eu/coi/bangladesh/2025/country-focus/annex-1-timeline-protests-july-august-2024/20-july-2024-shoot-sight-curfew">timeline of the protests, July–August 2024</a></li>
+    <li>The Business Standard — <a href="https://www.tbsnews.net/bangladesh/protests-grow-even-louder-909311">protests grow even louder</a> (3 August 2024)</li>
+    <li>Country outline: datasets/geo-countries (Bangladesh feature), simplified for the map.</li>
+  </ul>
+</section>
+
+<footer>
+  For the students of July 2024.<br>
+  Data: RIPE NCC RIS. Code for this page, and a small routing-check tool, are on <a href="https://github.com/agent-mth/muse-web">GitHub</a>.
+</footer>
+
+</main>
+
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const fmt = x => Number(x).toLocaleString("en-US");
+
+/* Tabs */
+let liveStarted = false;
+function show(which, scroll) {
+  for (const k of ["film", "live"]) {
+    $("tab-" + k).setAttribute("aria-selected", k === which ? "true" : "false");
+    $("view-" + k).hidden = k !== which;
+  }
+  if (which === "live" && !liveStarted) { liveStarted = true; initMap(); loadLive(); }
+  if (scroll) $("stage").scrollIntoView({behavior: "smooth", block: "start"});
+}
+$("tab-film").onclick = () => show("film");
+$("tab-live").onclick = () => show("live");
+document.querySelectorAll("[data-go]").forEach(b => b.onclick = () => show(b.dataset.go, true));
+
+/* The film is stored in parts and only fetched when someone asks for it. */
+const FILM_PARTS = 99;
+let filmLoading = false;
+$("play").onclick = async () => {
+  if (filmLoading) return;
+  filmLoading = true;
+  $("loadbar").hidden = false;
+  $("play").disabled = true;
+  $("playmsg").textContent = "Loading the film… 0%";
+  try {
+    const blobs = new Array(FILM_PARTS);
+    let done = 0, next = 0;
+    async function worker() {
+      while (next < FILM_PARTS) {
+        const i = next++;
+        const r = await fetch("film.part" + i);
+        if (!r.ok) throw new Error("part " + i);
+        blobs[i] = await r.blob();
+        done++;
+        $("fill").style.width = (done / FILM_PARTS * 100) + "%";
+        $("playmsg").textContent = "Loading the film… " + Math.round(done / FILM_PARTS * 100) + "%";
+      }
+    }
+    await Promise.all(Array.from({length: 8}, worker));
+    const v = $("v");
+    v.src = URL.createObjectURL(new Blob(blobs, {type: "video/mp4"}));
+    $("posterwrap").hidden = true;
+    v.hidden = false;
+    v.play().catch(() => {});
+  } catch (e) {
+    $("playmsg").textContent = "The film could not load. Please check your connection and try again.";
+    $("play").disabled = false;
+    filmLoading = false;
+    $("loadbar").hidden = true;
+  }
+};
+
+/* Live map. Outline: datasets/geo-countries, Bangladesh, simplified. */
+const OUTLINE = [[[92.576,21.978],[92.593,21.887],[92.576,21.734],[92.59,21.496],[92.639,21.319],[92.634,21.282],[92.571,21.247],[92.525,21.361],[92.4,21.371],[92.355,21.452],[92.323,21.462],[92.285,21.419],[92.236,21.417],[92.178,21.3],[92.175,21.176],[92.224,21.093],[92.265,21.061],[92.261,20.94],[92.333,20.768],[92.326,20.739],[92.21,20.931],[92.186,21.006],[92.053,21.155],[92.045,21.3],[91.953,21.442],[91.983,21.489],[92.018,21.493],[91.99,21.562],[92.036,21.64],[92.029,21.705],[92.001,21.65],[91.984,21.65],[91.984,21.705],[91.963,21.69],[91.95,21.716],[91.953,21.738],[91.99,21.76],[91.96,21.764],[91.99,21.795],[91.899,21.789],[91.95,21.884],[91.916,21.862],[91.855,22.109],[91.854,22.144],[91.867,22.137],[91.853,22.149],[91.84,22.117],[91.813,22.18],[91.84,22.247],[91.809,22.306],[91.874,22.336],[91.908,22.425],[91.888,22.425],[91.877,22.363],[91.791,22.302],[91.826,22.248],[91.787,22.238],[91.744,22.411],[91.676,22.535],[91.548,22.7],[91.462,22.762],[91.49,22.905],[91.462,22.833],[91.417,22.8],[91.415,22.754],[91.346,22.775],[91.367,22.762],[91.36,22.743],[91.291,22.738],[91.333,22.72],[91.317,22.697],[91.245,22.698],[91.243,22.72],[91.182,22.726],[91.199,22.699],[91.169,22.685],[91.253,22.661],[91.264,22.641],[91.242,22.575],[91.203,22.543],[91.127,22.527],[91.089,22.544],[91.018,22.683],[91.004,22.679],[91.038,22.589],[90.985,22.574],[90.942,22.586],[90.876,22.683],[90.836,22.685],[90.795,22.741],[90.717,22.941],[90.629,23.064],[90.64,23.189],[90.667,23.268],[90.651,23.3],[90.661,23.322],[90.628,23.322],[90.611,23.342],[90.6,23.45],[90.633,23.487],[90.715,23.498],[90.716,23.535],[90.706,23.555],[90.678,23.555],[90.702,23.528],[90.695,23.508],[90.667,23.518],[90.608,23.491],[90.592,23.562],[90.633,23.597],[90.612,23.606],[90.559,23.59],[90.547,23.564],[90.476,23.583],[90.498,23.557],[90.577,23.539],[90.579,23.45],[90.552,23.385],[90.249,23.455],[90.389,23.372],[90.428,23.326],[90.569,23.295],[90.611,23.231],[90.615,23.195],[90.594,23.22],[90.599,23.117],[90.572,23.082],[90.554,23.079],[90.559,23.111],[90.523,23.08],[90.454,23.072],[90.449,23.056],[90.51,22.918],[90.54,22.897],[90.52,22.88],[90.476,22.884],[90.436,22.801],[90.408,22.795],[90.42,22.768],[90.373,22.761],[90.435,22.733],[90.462,22.749],[90.493,22.71],[90.513,22.611],[90.459,22.579],[90.442,22.494],[90.473,22.576],[90.524,22.583],[90.56,22.562],[90.607,22.466],[90.586,22.473],[90.618,22.377],[90.613,22.315],[90.558,22.203],[90.501,22.177],[90.45,22.081],[90.408,22.086],[90.387,22.103],[90.422,22.199],[90.411,22.284],[90.394,22.288],[90.391,22.209],[90.413,22.178],[90.332,22.038],[90.273,21.857],[90.185,21.801],[90.093,21.83],[90.126,21.932],[90.067,21.853],[90.024,21.862],[90.034,21.944],[90.086,22.0],[90.106,22.054],[90.164,22.113],[90.216,22.123],[90.239,22.172],[90.236,22.199],[90.206,22.133],[90.148,22.111],[90.038,21.987],[89.996,22.0],[90.035,22.06],[90.043,22.131],[90.078,22.164],[90.053,22.155],[89.983,22.045],[89.983,21.987],[89.968,21.975],[89.934,21.998],[89.877,22.275],[90.01,22.49],[89.947,22.44],[89.92,22.392],[89.873,22.419],[89.88,22.342],[89.839,22.268],[89.871,22.092],[89.846,22.071],[89.797,22.076],[89.848,22.034],[89.846,21.972],[89.887,21.9],[89.88,21.884],[89.786,21.829],[89.766,21.847],[89.709,21.83],[89.661,21.849],[89.647,21.925],[89.619,21.87],[89.701,21.785],[89.668,21.751],[89.595,21.76],[89.606,21.719],[89.587,21.701],[89.537,21.754],[89.527,21.813],[89.564,21.884],[89.571,22.031],[89.606,22.113],[89.567,22.203],[89.606,22.257],[89.626,22.336],[89.549,22.205],[89.579,22.113],[89.551,21.994],[89.533,21.985],[89.537,22.089],[89.492,22.188],[89.493,22.274],[89.476,22.295],[89.476,22.103],[89.494,22.137],[89.518,22.081],[89.49,22.024],[89.522,21.962],[89.513,21.909],[89.465,21.859],[89.466,21.781],[89.406,21.717],[89.37,21.743],[89.366,21.829],[89.387,21.901],[89.352,21.972],[89.356,21.893],[89.301,21.809],[89.284,21.822],[89.295,21.758],[89.274,21.699],[89.298,21.678],[89.249,21.646],[89.21,21.654],[89.221,21.709],[89.188,21.812],[89.155,21.787],[89.105,21.816],[89.078,21.914],[89.091,22.0],[89.057,22.065],[89.076,22.175],[89.009,22.286],[89.024,22.295],[89.002,22.334],[88.989,22.397],[89.003,22.428],[88.971,22.528],[88.928,22.548],[88.956,22.585],[88.908,22.741],[88.937,22.782],[88.945,22.848],[88.893,22.88],[88.839,22.976],[88.851,23.075],[88.96,23.203],[88.823,23.238],[88.776,23.222],[88.697,23.252],[88.686,23.293],[88.77,23.489],[88.757,23.499],[88.719,23.468],[88.609,23.589],[88.571,23.592],[88.566,23.629],[88.542,23.639],[88.578,23.855],[88.653,23.87],[88.714,23.925],[88.702,23.995],[88.725,24.038],[88.674,24.083],[88.678,24.154],[88.746,24.214],[88.738,24.287],[88.66,24.338],[88.635,24.294],[88.475,24.315],[88.401,24.369],[88.11,24.501],[88.086,24.537],[88.082,24.6],[88.057,24.634],[88.022,24.646],[88.053,24.755],[88.077,24.761],[88.088,24.796],[88.141,24.845],[88.115,24.916],[88.202,24.945],[88.243,24.881],[88.323,24.875],[88.426,25.051],[88.441,25.19],[88.559,25.171],[88.634,25.192],[88.784,25.161],[88.817,25.197],[88.924,25.168],[88.91,25.189],[88.928,25.193],[88.929,25.229],[88.985,25.285],[88.975,25.303],[88.903,25.303],[88.842,25.333],[88.8,25.396],[88.815,25.459],[88.772,25.502],[88.742,25.513],[88.743,25.495],[88.666,25.463],[88.53,25.5],[88.424,25.592],[88.419,25.654],[88.26,25.789],[88.227,25.804],[88.128,25.775],[88.088,25.831],[88.074,25.908],[88.151,26.031],[88.14,26.085],[88.164,26.14],[88.219,26.18],[88.326,26.216],[88.337,26.282],[88.432,26.362],[88.498,26.353],[88.461,26.454],[88.354,26.485],[88.336,26.448],[88.315,26.465],[88.385,26.624],[88.411,26.545],[88.656,26.415],[88.652,26.392],[88.712,26.328],[88.646,26.276],[88.663,26.264],[88.748,26.293],[88.784,26.28],[88.825,26.227],[88.876,26.277],[88.975,26.224],[89.019,26.234],[89.04,26.247],[89.004,26.276],[89.008,26.297],[88.982,26.292],[88.966,26.328],[88.912,26.349],[88.891,26.386],[88.941,26.439],[89.044,26.381],[89.055,26.347],[89.103,26.327],[89.095,26.31],[89.069,26.314],[89.069,26.287],[89.119,26.147],[89.213,26.099],[89.238,26.058],[89.335,25.999],[89.391,26.015],[89.411,25.993],[89.486,25.999],[89.542,25.96],[89.559,26.022],[89.611,26.072],[89.567,26.087],[89.604,26.121],[89.563,26.143],[89.587,26.169],[89.614,26.164],[89.613,26.219],[89.653,26.223],[89.656,26.161],[89.718,26.146],[89.756,26.032],[89.789,25.988],[89.814,25.996],[89.829,25.979],[89.792,25.949],[89.834,25.932],[89.783,25.814],[89.834,25.635],[89.795,25.374],[89.819,25.285],[89.908,25.297],[90.13,25.212],[90.365,25.15],[90.623,25.171],[90.708,25.153],[90.754,25.168],[90.822,25.142],[91.236,25.202],[91.432,25.138],[91.566,25.16],[91.596,25.129],[91.639,25.124],[91.677,25.153],[91.711,25.145],[91.73,25.167],[92.034,25.182],[92.116,25.139],[92.173,25.132],[92.234,25.085],[92.304,25.074],[92.484,24.928],[92.495,24.895],[92.478,24.864],[92.381,24.837],[92.29,24.891],[92.223,24.891],[92.234,24.778],[92.164,24.559],[92.111,24.514],[92.108,24.406],[92.063,24.371],[91.95,24.375],[91.972,24.316],[91.922,24.345],[91.9,24.338],[91.906,24.261],[91.877,24.158],[91.844,24.155],[91.814,24.183],[91.807,24.221],[91.733,24.234],[91.733,24.164],[91.704,24.143],[91.666,24.156],[91.629,24.215],[91.606,24.119],[91.582,24.096],[91.518,24.085],[91.363,24.1],[91.339,23.995],[91.274,23.988],[91.216,23.908],[91.228,23.845],[91.205,23.772],[91.132,23.721],[91.175,23.67],[91.14,23.654],[91.141,23.612],[91.195,23.495],[91.227,23.469],[91.258,23.374],[91.287,23.356],[91.266,23.329],[91.314,23.101],[91.371,23.063],[91.356,23.224],[91.372,23.262],[91.394,23.263],[91.464,23.184],[91.524,22.995],[91.577,22.969],[91.586,22.944],[91.617,22.978],[91.707,22.995],[91.796,23.089],[91.744,23.272],[91.818,23.401],[91.905,23.447],[91.941,23.495],[91.916,23.65],[91.923,23.723],[92.019,23.64],[92.06,23.659],[92.108,23.718],[92.151,23.732],[92.194,23.648],[92.222,23.708],[92.259,23.706],[92.253,23.609],[92.301,23.432],[92.349,23.354],[92.357,23.279],[92.328,23.171],[92.36,22.927],[92.426,22.871],[92.442,22.763],[92.496,22.696],[92.501,22.561],[92.577,22.169],[92.576,22.143],[92.537,22.129],[92.576,21.978]],[[91.936,21.76],[91.984,21.609],[91.97,21.524],[91.961,21.506],[91.895,21.507],[91.9,21.486],[91.877,21.481],[91.855,21.519],[91.874,21.582],[91.854,21.726],[91.872,21.755],[91.898,21.743],[91.888,21.685],[91.91,21.727],[91.901,21.774],[91.936,21.781],[91.936,21.76]],[[89.116,21.781],[89.139,21.767],[89.132,21.722],[89.052,21.793],[89.064,21.841],[89.046,21.917],[89.068,21.904],[89.093,21.793],[89.116,21.781]],[[91.888,21.866],[91.833,21.726],[91.833,21.877],[91.867,21.932],[91.888,21.866]],[[90.594,21.987],[90.607,21.939],[90.504,21.862],[90.532,21.877],[90.51,21.898],[90.522,21.939],[90.594,21.987]],[[90.332,21.939],[90.371,21.995],[90.394,22.0],[90.323,21.844],[90.332,21.939]],[[90.435,22.041],[90.486,21.977],[90.476,21.945],[90.416,21.901],[90.394,21.939],[90.416,22.038],[90.435,22.041]],[[90.544,22.062],[90.484,22.035],[90.503,22.096],[90.613,22.164],[90.594,22.103],[90.586,22.131],[90.56,22.024],[90.509,21.999],[90.504,22.024],[90.544,22.062]],[[90.942,22.205],[90.957,22.199],[90.957,22.145],[90.929,22.117],[90.92,22.16],[90.942,22.205]],[[90.976,22.186],[90.983,22.259],[90.998,22.235],[90.976,22.186]],[[90.953,22.227],[90.937,22.233],[90.976,22.363],[90.994,22.302],[90.953,22.227]],[[91.149,22.357],[91.187,22.228],[91.141,22.146],[91.063,22.09],[91.022,22.095],[91.005,22.117],[91.059,22.192],[91.075,22.389],[91.149,22.357]],[[90.62,22.425],[90.602,22.448],[90.633,22.432],[90.659,22.38],[90.661,22.356],[90.647,22.384],[90.64,22.366],[90.64,22.309],[90.62,22.425]],[[90.647,22.425],[90.653,22.483],[90.667,22.439],[90.647,22.425]],[[91.159,22.503],[91.2,22.515],[91.211,22.496],[91.16,22.451],[91.114,22.461],[91.124,22.489],[91.159,22.503]],[[91.468,22.586],[91.556,22.478],[91.555,22.402],[91.508,22.397],[91.447,22.453],[91.424,22.525],[91.468,22.586]],[[90.791,22.495],[90.855,22.435],[90.835,22.34],[90.836,22.178],[90.775,22.076],[90.757,22.062],[90.75,22.076],[90.692,22.007],[90.647,21.994],[90.639,22.016],[90.682,22.103],[90.626,22.027],[90.61,22.024],[90.604,22.044],[90.633,22.123],[90.632,22.182],[90.678,22.283],[90.688,22.378],[90.647,22.548],[90.559,22.603],[90.556,22.675],[90.585,22.768],[90.651,22.787],[90.791,22.495]],[[90.645,22.849],[90.678,22.808],[90.591,22.814],[90.532,22.769],[90.521,22.712],[90.493,22.753],[90.456,22.767],[90.473,22.865],[90.592,22.882],[90.645,22.849]],[[90.667,22.953],[90.633,22.953],[90.667,22.918],[90.636,22.921],[90.599,22.959],[90.524,22.953],[90.508,22.976],[90.528,23.008],[90.586,23.035],[90.667,22.953]],[[90.51,23.069],[90.516,23.052],[90.469,23.008],[90.456,23.063],[90.51,23.069]],[[90.524,23.322],[90.487,23.319],[90.43,23.385],[90.539,23.35],[90.586,23.302],[90.53,23.334],[90.524,23.322]]];
+const BBOX = {x0: 88.0, x1: 92.66, y0: 20.68, y1: 26.68};
+const canvas = $("map"), ctx = canvas.getContext("2d");
+let lights = [], shown = 0, shownTarget = 0, anim = null, current = null, comparing = false;
+
+function rng(seed) {
+  return () => {
+    seed |= 0; seed = seed + 0x6D2B79F5 | 0;
+    let t = Math.imul(seed ^ seed >>> 15, 1 | seed);
+    t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t;
+    return ((t ^ t >>> 14) >>> 0) / 4294967296;
+  };
+}
+function inside(x, y, ring) {
+  let c = false;
+  for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
+    const [xi, yi] = ring[i], [xj, yj] = ring[j];
+    if (((yi > y) !== (yj > y)) && (x < (xj - xi) * (y - yi) / (yj - yi) + xi)) c = !c;
+  }
+  return c;
+}
+function makeLights(n) {
+  const r = rng(20240718), main = OUTLINE[0], pts = [];
+  let guard = 0;
+  while (pts.length < n && guard++ < n * 40) {
+    const x = BBOX.x0 + r() * (BBOX.x1 - BBOX.x0), y = BBOX.y0 + r() * (BBOX.y1 - BBOX.y0);
+    if (inside(x, y, main)) pts.push([x, y]);
+  }
+  return pts;
+}
+function project(x, y, w, h) {
+  const pad = 14, s = Math.min((w - 2 * pad) / (BBOX.x1 - BBOX.x0), (h - 2 * pad) / (BBOX.y1 - BBOX.y0));
+  const ox = (w - s * (BBOX.x1 - BBOX.x0)) / 2, oy = (h - s * (BBOX.y1 - BBOX.y0)) / 2;
+  return [ox + (x - BBOX.x0) * s, oy + (BBOX.y1 - y) * s];
+}
+function draw() {
+  const dpr = Math.min(2, window.devicePixelRatio || 1);
+  const w = canvas.clientWidth, h = Math.round(w * 1.08);
+  if (!w) return;
+  if (canvas.width !== w * dpr) { canvas.width = w * dpr; canvas.height = h * dpr; canvas.style.height = h + "px"; }
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  ctx.fillStyle = "#111111"; ctx.fillRect(0, 0, w, h);
+  ctx.lineJoin = "round";
+  for (const ring of OUTLINE) {
+    ctx.beginPath();
+    ring.forEach(([x, y], i) => { const [px, py] = project(x, y, w, h); i ? ctx.lineTo(px, py) : ctx.moveTo(px, py); });
+    ctx.closePath();
+    ctx.fillStyle = "#181818"; ctx.fill();
+    ctx.strokeStyle = "#8a857a"; ctx.lineWidth = 1; ctx.stroke();
+  }
+  const n = Math.min(Math.round(shown), lights.length);
+  ctx.fillStyle = "#f2e8cf";
+  for (let i = 0; i < n; i++) {
+    const [px, py] = project(lights[i][0], lights[i][1], w, h);
+    ctx.beginPath();
+    ctx.arc(px, py, n < 1200 ? 1.9 : 1.1, 0, 6.2832);
+    ctx.fill();
+  }
+}
+function animateTo(target) {
+  shownTarget = target;
+  if (anim) cancelAnimationFrame(anim);
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) { shown = target; draw(); return; }
+  const from = shown, t0 = performance.now(), dur = 1400;
+  const step = now => {
+    const k = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - k, 3);
+    shown = from + (shownTarget - from) * e;
+    draw();
+    if (k < 1) anim = requestAnimationFrame(step);
+  };
+  anim = requestAnimationFrame(step);
+}
+function initMap() { lights = makeLights(12000); draw(); addEventListener("resize", draw); }
+
+const API = "https://stat.ripe.net/data";
+async function getJSON(u) {
+  const r = await fetch(u);
+  if (!r.ok) throw new Error("HTTP " + r.status);
+  const d = await r.json();
+  if (d.status !== "ok") throw new Error("RIPEstat status " + d.status);
+  return d;
+}
+function setPanel(o) {
+  $("verdict").textContent = o.verdict; $("verdict").className = "verdict " + o.cls;
+  $("v4").textContent = o.v4; $("r-utc").textContent = o.utc; $("r-dhaka").textContent = o.dhaka;
+  $("r-v6").textContent = o.v6; $("r-asn").textContent = o.asn; $("r-ch").textContent = o.ch;
+}
+function times(iso) {
+  const d = new Date(iso.endsWith("Z") ? iso : iso + "Z");
+  const f = tz => new Intl.DateTimeFormat("en-GB", {timeZone: tz, day: "numeric", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit", hour12: false}).format(d);
+  return {utc: f("UTC"), dhaka: f("Asia/Dhaka")};
+}
+async function loadLive() {
+  $("refresh").disabled = true;
+  $("verdict").textContent = "Asking the world's routers…"; $("verdict").className = "verdict wait";
+  try {
+    const end = new Date(), start = new Date(end - 7 * 864e5), f = d => d.toISOString().slice(0, 13) + ":00:00";
+    const d = await getJSON(API + "/country-resource-stats/data.json?resource=BD&starttime=" + f(start) + "&endtime=" + f(end));
+    const rows = (d.data.stats || []).filter(s => s.v4_prefixes_ris != null);
+    if (!rows.length) throw new Error("no rows returned");
+    const r = rows[rows.length - 1];
+    const prior = rows.slice(0, -24).map(s => s.v4_prefixes_ris).sort((a, b) => a - b);
+    const med = prior.length ? prior[Math.floor(prior.length / 2)] : r.v4_prefixes_ris;
+    const ch = (r.v4_prefixes_ris / med - 1) * 100;
+    current = {r, med, ch};
+    comparing = false;
+    $("compare").setAttribute("aria-pressed", "false");
+    $("compare").textContent = "Show 18 July 2024, 16:00 UTC";
+    const t = times(r.timeline[0].starttime);
+    setPanel({
+      verdict: (ch <= -30 ? "Critical drop" : ch <= -10 ? "Warning" : "Normal") + " — Bangladesh, latest published hour",
+      cls: ch <= -30 ? "bad" : ch <= -10 ? "warn" : "ok",
+      v4: fmt(Math.round(r.v4_prefixes_ris)), utc: t.utc, dhaka: t.dhaka,
+      v6: fmt(Math.round(r.v6_prefixes_ris)), asn: fmt(Math.round(r.asns_ris)),
+      ch: (ch >= 0 ? "+" : "") + ch.toFixed(1) + "%  (median " + fmt(Math.round(med)) + ")"
+    });
+    animateTo(Math.round(r.v4_prefixes_ris));
+  } catch (e) {
+    $("verdict").textContent = "Could not reach RIPEstat"; $("verdict").className = "verdict warn";
+    $("mapnote").textContent = "The live data could not be fetched (" + e.message + "). That is an API or network failure — it is not evidence about Bangladesh. The film and the story below do not depend on it.";
+  } finally { $("refresh").disabled = false; }
+}
+$("refresh").onclick = loadLive;
+$("compare").onclick = () => {
+  if (!comparing) {
+    comparing = true;
+    $("compare").setAttribute("aria-pressed", "true");
+    $("compare").textContent = "Back to Bangladesh now";
+    const t = times("2024-07-18T16:00:00");
+    setPanel({verdict: "18 July 2024 — the darkest measured hour", cls: "bad", v4: "198",
+      utc: t.utc, dhaka: t.dhaka, v6: "212", asn: "44", ch: "−97% in two hours"});
+    animateTo(198);
+  } else {
+    comparing = false;
+    $("compare").setAttribute("aria-pressed", "false");
+    loadLive();
+  }
+};
+</script>
+</body>
+</html>
