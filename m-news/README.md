@@ -6,14 +6,19 @@ browsable archive and full-text search. No framework, no database, no
 build dependencies — plain Node scripts generate static HTML.
 
 - Source: `~/workspace/m-news` locally; in GitHub it lives in the
-  `agent-mth/muse-web` repository under the `m-news/` folder (the GitHub
-  integration could not create a new private `agent-mth/m-news` repo —
-  403 — so this is its home until that repo exists and the folder moves).
-- Hosting: Vercel free (Hobby) plan, team Agent, project `m-news`,
-  Git-linked to `agent-mth/muse-web` `main` with root directory
-  `m-news`. Pushing to `main` auto-deploys production: Vercel runs
-  `node scripts/validate.mjs && node scripts/build.mjs` and serves
-  `public/` (see `vercel.json`).
+  dedicated `agent-mth/m-news` repository (created by T on
+  2026-12-29). An interim copy was first pushed to
+  `agent-mth/muse-web` under `m-news/` before that repo existed.
+- Hosting: Vercel free (Hobby) plan, team Agent, project `m-news`.
+  It is currently Git-linked to `agent-mth/muse-web` `main` with root
+  directory `m-news` (that link was made before the dedicated repo
+  existed, and auto-deploy from it is verified). Relinking the
+  project to `agent-mth/m-news` needs a one-time Vercel dashboard
+  step by T (project `m-news` → Settings → Git → disconnect
+  `muse-web`, connect `agent-mth/m-news`, root directory blank).
+  Until then, daily publishing pushes to both repos (see runbook).
+  Vercel runs `node scripts/validate.mjs && node scripts/build.mjs`
+  and serves `public/` (see `vercel.json`).
 - Canonical URL: https://mth-news.vercel.app (see `site.config.json`).
   `m-news.vercel.app` and `mnews.vercel.app` were already taken.
 
@@ -93,23 +98,29 @@ seen.
 3. **Build locally.** Run `node scripts/build.mjs` and confirm it prints
    the page/story counts without errors. Spot-check the new edition page
    in `public/<section>/YYYY-MM-DD/index.html` (headline, TL;DR, links).
-4. **Push to GitHub.** Push the changed files (new edition JSON files,
-   `data/index.json`, and any code changes) to the `main` branch of
-   `agent-mth/muse-web`, under the `m-news/` folder, using the GitHub
+4. **Push to GitHub (both repos, for now).** Using the GitHub
    connector's snapshot-push procedure (see the connector docs):
-   source dir `~/workspace`, manifest paths prefixed with `m-news/`
-   (for example `m-news/data/editions/bangladesh/2026-12-28.json`),
-   excluding `m-news/public/`. Read the result back and note the
-   commit SHA. (If the code later moves to a dedicated repo, update
-   this step and the Vercel root directory together.)
+   (a) push the changed files (new edition JSON files,
+   `data/index.json`, and any code changes) to `main` of
+   `agent-mth/m-news` — source dir `~/workspace/m-news`, manifest
+   paths relative to it (for example
+   `data/editions/bangladesh/2026-12-28.json`), excluding `public/`;
+   (b) push the same files to `main` of `agent-mth/muse-web` under
+   `m-news/` — source dir `~/workspace`, manifest paths prefixed
+   `m-news/`, excluding `m-news/public/`. The second push is what
+   currently triggers the Vercel deployment. Read both results back
+   and note the commit SHAs. Once T relinks the Vercel project to
+   `agent-mth/m-news` (see Hosting above), push only there and
+   update this step.
 5. **Deploy to Vercel.** The Vercel project `m-news` (team Agent) is
-   Git-linked to `agent-mth/muse-web` `main` with root directory
-   `m-news`, so the push triggers a production deployment
+   Git-linked to `agent-mth/muse-web` `main` (root directory
+   `m-news`), so the muse-web push triggers a production deployment
    automatically. Confirm the new deployment appears and reaches
    READY (Vercel connector `list_deployments` / `get_deployment`).
    If no deployment appears, check the link in the project settings
    before deploying manually with `create_deployment`
-   (target `production`, gitSource `agent-mth/muse-web`, ref `main`).
+   (target `production`, gitSource `agent-mth/muse-web`, ref `main`,
+   root directory `m-news`).
 6. **Verify live.** Open the live site (cloud browser, never the user's
    device browser): front page shows the new edition date, each new
    edition page loads with its TL;DR and source links, and search finds
