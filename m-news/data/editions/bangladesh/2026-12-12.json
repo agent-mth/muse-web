@@ -1,0 +1,130 @@
+{
+  "section": "bangladesh",
+  "sectionLabel": "Bangladesh",
+  "date": "2026-12-12",
+  "publishedLabel": "Sunday, 13 December 2026",
+  "kind": "full",
+  "tldr": [
+    "Five crude bombs exploded in four Dhaka areas on Saturday night; police reported no casualties.",
+    "KNF hostage talks swung from reported progress to a suspension demand for ICRC mediation, though Bawm mediators said talks were still continuing late Saturday.",
+    "The 1996 Ganges water treaty lapsed on 12 December with no replacement agreed before the dry season.",
+    "Maldives President Mohamed Muizzu arrives in Dhaka Sunday afternoon for a three-day state visit.",
+    "Heavy winter rain was forecast from Saturday evening, after Dhaka's air turned hazardous on Saturday morning."
+  ],
+  "contents": [
+    "Five crude-bomb blasts in Dhaka, no casualties",
+    "BGB deployment raised, 61 platoons in Gopalganj",
+    "KNF demands ICRC mediation in hostage talks",
+    "Ganges treaty lapses with no successor deal",
+    "Maldives president begins state visit Sunday",
+    "Dollar pressure and weak bank lending persist",
+    "Heavy rain forecast; Dhaka air hazardous"
+  ],
+  "items": [
+    {
+      "n": 1,
+      "headline": "Five crude-bomb blasts in Dhaka, no casualties",
+      "priority": "HIGH",
+      "topic": "Public safety / Dhaka",
+      "what": "Five crude-bomb explosions rocked Mohammadpur, Shantinagar, Moghbazar and Jatrabari between 9pm and 10pm on Saturday, police said. Two were in Mohammadpur. No casualties were reported, and Jatrabari police said no arrest had been made there.",
+      "why": "The blasts came amid heightened December political tension and a large security deployment, raising concern about further low-level attacks in the capital.",
+      "watchLabel": "Watch",
+      "watch": "Any police attribution, arrests, or repeat incidents, especially around Victory Day programmes on 16 December.",
+      "source": "bdnews24.com, 13 December 2026, 1:57 AM",
+      "links": [
+        "https://bdnews24.com/bangladesh/gsmam4mwg6"
+      ]
+    },
+    {
+      "n": 2,
+      "headline": "BGB deployment raised, 61 platoons in Gopalganj",
+      "priority": "HIGH",
+      "topic": "Security deployment",
+      "what": "Border Guard Bangladesh said 115 platoons were deployed in Dhaka and eight other districts on Saturday, with three more on standby. Gopalganj alone received 61 platoons; Khulna 12 and Savar-Ashulia in Dhaka 11.",
+      "why": "More than half the force is concentrated in Gopalganj, signalling where authorities see the greatest risk of unrest. Key installations and industrial zones are under stepped-up surveillance.",
+      "watchLabel": "Watch",
+      "watch": "Whether the deployment is extended, expanded, or drawn down after Victory Day on 16 December.",
+      "source": "The Business Standard, 12 December 2026, 11:35 AM",
+      "links": [
+        "https://www.tbsnews.net/bangladesh/bgb-deploys-118-platoons-dhaka-8-other-districts-maintain-law-and-order-1630511"
+      ]
+    },
+    {
+      "n": 3,
+      "headline": "KNF demands ICRC mediation in hostage talks",
+      "priority": "HIGH",
+      "topic": "Chattogram Hill Tracts hostages",
+      "what": "On Saturday morning the prime minister's defence adviser said talks to free a BGB member and two civilian drivers held by the Kuki-Chin National Front had made significant progress. By evening, the KNF said in a letter to the home minister that it was suspending talks, alleging threats against Bawm civilians, and demanded ICRC mediation. The Bawm Social Council later said discussions were still continuing late Saturday. The KNF says the three hostages, taken on 3 December, are safe and well.",
+      "why": "The reversal leaves the three men's release uncertain and raises the risk of a harder security response in the Hill Tracts if mediation stalls.",
+      "watchLabel": "Watch",
+      "watch": "Any government or ICRC response, and whether Bawm mediators announce a release or a breakdown.",
+      "source": "The Business Standard, 12 December 2026, late evening update; The Hindu, 12 December 2026, 5:09 PM IST",
+      "links": [
+        "https://www.tbsnews.net/bangladesh/knf-talks-still-ongoing-despite-letter-seeking-icrc-mediation-negotiation-team-1631301"
+      ]
+    },
+    {
+      "n": 4,
+      "headline": "Ganges treaty lapses with no successor deal",
+      "priority": "HIGH",
+      "topic": "Bangladesh-India water sharing",
+      "what": "The 30-year Ganga/Ganges Water Treaty lapsed on 12 December with no replacement or formal renewal talks agreed. Dhaka has repeatedly sought negotiations and stronger dry-season guarantees; India says river issues should go through the Joint Rivers Commission and wants its own states' needs factored in.",
+      "why": "The next dry-season sharing period begins 1 January. Without a binding framework for releases at Farakka, Bangladesh faces uncertainty over irrigation and river flows in the driest months.",
+      "watchLabel": "Watch",
+      "watch": "Any date set for Joint Rivers Commission or technical talks before 1 January, and actual Farakka releases.",
+      "source": "The Hindu, 12 December 2026; The Quint, 12 December 2026",
+      "links": [
+        "https://www.thehindu.com/news/national/what-is-the-ganga-water-treaty-and-where-do-india-and-bangladesh-stand/article71794735.ece"
+      ]
+    },
+    {
+      "n": 5,
+      "headline": "Maldives president begins state visit Sunday",
+      "priority": "MEDIUM",
+      "topic": "Diplomacy",
+      "what": "Maldivian President Mohamed Muizzu is due to arrive in Dhaka around 4pm Sunday for a three-day state visit, leaving on the night of 15 December. Official talks with Prime Minister Tarique Rahman are set for Monday, covering trade, investment, tourism, education, human resources and maritime connectivity.",
+      "why": "It is the first state visit by a foreign head of state or government since the BNP-led government took office in February, and a test of Dhaka's regional diplomacy.",
+      "watchLabel": "Watch",
+      "watch": "Agreements signed on Monday, especially on labour, trade and maritime cooperation.",
+      "source": "The Business Standard (UNB), 12 December 2026",
+      "links": [
+        "https://www.tbsnews.net/foreign-policy/dhaka-roll-out-red-carpet-maldivian-president-muizzu-arrives-tomorrow-1630846"
+      ]
+    },
+    {
+      "n": 6,
+      "headline": "Dollar pressure and weak bank lending persist",
+      "priority": "MEDIUM",
+      "topic": "Economy / banking",
+      "what": "Reports on Saturday said import-payment pressure has pushed the dollar past Tk 126, reserves are around $29 billion, and Bangladesh Bank has sold over $1 billion since July to steady the taka. Private-sector credit growth has stayed below 5 percent, with roughly 30 of 61 banks unable to meaningfully expand lending. Separately, a new remittance study said Gulf countries supplied 46.39 percent of Bangladesh's $35.59 billion in remittances in FY2025-26.",
+      "why": "Weak banks and a pressured taka limit how far rate cuts can revive investment, even as remittances keep supporting household spending.",
+      "watchLabel": "Watch",
+      "watch": "Bangladesh Bank dollar sales, reserve levels, and whether lending recovers in the new year.",
+      "source": "DOSSIER compilation of Bangladeshi newspapers, 12 December 2026, 6:57 PM; The Business Standard, 12 December 2026, 1:30 PM",
+      "links": [
+        "https://dossier.themuslim.company/article/cheaper-money-will-not-restart-lending-30-of-61-banks-cannot/"
+      ]
+    },
+    {
+      "n": 7,
+      "headline": "Heavy rain forecast; Dhaka air hazardous",
+      "priority": "MEDIUM",
+      "topic": "Weather / air quality",
+      "what": "The Bangladesh Meteorological Department warned of moderately heavy to heavy rain in Rajshahi, Dhaka and Khulna divisions and the Cumilla region for 24 hours from 6pm Saturday, then in Chattogram and the Hill Tracts from 6pm Sunday. Heavy means 44 to 88 millimetres in 24 hours. Earlier Saturday, Dhaka topped world pollution rankings with hazardous air, before rain was expected to clear it briefly.",
+      "why": "Unseasonal heavy rain can damage ripe paddy and winter crops and disrupt travel; hazardous air is a direct health risk, especially for children and people with asthma or heart conditions.",
+      "watchLabel": "Watch",
+      "watch": "Rain totals through Sunday, colder nights around 15-16 December, and whether Dhaka's air stays cleaner.",
+      "source": "Daily Observer, 12 December 2026, 10:19 AM; UNB air-quality report, 12 December 2026",
+      "links": [
+        "https://observerbd.com/news/612888"
+      ]
+    }
+  ],
+  "bottomLine": [
+    "============================================================",
+    "Security dominates: Dhaka blasts, a large BGB deployment, and uncertain KNF hostage talks.",
+    "The lapsed Ganges treaty is the biggest medium-term risk, with the dry season starting 1 January.",
+    "Watch Sunday for the Maldives visit, rain in the south-east, and any hostage or blast developments."
+  ],
+  "fullText": "============================================================\n[M] NEWS UPDATE\nBangladesh\n============================================================\n\nDhaka: Sunday, 13 December 2026, 8:00 AM\nTexas: Saturday, 12 December 2026, 8:00 PM CST\n\n------------------------------------------------------------\nTL;DR\n------------------------------------------------------------\n1. Five crude bombs exploded in four Dhaka areas on\n   Saturday night; police reported no casualties.\n2. KNF hostage talks swung from reported progress to a\n   suspension demand for ICRC mediation, though Bawm\n   mediators said talks were still continuing late Saturday.\n3. The 1996 Ganges water treaty lapsed on 12 December\n   with no replacement agreed before the dry season.\n4. Maldives President Mohamed Muizzu arrives in Dhaka\n   Sunday afternoon for a three-day state visit.\n5. Heavy winter rain was forecast from Saturday evening,\n   after Dhaka's air turned hazardous on Saturday morning.\n\n------------------------------------------------------------\nCONTENTS\n------------------------------------------------------------\nA. Bangladesh\n   1. Five crude-bomb blasts in Dhaka, no casualties\n   2. BGB deployment raised, 61 platoons in Gopalganj\n   3. KNF demands ICRC mediation in hostage talks\n   4. Ganges treaty lapses with no successor deal\n   5. Maldives president begins state visit Sunday\n   6. Dollar pressure and weak bank lending persist\n   7. Heavy rain forecast; Dhaka air hazardous\n\n============================================================\nA. BANGLADESH\n============================================================\n\n[1] Five crude-bomb blasts in Dhaka, no casualties\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Public safety / Dhaka\n\nWhat happened:\n  Five crude-bomb explosions rocked Mohammadpur,\n  Shantinagar, Moghbazar and Jatrabari between 9pm\n  and 10pm on Saturday, police said. Two were in\n  Mohammadpur. No casualties were reported, and\n  Jatrabari police said no arrest had been made there.\n\nWhy it matters:\n  The blasts came amid heightened December political\n  tension and a large security deployment, raising\n  concern about further low-level attacks in the capital.\n\nWatch:\n  Any police attribution, arrests, or repeat incidents,\n  especially around Victory Day programmes on 16 December.\n\nSource:\n  bdnews24.com, 13 December 2026, 1:57 AM\n\nLink:\n  https://bdnews24.com/bangladesh/gsmam4mwg6\n\n[2] BGB deployment raised, 61 platoons in Gopalganj\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Security deployment\n\nWhat happened:\n  Border Guard Bangladesh said 115 platoons were deployed\n  in Dhaka and eight other districts on Saturday, with\n  three more on standby. Gopalganj alone received 61\n  platoons; Khulna 12 and Savar-Ashulia in Dhaka 11.\n\nWhy it matters:\n  More than half the force is concentrated in Gopalganj,\n  signalling where authorities see the greatest risk of\n  unrest. Key installations and industrial zones are\n  under stepped-up surveillance.\n\nWatch:\n  Whether the deployment is extended, expanded, or\n  drawn down after Victory Day on 16 December.\n\nSource:\n  The Business Standard, 12 December 2026, 11:35 AM\n\nLink:\n  https://www.tbsnews.net/bangladesh/bgb-deploys-118-platoons-dhaka-8-other-districts-maintain-law-and-order-1630511\n\n[3] KNF demands ICRC mediation in hostage talks\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Chattogram Hill Tracts hostages\n\nWhat happened:\n  On Saturday morning the prime minister's defence\n  adviser said talks to free a BGB member and two\n  civilian drivers held by the Kuki-Chin National Front\n  had made significant progress. By evening, the KNF\n  said in a letter to the home minister that it was\n  suspending talks, alleging threats against Bawm\n  civilians, and demanded ICRC mediation. The Bawm\n  Social Council later said discussions were still\n  continuing late Saturday. The KNF says the three\n  hostages, taken on 3 December, are safe and well.\n\nWhy it matters:\n  The reversal leaves the three men's release uncertain\n  and raises the risk of a harder security response in\n  the Hill Tracts if mediation stalls.\n\nWatch:\n  Any government or ICRC response, and whether Bawm\n  mediators announce a release or a breakdown.\n\nSource:\n  The Business Standard, 12 December 2026, late evening\n  update; The Hindu, 12 December 2026, 5:09 PM IST\n\nLink:\n  https://www.tbsnews.net/bangladesh/knf-talks-still-ongoing-despite-letter-seeking-icrc-mediation-negotiation-team-1631301\n\n[4] Ganges treaty lapses with no successor deal\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Bangladesh-India water sharing\n\nWhat happened:\n  The 30-year Ganga/Ganges Water Treaty lapsed on\n  12 December with no replacement or formal renewal\n  talks agreed. Dhaka has repeatedly sought negotiations\n  and stronger dry-season guarantees; India says river\n  issues should go through the Joint Rivers Commission\n  and wants its own states' needs factored in.\n\nWhy it matters:\n  The next dry-season sharing period begins 1 January.\n  Without a binding framework for releases at Farakka,\n  Bangladesh faces uncertainty over irrigation and\n  river flows in the driest months.\n\nWatch:\n  Any date set for Joint Rivers Commission or technical\n  talks before 1 January, and actual Farakka releases.\n\nSource:\n  The Hindu, 12 December 2026; The Quint, 12 December 2026\n\nLink:\n  https://www.thehindu.com/news/national/what-is-the-ganga-water-treaty-and-where-do-india-and-bangladesh-stand/article71794735.ece\n\n[5] Maldives president begins state visit Sunday\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Diplomacy\n\nWhat happened:\n  Maldivian President Mohamed Muizzu is due to arrive\n  in Dhaka around 4pm Sunday for a three-day state\n  visit, leaving on the night of 15 December. Official\n  talks with Prime Minister Tarique Rahman are set for\n  Monday, covering trade, investment, tourism, education,\n  human resources and maritime connectivity.\n\nWhy it matters:\n  It is the first state visit by a foreign head of state\n  or government since the BNP-led government took office\n  in February, and a test of Dhaka's regional diplomacy.\n\nWatch:\n  Agreements signed on Monday, especially on labour,\n  trade and maritime cooperation.\n\nSource:\n  The Business Standard (UNB), 12 December 2026\n\nLink:\n  https://www.tbsnews.net/foreign-policy/dhaka-roll-out-red-carpet-maldivian-president-muizzu-arrives-tomorrow-1630846\n\n[6] Dollar pressure and weak bank lending persist\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Economy / banking\n\nWhat happened:\n  Reports on Saturday said import-payment pressure has\n  pushed the dollar past Tk 126, reserves are around\n  $29 billion, and Bangladesh Bank has sold over\n  $1 billion since July to steady the taka. Private-sector\n  credit growth has stayed below 5 percent, with roughly\n  30 of 61 banks unable to meaningfully expand lending.\n  Separately, a new remittance study said Gulf countries\n  supplied 46.39 percent of Bangladesh's $35.59 billion\n  in remittances in FY2025-26.\n\nWhy it matters:\n  Weak banks and a pressured taka limit how far rate\n  cuts can revive investment, even as remittances keep\n  supporting household spending.\n\nWatch:\n  Bangladesh Bank dollar sales, reserve levels, and\n  whether lending recovers in the new year.\n\nSource:\n  DOSSIER compilation of Bangladeshi newspapers,\n  12 December 2026, 6:57 PM; The Business Standard,\n  12 December 2026, 1:30 PM\n\nLink:\n  https://dossier.themuslim.company/article/cheaper-money-will-not-restart-lending-30-of-61-banks-cannot/\n\n[7] Heavy rain forecast; Dhaka air hazardous\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Weather / air quality\n\nWhat happened:\n  The Bangladesh Meteorological Department warned of\n  moderately heavy to heavy rain in Rajshahi, Dhaka\n  and Khulna divisions and the Cumilla region for\n  24 hours from 6pm Saturday, then in Chattogram and\n  the Hill Tracts from 6pm Sunday. Heavy means\n  44 to 88 millimetres in 24 hours. Earlier Saturday,\n  Dhaka topped world pollution rankings with hazardous\n  air, before rain was expected to clear it briefly.\n\nWhy it matters:\n  Unseasonal heavy rain can damage ripe paddy and\n  winter crops and disrupt travel; hazardous air is\n  a direct health risk, especially for children and\n  people with asthma or heart conditions.\n\nWatch:\n  Rain totals through Sunday, colder nights around\n  15-16 December, and whether Dhaka's air stays cleaner.\n\nSource:\n  Daily Observer, 12 December 2026, 10:19 AM;\n  UNB air-quality report, 12 December 2026\n\nLink:\n  https://observerbd.com/news/612888\n\n============================================================\nBOTTOM LINE\n============================================================\n- Security dominates: Dhaka blasts, a large BGB\n  deployment, and uncertain KNF hostage talks.\n- The lapsed Ganges treaty is the biggest medium-term\n  risk, with the dry season starting 1 January.\n- Watch Sunday for the Maldives visit, rain in the\n  south-east, and any hostage or blast developments.\n\n------------------------------------------------------------"
+}

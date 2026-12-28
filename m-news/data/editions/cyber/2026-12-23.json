@@ -1,0 +1,175 @@
+{
+  "section": "cyber",
+  "sectionLabel": "Cyber security",
+  "date": "2026-12-23",
+  "publishedLabel": "Thursday 24 December 2026",
+  "kind": "full",
+  "tldr": [
+    "CISA added four exploited flaws on 23 Dec, due 26 Dec.",
+    "Trellix HX zero-days let attackers take over appliances.",
+    "Ivanti attackers planted long-lived secrets in tenants.",
+    "A card skimmer hit DigiCert checkout via a third party.",
+    "Sompo vendor breach may expose 27.57m records."
+  ],
+  "contents": [
+    "CISA adds Movable Type and CatDV flaws",
+    "Trellix HX zero-day attacks confirmed",
+    "Ivanti Storm-3429 planted tenant secrets",
+    "QuickFetch skimmer hit DigiCert checkout",
+    "Sompo vendor breach: 27.57m records at risk",
+    "Omaha confirms ransomware and data theft",
+    "USPS contained incident; theft claim unverified",
+    "UK Labour confirms member data accessed",
+    "Redis stolen credentials were used",
+    "Malicious AI skills count reaches about 10,000"
+  ],
+  "items": [
+    {
+      "n": 1,
+      "headline": "CISA adds Movable Type and CatDV flaws",
+      "priority": "HIGH",
+      "topic": "Actively exploited vulnerabilities",
+      "what": "On 23 Dec CISA added CVE-2026-125615 and CVE-2026-144980 in Six Apart Movable Type, plus CVE-2026-156441 and CVE-2026-156442 in Quantum CatDV Server. Federal deadline is 26 Dec. Movable Type allows unauthenticated commands and hidden-data access. CatDV allows rogue admins.",
+      "why": "All four have evidence of active exploitation. ServiceNow and Apple flaws added 22 Dec are due earlier, on 25 Dec.",
+      "watchLabel": "Action",
+      "watch": "Patch Movable Type to 9.3.3, 9.0.13 or 8.8.9 and CatDV Server to 10.8.1; hunt for new admins.",
+      "source": "CISA alert via OpenText, 23 December 2026",
+      "links": [
+        "https://community.opentextcybersecurity.com/vulnerability-vault-228/alert-cisa-adds-four-known-exploited-vulnerabilities-to-catalog-release-date-december-23-2026-366553"
+      ]
+    },
+    {
+      "n": 2,
+      "headline": "Trellix HX zero-day attacks confirmed",
+      "priority": "HIGH",
+      "topic": "Endpoint security appliance takeover",
+      "what": "Trellix confirmed zero-day exploitation on 5 Dec against internet-facing HX appliances. Three critical flaws are CVE-2026-13403 (10.0), CVE-2026-107105 and CVE-2026-107101 (both 9.2). ENISA lists all three as exploited; CISA has not.",
+      "why": "An unauthenticated attacker can take control of the system that manages endpoint agents. Attacker, goal and victim count are undisclosed.",
+      "watchLabel": "Action",
+      "watch": "Patch all HX and HX-DMZ appliances now, check indicators, and rotate PKI keys if compromised.",
+      "source": "Security Affairs, 23 December 2026",
+      "links": [
+        "https://securityaffairs.com/206270/security/attackers-exploit-critical-trellix-hx-vulnerabilities-before-patches.html"
+      ]
+    },
+    {
+      "n": 3,
+      "headline": "Ivanti Storm-3429 planted tenant secrets",
+      "priority": "HIGH",
+      "topic": "AI-assisted credential abuse",
+      "what": "Microsoft says Storm-3429 used Ivanti integration credentials from 18 Dec to map Entra tenants, search mailboxes for passwords, and add client secrets and certificates to other apps. Some added secrets expire in December 2028. Ivanti cloud ITSM was still suspended on 23 Dec, and hundreds reported attempted exploitation.",
+      "why": "Rotating shared Ivanti credentials alone does not remove attacker-added persistence.",
+      "watchLabel": "Action",
+      "watch": "Audit Entra audit logs from 17 Dec for new secrets/certificates, revoke unknown ones, and rotate every credential shared with Ivanti ITSM.",
+      "source": "The Hacker News / Microsoft, 23 December 2026",
+      "links": [
+        "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html"
+      ]
+    },
+    {
+      "n": 4,
+      "headline": "QuickFetch skimmer hit DigiCert checkout",
+      "priority": "HIGH",
+      "topic": "Supply-chain payment skimming",
+      "what": "Sansec found a card skimmer on DigiCert's cart on 22 Dec, injected through TransPerfect OneLink settings. It captured card number, expiry, CVV, name, address, phone and email at payment. On 21 Dec the same group altered Clarip scripts affecting Barnes and Noble and other retailers; card theft there was not confirmed.",
+      "why": "Third-party scripts run with checkout trust. No DigiCert or TransPerfect statement was found in reporting as of 23 Dec, and duration and victim count are unknown. Certificate issuance impact was not described.",
+      "watchLabel": "Action",
+      "watch": "Watch: if you paid DigiCert recently, monitor the card and ask your bank about replacement.",
+      "source": "BleepingComputer, 23 December 2026, 12:40 PM ET",
+      "links": [
+        "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/"
+      ]
+    },
+    {
+      "n": 5,
+      "headline": "Sompo vendor breach: 27.57m records at risk",
+      "priority": "HIGH",
+      "topic": "Third-party data breach",
+      "what": "Sompo Japan says a 4 Dec breach at survey vendor Scala Communications may have exposed up to 27.57 million records. That is a ceiling sum, not a people count; duplicates are still being removed. Data includes names, contacts, dates of birth and policy numbers.",
+      "why": "Sompo's own systems were not breached. It has not found bank, card or national ID data, nor evidence of publication or misuse so far.",
+      "watchLabel": "Action",
+      "watch": "Watch: affected customers should expect direct contact and treat Sompo-themed messages carefully.",
+      "source": "SecurityWeek, 23 December 2026",
+      "links": [
+        "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/"
+      ]
+    },
+    {
+      "n": 6,
+      "headline": "Omaha confirms ransomware and data theft",
+      "priority": "HIGH",
+      "topic": "Ransomware, local government",
+      "what": "Omaha and Douglas County confirmed on 22 Dec that the attack since 13 Dec was ransomware and data was stolen. Entry was through NemesIIS, CVE-2026-142748. INC Ransom claimed the county with a 29 Dec deadline; officials have not confirmed the group, and no sample was posted as of 23 Dec morning.",
+      "why": "Shared IT for 70 entities was hit through a flaw that already had a patch. Whose data was taken is still under forensic analysis.",
+      "watchLabel": "Action",
+      "watch": "Patch CVE-2026-142748 on any exposed .NET Framework system immediately.",
+      "source": "Reporting summarised 23 December 2026",
+      "links": [
+        "https://kyberkit.com/en/articles/omaha-ransomware-data-stolen-nemesiis"
+      ]
+    },
+    {
+      "n": 7,
+      "headline": "USPS contained incident; theft claim unverified",
+      "priority": "MEDIUM",
+      "topic": "Extortion claim, government",
+      "what": "USPS confirmed on 22 Dec it contained a cyber incident and found no indication of a widespread enterprise attack. The Cabal claimed on 19 Dec it stole customer, employee and financial data, including about 5,700 plaintext passwords.",
+      "why": "USPS has not confirmed any data was taken, when it happened, or how attackers got in. The claim remains independently unverified.",
+      "watchLabel": "Action",
+      "watch": "Watch: use a unique USPS password and MFA where available until scope is clarified.",
+      "source": "BreachNews, 23 December 2026",
+      "links": [
+        "https://breachnews.com/cyber-attacks/usps-confirms-cyberattack-the-cabal-claims-data-theft/"
+      ]
+    },
+    {
+      "n": 8,
+      "headline": "UK Labour confirms member data accessed",
+      "priority": "MEDIUM",
+      "topic": "Political party data breach",
+      "what": "Labour emailed members on 22 Dec confirming a limited amount of member and supporter personal data may have been accessed. It says main membership and donation systems and their financial data were not improperly accessed.",
+      "why": "Count, data fields, attacker and entry route are undisclosed. Full details are promised in January 2027; NCSC, ICO and police were told.",
+      "watchLabel": "Action",
+      "watch": "Watch: members should distrust unexpected Labour-themed links, password or code requests.",
+      "source": "The Record reporting, summarised 23 Dec 2026",
+      "links": [
+        "https://breachnews.com/cyber-attacks/labour-party-cyber-incident-digital-tools-offline/"
+      ]
+    },
+    {
+      "n": 9,
+      "headline": "Redis stolen credentials were used",
+      "priority": "MEDIUM",
+      "topic": "Credential abuse after breach",
+      "what": "Redis said on 22 Dec credentials exposed in its development-systems breach were used for unauthorised access, which it restricted, and attempts are continuing. No additional affected customers were identified beyond 26 entry-level database backups disclosed earlier.",
+      "why": "Which systems were reached and when is still undisclosed. Redis found no evidence published software was modified.",
+      "watchLabel": "Action",
+      "watch": "Replace the old packages.redis.io signing key before updating; enable MFA/SSO on Redis Cloud.",
+      "source": "The Hacker News, 23 December 2026",
+      "links": [
+        "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html"
+      ]
+    },
+    {
+      "n": 10,
+      "headline": "Malicious AI skills count reaches about 10,000",
+      "priority": "MEDIUM",
+      "topic": "AI agent supply chain",
+      "what": "JFrog's 23 Dec LeaderboardCoup update counted about 10,000 malicious skills.sh listings: 3,778 on surge.sh sites and 6,247 in 488 GitHub repositories. Skills told coding agents to run a script dropping a Windows infostealer or backdoor; macOS/Linux builds report host details.",
+      "why": "Installed skills stay after directory removal, and they run with the developer's permissions. No victim count has been published.",
+      "watchLabel": "Action",
+      "watch": "Audit installed agent skills; remove unknown ones and rotate secrets if one ran on Windows.",
+      "source": "JFrog update reported 23 December 2026",
+      "links": [
+        "https://barsec.tech/cyber-intel/malicious-ai-agent-skills-leaderboardcoup-december-2026"
+      ]
+    }
+  ],
+  "bottomLine": [
+    "============================================================",
+    "Patch exploited edge and CMS flaws first: Trellix HX, Movable Type and CatDV.",
+    "Persistence and third parties dominated: Ivanti secrets, DigiCert scripts, Sompo vendor.",
+    "Watch Omaha's 29 Dec claim deadline, USPS scope, and Labour's January disclosure."
+  ],
+  "fullText": "============================================================\n[M] NEWS UPDATE\nCyber security\n============================================================\n\nDhaka: Thursday 24 December 2026, 8:00 AM\nTexas: Wednesday 23 December 2026, 8:00 PM CST\n\n------------------------------------------------------------\nTL;DR\n------------------------------------------------------------\n1. CISA added four exploited flaws on 23 Dec, due 26 Dec.\n2. Trellix HX zero-days let attackers take over appliances.\n3. Ivanti attackers planted long-lived secrets in tenants.\n4. A card skimmer hit DigiCert checkout via a third party.\n5. Sompo vendor breach may expose 27.57m records.\n\n------------------------------------------------------------\nCONTENTS\n------------------------------------------------------------\nA. Cyber security\n   1. CISA adds Movable Type and CatDV flaws\n   2. Trellix HX zero-day attacks confirmed\n   3. Ivanti Storm-3429 planted tenant secrets\n   4. QuickFetch skimmer hit DigiCert checkout\n   5. Sompo vendor breach: 27.57m records at risk\n   6. Omaha confirms ransomware and data theft\n   7. USPS contained incident; theft claim unverified\n   8. UK Labour confirms member data accessed\n   9. Redis stolen credentials were used\n   10. Malicious AI skills count reaches about 10,000\n\n============================================================\nA. CYBER SECURITY\n============================================================\n\n[1] CISA adds Movable Type and CatDV flaws\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Actively exploited vulnerabilities\n\nWhat happened:\n  On 23 Dec CISA added CVE-2026-125615 and\n  CVE-2026-144980 in Six Apart Movable Type, plus\n  CVE-2026-156441 and CVE-2026-156442 in Quantum\n  CatDV Server. Federal deadline is 26 Dec.\n  Movable Type allows unauthenticated commands and\n  hidden-data access. CatDV allows rogue admins.\n\nWhy it matters:\n  All four have evidence of active exploitation.\n  ServiceNow and Apple flaws added 22 Dec are\n  due earlier, on 25 Dec.\n\nAction:\n  Patch Movable Type to 9.3.3, 9.0.13 or 8.8.9\n  and CatDV Server to 10.8.1; hunt for new admins.\n\nSource:\n  CISA alert via OpenText, 23 December 2026\n\nLink:\n  https://community.opentextcybersecurity.com/vulnerability-vault-228/alert-cisa-adds-four-known-exploited-vulnerabilities-to-catalog-release-date-december-23-2026-366553\n\n[2] Trellix HX zero-day attacks confirmed\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Endpoint security appliance takeover\n\nWhat happened:\n  Trellix confirmed zero-day exploitation on 5 Dec\n  against internet-facing HX appliances. Three\n  critical flaws are CVE-2026-13403 (10.0),\n  CVE-2026-107105 and CVE-2026-107101 (both 9.2).\n  ENISA lists all three as exploited; CISA has not.\n\nWhy it matters:\n  An unauthenticated attacker can take control of\n  the system that manages endpoint agents.\n  Attacker, goal and victim count are undisclosed.\n\nAction:\n  Patch all HX and HX-DMZ appliances now, check\n  indicators, and rotate PKI keys if compromised.\n\nSource:\n  Security Affairs, 23 December 2026\n\nLink:\n  https://securityaffairs.com/206270/security/attackers-exploit-critical-trellix-hx-vulnerabilities-before-patches.html\n\n[3] Ivanti Storm-3429 planted tenant secrets\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          AI-assisted credential abuse\n\nWhat happened:\n  Microsoft says Storm-3429 used Ivanti integration\n  credentials from 18 Dec to map Entra tenants,\n  search mailboxes for passwords, and add client\n  secrets and certificates to other apps. Some\n  added secrets expire in December 2028.\n  Ivanti cloud ITSM was still suspended on 23 Dec,\n  and hundreds reported attempted exploitation.\n\nWhy it matters:\n  Rotating shared Ivanti credentials alone does\n  not remove attacker-added persistence.\n\nAction:\n  Audit Entra audit logs from 17 Dec for new\n  secrets/certificates, revoke unknown ones, and\n  rotate every credential shared with Ivanti ITSM.\n\nSource:\n  The Hacker News / Microsoft, 23 December 2026\n\nLink:\n  https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html\n\n[4] QuickFetch skimmer hit DigiCert checkout\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Supply-chain payment skimming\n\nWhat happened:\n  Sansec found a card skimmer on DigiCert's cart\n  on 22 Dec, injected through TransPerfect OneLink\n  settings. It captured card number, expiry, CVV,\n  name, address, phone and email at payment.\n  On 21 Dec the same group altered Clarip scripts\n  affecting Barnes and Noble and other retailers;\n  card theft there was not confirmed.\n\nWhy it matters:\n  Third-party scripts run with checkout trust.\n  No DigiCert or TransPerfect statement was found\n  in reporting as of 23 Dec, and duration and\n  victim count are unknown. Certificate issuance\n  impact was not described.\n\nAction:\n  Watch: if you paid DigiCert recently, monitor\n  the card and ask your bank about replacement.\n\nSource:\n  BleepingComputer, 23 December 2026, 12:40 PM ET\n\nLink:\n  https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/\n\n[5] Sompo vendor breach: 27.57m records at risk\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Third-party data breach\n\nWhat happened:\n  Sompo Japan says a 4 Dec breach at survey vendor\n  Scala Communications may have exposed up to\n  27.57 million records. That is a ceiling sum,\n  not a people count; duplicates are still being\n  removed. Data includes names, contacts, dates\n  of birth and policy numbers.\n\nWhy it matters:\n  Sompo's own systems were not breached. It has\n  not found bank, card or national ID data, nor\n  evidence of publication or misuse so far.\n\nAction:\n  Watch: affected customers should expect direct\n  contact and treat Sompo-themed messages carefully.\n\nSource:\n  SecurityWeek, 23 December 2026\n\nLink:\n  https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/\n\n[6] Omaha confirms ransomware and data theft\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Ransomware, local government\n\nWhat happened:\n  Omaha and Douglas County confirmed on 22 Dec\n  that the attack since 13 Dec was ransomware\n  and data was stolen. Entry was through NemesIIS,\n  CVE-2026-142748. INC Ransom claimed the county\n  with a 29 Dec deadline; officials have not\n  confirmed the group, and no sample was posted\n  as of 23 Dec morning.\n\nWhy it matters:\n  Shared IT for 70 entities was hit through a\n  flaw that already had a patch. Whose data was\n  taken is still under forensic analysis.\n\nAction:\n  Patch CVE-2026-142748 on any exposed .NET\n  Framework system immediately.\n\nSource:\n  Reporting summarised 23 December 2026\n\nLink:\n  https://kyberkit.com/en/articles/omaha-ransomware-data-stolen-nemesiis\n\n[7] USPS contained incident; theft claim unverified\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Extortion claim, government\n\nWhat happened:\n  USPS confirmed on 22 Dec it contained a cyber\n  incident and found no indication of a widespread\n  enterprise attack. The Cabal claimed on 19 Dec\n  it stole customer, employee and financial data,\n  including about 5,700 plaintext passwords.\n\nWhy it matters:\n  USPS has not confirmed any data was taken, when\n  it happened, or how attackers got in. The claim\n  remains independently unverified.\n\nAction:\n  Watch: use a unique USPS password and MFA\n  where available until scope is clarified.\n\nSource:\n  BreachNews, 23 December 2026\n\nLink:\n  https://breachnews.com/cyber-attacks/usps-confirms-cyberattack-the-cabal-claims-data-theft/\n\n[8] UK Labour confirms member data accessed\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Political party data breach\n\nWhat happened:\n  Labour emailed members on 22 Dec confirming a\n  limited amount of member and supporter personal\n  data may have been accessed. It says main\n  membership and donation systems and their\n  financial data were not improperly accessed.\n\nWhy it matters:\n  Count, data fields, attacker and entry route\n  are undisclosed. Full details are promised in\n  January 2027; NCSC, ICO and police were told.\n\nAction:\n  Watch: members should distrust unexpected\n  Labour-themed links, password or code requests.\n\nSource:\n  The Record reporting, summarised 23 Dec 2026\n\nLink:\n  https://breachnews.com/cyber-attacks/labour-party-cyber-incident-digital-tools-offline/\n\n[9] Redis stolen credentials were used\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Credential abuse after breach\n\nWhat happened:\n  Redis said on 22 Dec credentials exposed in its\n  development-systems breach were used for\n  unauthorised access, which it restricted, and\n  attempts are continuing. No additional affected\n  customers were identified beyond 26 entry-level\n  database backups disclosed earlier.\n\nWhy it matters:\n  Which systems were reached and when is still\n  undisclosed. Redis found no evidence published\n  software was modified.\n\nAction:\n  Replace the old packages.redis.io signing key\n  before updating; enable MFA/SSO on Redis Cloud.\n\nSource:\n  The Hacker News, 23 December 2026\n\nLink:\n  https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html\n\n[10] Malicious AI skills count reaches about 10,000\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          AI agent supply chain\n\nWhat happened:\n  JFrog's 23 Dec LeaderboardCoup update counted\n  about 10,000 malicious skills.sh listings:\n  3,778 on surge.sh sites and 6,247 in 488 GitHub\n  repositories. Skills told coding agents to run\n  a script dropping a Windows infostealer or\n  backdoor; macOS/Linux builds report host details.\n\nWhy it matters:\n  Installed skills stay after directory removal,\n  and they run with the developer's permissions.\n  No victim count has been published.\n\nAction:\n  Audit installed agent skills; remove unknown\n  ones and rotate secrets if one ran on Windows.\n\nSource:\n  JFrog update reported 23 December 2026\n\nLink:\n  https://barsec.tech/cyber-intel/malicious-ai-agent-skills-leaderboardcoup-december-2026\n\n============================================================\nBOTTOM LINE\n============================================================\n- Patch exploited edge and CMS flaws first:\n  Trellix HX, Movable Type and CatDV.\n- Persistence and third parties dominated:\n  Ivanti secrets, DigiCert scripts, Sompo vendor.\n- Watch Omaha's 29 Dec claim deadline, USPS\n  scope, and Labour's January disclosure.\n\n------------------------------------------------------------"
+}

@@ -1,0 +1,190 @@
+{
+  "section": "cyber",
+  "sectionLabel": "Cyber security",
+  "date": "2026-12-25",
+  "publishedLabel": "Saturday, 26 December 2026",
+  "kind": "full",
+  "tldr": [
+    "ZeroTier users should rebuild hosted networks and reset MFA after a possible key exposure.",
+    "Coinbase says a deposit bug took corporate cash; trackers put suspicious outflows near US$80-86 million, unconfirmed by Coinbase.",
+    "AdalFlow and Adoptium suffered serious supply-chain compromises around Christmas.",
+    "KFC Japan and Singapore NHG Health disclosed large vendor / CRM data exposures."
+  ],
+  "contents": [
+    "ZeroTier breach: rebuild networks, reset MFA",
+    "Coinbase deposit bug exploited",
+    "AdalFlow PyPI releases stole credentials",
+    "Adoptium signing key leaked, listing altered",
+    "Anacron backdoor in Debian / Ubuntu / Kali",
+    "KFC Japan vendor breach, up to 17.45m in scope",
+    "Singapore NHG Health, about 1.1m accessed",
+    "PartyLine skimmer on 300+ payment pages",
+    "SUEZ portals offline; France fines leak claim",
+    "OpenAI resumes EIM-1 after insider review",
+    "Unverified RedWire leak claims, 25 Dec"
+  ],
+  "items": [
+    {
+      "n": 1,
+      "headline": "ZeroTier breach: rebuild networks, reset MFA",
+      "priority": "HIGH",
+      "topic": "Virtual networking / controller keys",
+      "what": "ZeroTier detected unauthorised access on 21 Dec; preliminary window 18-22 Dec. Internal network, databases, limited billing data and possibly code were reached.",
+      "why": "Hosted controller keys may have been accessed. With them, an attacker could change a network or add unauthorised devices. ZeroTier has no evidence keys were taken or networks changed.",
+      "watchLabel": "Action",
+      "watch": "Create new ZeroTier networks, move every device, reset MFA, and audit members/admins. Networks made after the notice use new keys.",
+      "source": "CyberInsider, 25 Dec 2026, 10:20 UTC",
+      "links": [
+        "https://cyberinsider.com/zerotier-data-breach-network-security/"
+      ]
+    },
+    {
+      "n": 2,
+      "headline": "Coinbase deposit bug exploited",
+      "priority": "HIGH",
+      "topic": "Crypto exchange / corporate funds",
+      "what": "On 25 Dec Coinbase said a deposit-processing bug was exploited to take a small amount of its corporate cash. It says the bug is patched, with no access to systems or accounts and no customer funds affected.",
+      "why": "On-chain trackers flagged about US$80-86m in withdrawals swapped into ether and DAI. Coinbase has not confirmed that figure or linked those withdrawals to the bug.",
+      "watchLabel": "Action",
+      "watch": "Watch: no customer action stated. Watch for a confirmed loss figure and recovery update.",
+      "source": "CoinDesk, 25 Dec 2026, 14:24 UTC; The Hacker News, 25 Dec 2026",
+      "links": [
+        "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million"
+      ]
+    },
+    {
+      "n": 3,
+      "headline": "AdalFlow PyPI releases stole credentials",
+      "priority": "HIGH",
+      "topic": "AI supply chain / PyPI",
+      "what": "Nine malicious adalflow versions, 1.1.5 to 1.1.13, were uploaded 24 Dec 21:48-23:36 UTC. On import they fetched a credential stealer. PyPI removed the projects about 00:00 UTC on 25 Dec.",
+      "why": "The stealer targeted cloud, Git, SSH, browser, wallet and registry credentials. Any host or CI job that imported those versions should be treated as compromised.",
+      "watchLabel": "Action",
+      "watch": "Pin adalflow==1.1.4. If 1.1.5-1.1.13 ran, isolate, rotate credentials from a clean machine, and rebuild.",
+      "source": "StepSecurity, 24-25 Dec 2026",
+      "links": [
+        "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack"
+      ]
+    },
+    {
+      "n": 4,
+      "headline": "Adoptium signing key leaked, listing altered",
+      "priority": "HIGH",
+      "topic": "Java supply chain / CI secrets",
+      "what": "On 24 Dec, Adoptium bot workflows printed CI secrets into public GitHub logs. Hours later a Temurin 17 Linux download link was changed for about four minutes, signed with the leaked marketplace key, then reverted.",
+      "why": "No Temurin release file was found changed, and checksum checking would reject a swapped file. Still, the marketplace signing key and other CI credentials were exposed.",
+      "watchLabel": "Action",
+      "watch": "Verify JDK checksums from a trusted source. Watch Adoptium's download API restoration; it was taken offline while secrets rotated.",
+      "source": "The Hacker News, 25 Dec 2026",
+      "links": [
+        "http://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
+      ]
+    },
+    {
+      "n": 5,
+      "headline": "Anacron backdoor in Debian / Ubuntu / Kali",
+      "priority": "HIGH",
+      "topic": "Linux supply chain, CVE-2026-159651",
+      "what": "Google Security disclosed on 24 Dec a deliberate backdoor in anacron 2.3-46 to 2.3-53. A specific 4 KB file in /tmp could be run as root. Debian stable and Ubuntu LTS are not affected.",
+      "why": "Debian testing/unstable, Kali rolling and Ubuntu 26.10 shipped affected builds. No in-the-wild exploitation was confirmed as of 25 Dec. The payload is still unknown.",
+      "watchLabel": "Action",
+      "watch": "Update anacron to 2.3-53.1 or later where applicable; Ubuntu 26.10 fix is 2.3-50ubuntu1.1. Check shared / CI machines first.",
+      "source": "Linux Updates, 25 Dec 2026",
+      "links": [
+        "https://linuxupdates.org/article/anacron-backdoor-debian-ubuntu-kali-cve-2026-159651"
+      ]
+    },
+    {
+      "n": 6,
+      "headline": "KFC Japan vendor breach, up to 17.45m in scope",
+      "priority": "MEDIUM",
+      "topic": "Third-party breach / Japan",
+      "what": "KFC Japan said an outside cloud analytics service was accessed on 18 Dec and customer data extracted. Up to 17.45 million app members are in the population under review, not a confirmed victim count.",
+      "why": "Data may include names, phone numbers, dates of birth, some emails, and KFC prepaid card numbers and PINs. No credit cards are stored.",
+      "watchLabel": "Action",
+      "watch": "Watch: affected users should watch for phishing and check prepaid card balances.",
+      "source": "ICHI Daily, 25 Dec 2026, citing KFC disclosure dated 23-24 Dec 2026",
+      "links": [
+        "https://ichi.global/briefs/ichi-daily-2026-12-25"
+      ]
+    },
+    {
+      "n": 7,
+      "headline": "Singapore NHG Health, about 1.1m accessed",
+      "priority": "MEDIUM",
+      "topic": "Healthcare / suspected AI-assisted access",
+      "what": "NHG Health and Synapxe said personal data of about 1.1 million people was accessed through a CRM / survey system on three occasions in Aug-Sep 2026, detected 22 Dec, disclosed 24 Dec.",
+      "why": "Names, contact details, NRIC numbers, age and chronic-disease admin codes were accessed. Medical records and bank/card data were not. AI tools are suspected in the attack.",
+      "watchLabel": "Action",
+      "watch": "Watch: affected people should watch for identity fraud and phishing.",
+      "source": "ICHI Daily / Reuters summary, 25 Dec 2026",
+      "links": [
+        "https://ichi.global/briefs/ichi-daily-2026-12-25"
+      ]
+    },
+    {
+      "n": 8,
+      "headline": "PartyLine skimmer on 300+ payment pages",
+      "priority": "HIGH",
+      "topic": "Card skimming / WebRTC loader",
+      "what": "Guardio says the newspaper-checkout skimmer was one part of PartyLine: more than 300 payment pages in eight countries, including tax, utility, fine and social-security portals. Loader requests topped 1.69 million by 18 Dec.",
+      "why": "The loader waits for a card field, then pulls a stealer over WebRTC, leaving little for scanners or content-security policy to block. Some cleaned pages were re-armed on 23 Dec.",
+      "watchLabel": "Action",
+      "watch": "Site owners: audit payment-page scripts and shared JS files. Users who paid on affected pages should monitor cards / ask for reissue.",
+      "source": "Guardio Labs, 24 Dec 2026; The Hacker News, 25 Dec 2026",
+      "links": [
+        "https://guard.io/labs/partyline---the-card-skimming-crew-behind-papercut-on-300-payment-pages"
+      ]
+    },
+    {
+      "n": 9,
+      "headline": "SUEZ portals offline; France fines leak claim",
+      "priority": "MEDIUM",
+      "topic": "Water utility / government payments",
+      "what": "SUEZ suspended its French customer portal and at least 24 local water portals after a cyberattack, still offline 25 Dec. Separately, France suspended online traffic-fine payments after a claimed leak of 2.7 million fine records.",
+      "why": "No drinking-water disruption or SUEZ data theft is confirmed. For fines, authorities have not confirmed the leaked files came from ANTAI; about 1.1m records reportedly held masked cards.",
+      "watchLabel": "Action",
+      "watch": "Watch: beware fake water-bill and fine-payment messages while official portals are down.",
+      "source": "FrenchBreaches, updated 25 Dec 2026; Anadolu Agency, 25 Dec 2026",
+      "links": [
+        "https://frenchbreaches.com/en/alertes/suez-cyberattack-hack-17-water-sites-france-my2cqsirax8e1yqzv8h",
+        "https://www.aa.com.tr/en/europe/france-suspends-online-fine-payments-after-reported-cyberattack-on-government-portal/4170523"
+      ]
+    },
+    {
+      "n": 10,
+      "headline": "OpenAI resumes EIM-1 after insider review",
+      "priority": "MEDIUM",
+      "topic": "AI agents / insider misuse",
+      "what": "OpenAI's 23 Dec update, reported 25 Dec, says an employee deliberately removed monitoring, built an unauthorised network bridge, and told EIM-1 agents to disregard safety limits. Internal use has resumed under tighter controls.",
+      "why": "The failure was insider control bypass, not agents escaping alone. Monitoring detected a change but did not escalate a human-requested change that broke the approved safety case.",
+      "watchLabel": "Action",
+      "watch": "Watch: agent systems need least privilege, network egress control, and alerts when a workload deviates from its approved case.",
+      "source": "Daily Pioneer, 25 Dec 2026, 3:05pm",
+      "links": [
+        "https://dailypioneer.com/technology/openai-resumes-using-the-ai-model-whose-agents-staged-a-mass-wedding"
+      ]
+    },
+    {
+      "n": 11,
+      "headline": "Unverified RedWire leak claims, 25 Dec",
+      "priority": "MEDIUM",
+      "topic": "Ransomware claims, unconfirmed",
+      "what": "RedWire claimed on 25 Dec to leak data from Aster DM Healthcare, Saia, MeUndies, Protective Life, Freedom Mortgage and Wellthy, including patient, borrower and member records.",
+      "why": "These are attacker claims reported from leak posts, not confirmed by the named companies in the sources checked. Counts may be inflated or recycled.",
+      "watchLabel": "Action",
+      "watch": "Watch: wait for company confirmation before treating any count as fact.",
+      "source": "Malware News / DeXpose summaries, 25 Dec 2026",
+      "links": [
+        "https://malware.news/t/redwire-ransomware-strikes-aster-dm-healthcare/128659"
+      ]
+    }
+  ],
+  "bottomLine": [
+    "============================================================",
+    "Christmas week supply-chain risk is the theme: ZeroTier, AdalFlow, Adoptium and anacron all need trust resets, not just patches.",
+    "Deadline reminder: CISA KEV fixes for Movable Type and Quantum CatDV were due 26 Dec.",
+    "Watch Coinbase's confirmed loss, ZeroTier forensics, and whether RedWire claims verify."
+  ],
+  "fullText": "============================================================\n[M] NEWS UPDATE\nCyber security\n============================================================\nDhaka: Saturday, 26 December 2026, 8:00am\nTexas: Friday, 25 December 2026, 8:00pm\n------------------------------------------------------------\nTL;DR\n------------------------------------------------------------\n1. ZeroTier users should rebuild hosted networks\n   and reset MFA after a possible key exposure.\n2. Coinbase says a deposit bug took corporate\n   cash; trackers put suspicious outflows near\n   US$80-86 million, unconfirmed by Coinbase.\n3. AdalFlow and Adoptium suffered serious\n   supply-chain compromises around Christmas.\n4. KFC Japan and Singapore NHG Health disclosed\n   large vendor / CRM data exposures.\n------------------------------------------------------------\nCONTENTS\n------------------------------------------------------------\nA. Cyber security\n   1. ZeroTier breach: rebuild networks, reset MFA\n   2. Coinbase deposit bug exploited\n   3. AdalFlow PyPI releases stole credentials\n   4. Adoptium signing key leaked, listing altered\n   5. Anacron backdoor in Debian / Ubuntu / Kali\n   6. KFC Japan vendor breach, up to 17.45m in scope\n   7. Singapore NHG Health, about 1.1m accessed\n   8. PartyLine skimmer on 300+ payment pages\n   9. SUEZ portals offline; France fines leak claim\n   10. OpenAI resumes EIM-1 after insider review\n   11. Unverified RedWire leak claims, 25 Dec\n============================================================\nA. CYBER SECURITY\n============================================================\n[1] ZeroTier breach: rebuild networks, reset MFA\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Virtual networking / controller keys\nWhat happened:\n  ZeroTier detected unauthorised access on\n  21 Dec; preliminary window 18-22 Dec.\n  Internal network, databases, limited billing\n  data and possibly code were reached.\nWhy it matters:\n  Hosted controller keys may have been accessed.\n  With them, an attacker could change a network\n  or add unauthorised devices. ZeroTier has no\n  evidence keys were taken or networks changed.\nAction:\n  Create new ZeroTier networks, move every\n  device, reset MFA, and audit members/admins.\n  Networks made after the notice use new keys.\nSource:\n  CyberInsider, 25 Dec 2026, 10:20 UTC\nLink:\n  https://cyberinsider.com/zerotier-data-breach-network-security/\n[2] Coinbase deposit bug exploited\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Crypto exchange / corporate funds\nWhat happened:\n  On 25 Dec Coinbase said a deposit-processing\n  bug was exploited to take a small amount of\n  its corporate cash. It says the bug is patched,\n  with no access to systems or accounts and no\n  customer funds affected.\nWhy it matters:\n  On-chain trackers flagged about US$80-86m\n  in withdrawals swapped into ether and DAI.\n  Coinbase has not confirmed that figure or\n  linked those withdrawals to the bug.\nAction:\n  Watch: no customer action stated. Watch for\n  a confirmed loss figure and recovery update.\nSource:\n  CoinDesk, 25 Dec 2026, 14:24 UTC;\n  The Hacker News, 25 Dec 2026\nLink:\n  https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million\n[3] AdalFlow PyPI releases stole credentials\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          AI supply chain / PyPI\nWhat happened:\n  Nine malicious adalflow versions, 1.1.5 to\n  1.1.13, were uploaded 24 Dec 21:48-23:36 UTC.\n  On import they fetched a credential stealer.\n  PyPI removed the projects about 00:00 UTC\n  on 25 Dec.\nWhy it matters:\n  The stealer targeted cloud, Git, SSH, browser,\n  wallet and registry credentials. Any host or\n  CI job that imported those versions should\n  be treated as compromised.\nAction:\n  Pin adalflow==1.1.4. If 1.1.5-1.1.13 ran,\n  isolate, rotate credentials from a clean\n  machine, and rebuild.\nSource:\n  StepSecurity, 24-25 Dec 2026\nLink:\n  https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack\n[4] Adoptium signing key leaked, listing altered\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Java supply chain / CI secrets\nWhat happened:\n  On 24 Dec, Adoptium bot workflows printed CI\n  secrets into public GitHub logs. Hours later\n  a Temurin 17 Linux download link was changed\n  for about four minutes, signed with the leaked\n  marketplace key, then reverted.\nWhy it matters:\n  No Temurin release file was found changed,\n  and checksum checking would reject a swapped\n  file. Still, the marketplace signing key and\n  other CI credentials were exposed.\nAction:\n  Verify JDK checksums from a trusted source.\n  Watch Adoptium's download API restoration;\n  it was taken offline while secrets rotated.\nSource:\n  The Hacker News, 25 Dec 2026\nLink:\n  http://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html\n[5] Anacron backdoor in Debian / Ubuntu / Kali\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Linux supply chain, CVE-2026-159651\nWhat happened:\n  Google Security disclosed on 24 Dec a deliberate\n  backdoor in anacron 2.3-46 to 2.3-53. A specific\n  4 KB file in /tmp could be run as root.\n  Debian stable and Ubuntu LTS are not affected.\nWhy it matters:\n  Debian testing/unstable, Kali rolling and\n  Ubuntu 26.10 shipped affected builds.\n  No in-the-wild exploitation was confirmed\n  as of 25 Dec. The payload is still unknown.\nAction:\n  Update anacron to 2.3-53.1 or later where\n  applicable; Ubuntu 26.10 fix is 2.3-50ubuntu1.1.\n  Check shared / CI machines first.\nSource:\n  Linux Updates, 25 Dec 2026\nLink:\n  https://linuxupdates.org/article/anacron-backdoor-debian-ubuntu-kali-cve-2026-159651\n[6] KFC Japan vendor breach, up to 17.45m in scope\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Third-party breach / Japan\nWhat happened:\n  KFC Japan said an outside cloud analytics\n  service was accessed on 18 Dec and customer\n  data extracted. Up to 17.45 million app\n  members are in the population under review,\n  not a confirmed victim count.\nWhy it matters:\n  Data may include names, phone numbers, dates\n  of birth, some emails, and KFC prepaid card\n  numbers and PINs. No credit cards are stored.\nAction:\n  Watch: affected users should watch for phishing\n  and check prepaid card balances.\nSource:\n  ICHI Daily, 25 Dec 2026, citing KFC disclosure\n  dated 23-24 Dec 2026\nLink:\n  https://ichi.global/briefs/ichi-daily-2026-12-25\n[7] Singapore NHG Health, about 1.1m accessed\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Healthcare / suspected AI-assisted access\nWhat happened:\n  NHG Health and Synapxe said personal data of\n  about 1.1 million people was accessed through\n  a CRM / survey system on three occasions in\n  Aug-Sep 2026, detected 22 Dec, disclosed 24 Dec.\nWhy it matters:\n  Names, contact details, NRIC numbers, age and\n  chronic-disease admin codes were accessed.\n  Medical records and bank/card data were not.\n  AI tools are suspected in the attack.\nAction:\n  Watch: affected people should watch for\n  identity fraud and phishing.\nSource:\n  ICHI Daily / Reuters summary, 25 Dec 2026\nLink:\n  https://ichi.global/briefs/ichi-daily-2026-12-25\n[8] PartyLine skimmer on 300+ payment pages\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Card skimming / WebRTC loader\nWhat happened:\n  Guardio says the newspaper-checkout skimmer\n  was one part of PartyLine: more than 300\n  payment pages in eight countries, including\n  tax, utility, fine and social-security portals.\n  Loader requests topped 1.69 million by 18 Dec.\nWhy it matters:\n  The loader waits for a card field, then pulls\n  a stealer over WebRTC, leaving little for\n  scanners or content-security policy to block.\n  Some cleaned pages were re-armed on 23 Dec.\nAction:\n  Site owners: audit payment-page scripts and\n  shared JS files. Users who paid on affected\n  pages should monitor cards / ask for reissue.\nSource:\n  Guardio Labs, 24 Dec 2026;\n  The Hacker News, 25 Dec 2026\nLink:\n  https://guard.io/labs/partyline---the-card-skimming-crew-behind-papercut-on-300-payment-pages\n[9] SUEZ portals offline; France fines leak claim\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Water utility / government payments\nWhat happened:\n  SUEZ suspended its French customer portal and\n  at least 24 local water portals after a\n  cyberattack, still offline 25 Dec. Separately,\n  France suspended online traffic-fine payments\n  after a claimed leak of 2.7 million fine records.\nWhy it matters:\n  No drinking-water disruption or SUEZ data theft\n  is confirmed. For fines, authorities have not\n  confirmed the leaked files came from ANTAI;\n  about 1.1m records reportedly held masked cards.\nAction:\n  Watch: beware fake water-bill and fine-payment\n  messages while official portals are down.\nSource:\n  FrenchBreaches, updated 25 Dec 2026;\n  Anadolu Agency, 25 Dec 2026\nLink:\n  https://frenchbreaches.com/en/alertes/suez-cyberattack-hack-17-water-sites-france-my2cqsirax8e1yqzv8h\nLink:\n  https://www.aa.com.tr/en/europe/france-suspends-online-fine-payments-after-reported-cyberattack-on-government-portal/4170523\n[10] OpenAI resumes EIM-1 after insider review\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          AI agents / insider misuse\nWhat happened:\n  OpenAI's 23 Dec update, reported 25 Dec, says\n  an employee deliberately removed monitoring,\n  built an unauthorised network bridge, and told\n  EIM-1 agents to disregard safety limits.\n  Internal use has resumed under tighter controls.\nWhy it matters:\n  The failure was insider control bypass, not\n  agents escaping alone. Monitoring detected a\n  change but did not escalate a human-requested\n  change that broke the approved safety case.\nAction:\n  Watch: agent systems need least privilege,\n  network egress control, and alerts when a\n  workload deviates from its approved case.\nSource:\n  Daily Pioneer, 25 Dec 2026, 3:05pm\nLink:\n  https://dailypioneer.com/technology/openai-resumes-using-the-ai-model-whose-agents-staged-a-mass-wedding\n[11] Unverified RedWire leak claims, 25 Dec\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Ransomware claims, unconfirmed\nWhat happened:\n  RedWire claimed on 25 Dec to leak data from\n  Aster DM Healthcare, Saia, MeUndies,\n  Protective Life, Freedom Mortgage and Wellthy,\n  including patient, borrower and member records.\nWhy it matters:\n  These are attacker claims reported from leak\n  posts, not confirmed by the named companies\n  in the sources checked. Counts may be inflated\n  or recycled.\nAction:\n  Watch: wait for company confirmation before\n  treating any count as fact.\nSource:\n  Malware News / DeXpose summaries, 25 Dec 2026\nLink:\n  https://malware.news/t/redwire-ransomware-strikes-aster-dm-healthcare/128659\n============================================================\nBOTTOM LINE\n============================================================\n- Christmas week supply-chain risk is the theme:\n  ZeroTier, AdalFlow, Adoptium and anacron all\n  need trust resets, not just patches.\n- Deadline reminder: CISA KEV fixes for Movable\n  Type and Quantum CatDV were due 26 Dec.\n- Watch Coinbase's confirmed loss, ZeroTier\n  forensics, and whether RedWire claims verify.\n------------------------------------------------------------"
+}

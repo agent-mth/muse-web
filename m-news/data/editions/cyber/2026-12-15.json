@@ -1,0 +1,159 @@
+{
+  "section": "cyber",
+  "sectionLabel": "Cyber security",
+  "date": "2026-12-15",
+  "publishedLabel": "Wednesday, 16 December 2026",
+  "kind": "full",
+  "tldr": [
+    "CISA added exploited VMware vCenter and ONLYOFFICE flaws, both CVSS 9.8, due 18 Dec.",
+    "A suspected AI agent exploited Citrix NetScaler for six hours and stole configs.",
+    "DEUTZ SerDia updates pushed credential stealers to 1,000+ devices.",
+    "Sainsbury's and MetLife confirmed breaches.",
+    "ARTEX, the AI pentesting agent, had 42 new vulnerability disclosures in one batch."
+  ],
+  "contents": [
+    "CISA: vCenter and ONLYOFFICE exploited",
+    "AI agent exploits Citrix NetScaler",
+    "DEUTZ SerDia supply-chain attack",
+    "NemesIIS gains self-spreading worm",
+    "Sainsbury's Food to Order breach",
+    "MetLife confirms US benefits breach",
+    "ARTEX: 42 vulnerabilities disclosed",
+    "OpenAI GPT-6 Cyber and NGINX flaw",
+    "EU sanctions IRGC cyber unit"
+  ],
+  "items": [
+    {
+      "n": 1,
+      "headline": "CISA: vCenter and ONLYOFFICE exploited",
+      "priority": "HIGH",
+      "topic": "Actively exploited CVEs",
+      "what": "On 15 Dec, CISA added CVE-2026-123903 in VMware vCenter and CVE-2026-142119 in ONLYOFFICE Workspace to its KEV catalog. Both are CVSS 9.8 and actively exploited.",
+      "why": "vCenter is a virtualization control plane. ONLYOFFICE flaw allows unauthenticated command execution on Linux/Mono installs.",
+      "watchLabel": "Action",
+      "watch": "Patch now; federal deadline is 18 Dec. ONLYOFFICE 12.9.0 fixes its flaw. Check for prior compromise, not only patching.",
+      "source": "CISA, 15 December 2026, 2:15 pm EST",
+      "links": [
+        "https://content.govdelivery.com/accounts/USDHSCISA/bulletins/4367536"
+      ]
+    },
+    {
+      "n": 2,
+      "headline": "AI agent exploits Citrix NetScaler",
+      "priority": "HIGH",
+      "topic": "AI agent / edge appliance",
+      "what": "Defused Cyber reported a suspected AI agent exploiting CVE-2026-141110, CVSS 9.4, in Citrix NetScaler SVM on 15 Dec. It rotated 3 IPs over six hours.",
+      "why": "It ran a public PoC, did recon, stole appliance configs, tested egress, set bind shells, and attempted tampering. No confirmed mass exploitation yet.",
+      "watchLabel": "Action",
+      "watch": "Patch NetScaler SVM to 14.1-73.64 or 13.1-64.43 or later. Hunt for shells, new users, and changed configs.",
+      "source": "Aviatrix Threat Research, 15 Dec 2026",
+      "links": [
+        "https://aviatrix.ai/threat-research-center/suspected-ai-agent-exploits-critical-citrix-netscaler-cve-2026-141110-six-hour-attack/"
+      ]
+    },
+    {
+      "n": 3,
+      "headline": "DEUTZ SerDia supply-chain attack",
+      "priority": "HIGH",
+      "topic": "Supply chain / infostealer",
+      "what": "Microsoft investigated hijacked DEUTZ SerDia diagnostic updates that delivered credential-stealing malware to 1,000+ devices in hundreds of organizations.",
+      "why": "Microsoft assesses an agentic framework, possibly ARTEX-derived, revised the stealer seven times in under two hours. Browser, SSH, cloud and VPN secrets were targeted.",
+      "watchLabel": "Action",
+      "watch": "Isolate SerDia devices, disable the compromised updater, and rotate exposed credentials and sessions.",
+      "source": "BleepingComputer, 15 December 2026",
+      "links": [
+        "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/"
+      ]
+    },
+    {
+      "n": 4,
+      "headline": "NemesIIS gains self-spreading worm",
+      "priority": "HIGH",
+      "topic": "IIS exploitation update",
+      "what": "ESET identified NemesIIS Autohunt, a self-spreading worm scanning for IIS servers and exploiting CVE-2026-142748, CVSS 9.8, patched 8 Dec.",
+      "why": "Automated propagation adds to earlier ransomware and government intrusions. Unpatched internet-facing IIS remains at immediate risk.",
+      "watchLabel": "Action",
+      "watch": "Patch IIS/ASP.NET now, rotate ASP.NET machine keys, and hunt for webshells and ransomware loaders.",
+      "source": "BreachScout briefing, 15 December 2026",
+      "links": [
+        "http://breachscout.com/briefing/2026-12-15"
+      ]
+    },
+    {
+      "n": 5,
+      "headline": "Sainsbury's Food to Order breach",
+      "priority": "MEDIUM",
+      "topic": "Retail data breach",
+      "what": "Sainsbury's confirmed on 15 Dec that an unauthorised party may have accessed Food to Order customer names, emails, home addresses and phone numbers.",
+      "why": "Passwords, payment cards and Nectar details were reportedly not accessed. Number affected was not disclosed.",
+      "watchLabel": "Action",
+      "watch": "Watch: affected customers should expect phishing using order and contact data.",
+      "source": "Reuters via MWC, 15 Dec 2026, 7:06 am CST",
+      "links": [
+        "https://cpanel.mwcradio.com/news/articles/2026/dec/15/uks-sainsburys-says-customer-data-exposed-in-cyberattack/1562797/"
+      ]
+    },
+    {
+      "n": 6,
+      "headline": "MetLife confirms US benefits breach",
+      "priority": "MEDIUM",
+      "topic": "Insurance data breach",
+      "what": "MetLife confirmed hackers stole US customer information in a November cyberattack. Its 15 Dec SEC filing said US group benefits portal data was exposed.",
+      "why": "Attack was identified 18 Nov. Scope and data types were not fully stated in the report. Benefits service continued.",
+      "watchLabel": "Action",
+      "watch": "Watch: MetLife customers should watch for targeted phishing and account abuse.",
+      "source": "TechCrunch, 15 Dec 2026, 6:28 am PST",
+      "links": [
+        "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/"
+      ]
+    },
+    {
+      "n": 7,
+      "headline": "ARTEX: 42 vulnerabilities disclosed",
+      "priority": "MEDIUM",
+      "topic": "AI agent security",
+      "what": "GitHub Security Advisories published 42 ARTEX disclosures on 15 Dec. Examples include prompt injection expanding task scope, CVE-2026-151925, CVSS 9.8.",
+      "why": "Other flaws allow shell execution via fetched content, workspace escape, and API-key leakage. An offensive agent can itself become the attack surface.",
+      "watchLabel": "Action",
+      "watch": "Do not run unpatched ARTEX with real credentials. Isolate engagements and treat fetched content as untrusted.",
+      "source": "VibeCoding, 15 December 2026",
+      "links": [
+        "https://vibecoding.inc/articles/security-researchers-disclose-42-vulnerabilities-in-artex"
+      ]
+    },
+    {
+      "n": 8,
+      "headline": "OpenAI GPT-6 Cyber and NGINX flaw",
+      "priority": "MEDIUM",
+      "topic": "AI-assisted exploitation",
+      "what": "OpenAI said GPT-6 Cyber, deciding steps at runtime, reached code execution on NGINX HTTP/2 flaw CVE-2026-123007 where a fixed exploit stopped under load.",
+      "why": "This is OpenAI's own test, not yet independently reproduced in sources. It suggests exploitability must be measured with adaptive AI attackers.",
+      "watchLabel": "Action",
+      "watch": "Upgrade NGINX Open Source to 1.31.9 or 1.30.7, per OpenAI/F5 fix versions.",
+      "source": "The Denoiser, 15 Dec 2026, 6:16 pm UTC",
+      "links": [
+        "https://thedenoiser.com/story/2026-12-15-openai-says-an-exploit-driven-by-gpt-6-cyber-at-runtime-reached-code-execution-o/"
+      ]
+    },
+    {
+      "n": 9,
+      "headline": "EU sanctions IRGC cyber unit",
+      "priority": "MEDIUM",
+      "topic": "Policy / ICS sabotage",
+      "what": "On 14 Dec, the EU listed Shahid Kaveh, an IRGC cyber unit, and three officers over attacks in France, including refrigeration at about 700 supermarkets.",
+      "why": "Asset freezes and travel bans apply. EU links the unit to hacktivist personas and ICS sabotage, espionage and pre-positioning.",
+      "watchLabel": "Action",
+      "watch": "Watch: ICS operators should review remote access and refrigeration or industrial control exposure.",
+      "source": "Council of the EU, 14 Dec 2026, 12:21 pm",
+      "links": [
+        "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/cyber-attacks-council-lists-four-iranian-individuals-and-entity-over-recent-hacks-against-france-and-the-eu/"
+      ]
+    }
+  ],
+  "bottomLine": [
+    "Patch vCenter, ONLYOFFICE, NetScaler and IIS first; all are exploited.",
+    "AI agents are now both attackers and vulnerable tools needing isolation.",
+    "Rotate secrets after supply-chain or appliance compromise; patching alone does not evict an attacker."
+  ],
+  "fullText": "============================================================\n[M] NEWS UPDATE\nCyber security\n============================================================\n\nDhaka: Wednesday, 16 December 2026, 8:00 am\nTexas: Tuesday, 15 December 2026, 8:00 pm CST\n\n------------------------------------------------------------\nTL;DR\n------------------------------------------------------------\n1. CISA added exploited VMware vCenter and\n   ONLYOFFICE flaws, both CVSS 9.8, due 18 Dec.\n2. A suspected AI agent exploited Citrix\n   NetScaler for six hours and stole configs.\n3. DEUTZ SerDia updates pushed credential\n   stealers to 1,000+ devices.\n4. Sainsbury's and MetLife confirmed breaches.\n5. ARTEX, the AI pentesting agent, had 42\n   new vulnerability disclosures in one batch.\n\n------------------------------------------------------------\nCONTENTS\n------------------------------------------------------------\nA. Cyber security\n   1. CISA: vCenter and ONLYOFFICE exploited\n   2. AI agent exploits Citrix NetScaler\n   3. DEUTZ SerDia supply-chain attack\n   4. NemesIIS gains self-spreading worm\n   5. Sainsbury's Food to Order breach\n   6. MetLife confirms US benefits breach\n   7. ARTEX: 42 vulnerabilities disclosed\n   8. OpenAI GPT-6 Cyber and NGINX flaw\n   9. EU sanctions IRGC cyber unit\n\n============================================================\nA. CYBER SECURITY\n============================================================\n\n[1] CISA: vCenter and ONLYOFFICE exploited\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Actively exploited CVEs\n\nWhat happened:\n  On 15 Dec, CISA added CVE-2026-123903 in\n  VMware vCenter and CVE-2026-142119 in\n  ONLYOFFICE Workspace to its KEV catalog.\n  Both are CVSS 9.8 and actively exploited.\n\nWhy it matters:\n  vCenter is a virtualization control plane.\n  ONLYOFFICE flaw allows unauthenticated\n  command execution on Linux/Mono installs.\n\nAction:\n  Patch now; federal deadline is 18 Dec.\n  ONLYOFFICE 12.9.0 fixes its flaw. Check\n  for prior compromise, not only patching.\n\nSource:\n  CISA, 15 December 2026, 2:15 pm EST\n\nLink:\n  https://content.govdelivery.com/accounts/USDHSCISA/bulletins/4367536\n\n[2] AI agent exploits Citrix NetScaler\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          AI agent / edge appliance\n\nWhat happened:\n  Defused Cyber reported a suspected AI\n  agent exploiting CVE-2026-141110, CVSS\n  9.4, in Citrix NetScaler SVM on 15 Dec.\n  It rotated 3 IPs over six hours.\n\nWhy it matters:\n  It ran a public PoC, did recon, stole\n  appliance configs, tested egress, set\n  bind shells, and attempted tampering.\n  No confirmed mass exploitation yet.\n\nAction:\n  Patch NetScaler SVM to 14.1-73.64 or\n  13.1-64.43 or later. Hunt for shells,\n  new users, and changed configs.\n\nSource:\n  Aviatrix Threat Research, 15 Dec 2026\n\nLink:\n  https://aviatrix.ai/threat-research-center/suspected-ai-agent-exploits-critical-citrix-netscaler-cve-2026-141110-six-hour-attack/\n\n[3] DEUTZ SerDia supply-chain attack\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Supply chain / infostealer\n\nWhat happened:\n  Microsoft investigated hijacked DEUTZ\n  SerDia diagnostic updates that delivered\n  credential-stealing malware to 1,000+\n  devices in hundreds of organizations.\n\nWhy it matters:\n  Microsoft assesses an agentic framework,\n  possibly ARTEX-derived, revised the\n  stealer seven times in under two hours.\n  Browser, SSH, cloud and VPN secrets\n  were targeted.\n\nAction:\n  Isolate SerDia devices, disable the\n  compromised updater, and rotate exposed\n  credentials and sessions.\n\nSource:\n  BleepingComputer, 15 December 2026\n\nLink:\n  https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/\n\n[4] NemesIIS gains self-spreading worm\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          IIS exploitation update\n\nWhat happened:\n  ESET identified NemesIIS Autohunt, a\n  self-spreading worm scanning for IIS\n  servers and exploiting CVE-2026-142748,\n  CVSS 9.8, patched 8 Dec.\n\nWhy it matters:\n  Automated propagation adds to earlier\n  ransomware and government intrusions.\n  Unpatched internet-facing IIS remains\n  at immediate risk.\n\nAction:\n  Patch IIS/ASP.NET now, rotate ASP.NET\n  machine keys, and hunt for webshells\n  and ransomware loaders.\n\nSource:\n  BreachScout briefing, 15 December 2026\n\nLink:\n  http://breachscout.com/briefing/2026-12-15\n\n[5] Sainsbury's Food to Order breach\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Retail data breach\n\nWhat happened:\n  Sainsbury's confirmed on 15 Dec that an\n  unauthorised party may have accessed\n  Food to Order customer names, emails,\n  home addresses and phone numbers.\n\nWhy it matters:\n  Passwords, payment cards and Nectar\n  details were reportedly not accessed.\n  Number affected was not disclosed.\n\nAction:\n  Watch: affected customers should expect\n  phishing using order and contact data.\n\nSource:\n  Reuters via MWC, 15 Dec 2026, 7:06 am CST\n\nLink:\n  https://cpanel.mwcradio.com/news/articles/2026/dec/15/uks-sainsburys-says-customer-data-exposed-in-cyberattack/1562797/\n\n[6] MetLife confirms US benefits breach\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Insurance data breach\n\nWhat happened:\n  MetLife confirmed hackers stole US\n  customer information in a November\n  cyberattack. Its 15 Dec SEC filing said\n  US group benefits portal data was exposed.\n\nWhy it matters:\n  Attack was identified 18 Nov. Scope\n  and data types were not fully stated\n  in the report. Benefits service continued.\n\nAction:\n  Watch: MetLife customers should watch\n  for targeted phishing and account abuse.\n\nSource:\n  TechCrunch, 15 Dec 2026, 6:28 am PST\n\nLink:\n  https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/\n\n[7] ARTEX: 42 vulnerabilities disclosed\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          AI agent security\n\nWhat happened:\n  GitHub Security Advisories published 42\n  ARTEX disclosures on 15 Dec. Examples\n  include prompt injection expanding task\n  scope, CVE-2026-151925, CVSS 9.8.\n\nWhy it matters:\n  Other flaws allow shell execution via\n  fetched content, workspace escape, and\n  API-key leakage. An offensive agent\n  can itself become the attack surface.\n\nAction:\n  Do not run unpatched ARTEX with real\n  credentials. Isolate engagements and\n  treat fetched content as untrusted.\n\nSource:\n  VibeCoding, 15 December 2026\n\nLink:\n  https://vibecoding.inc/articles/security-researchers-disclose-42-vulnerabilities-in-artex\n\n[8] OpenAI GPT-6 Cyber and NGINX flaw\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          AI-assisted exploitation\n\nWhat happened:\n  OpenAI said GPT-6 Cyber, deciding steps\n  at runtime, reached code execution on\n  NGINX HTTP/2 flaw CVE-2026-123007 where\n  a fixed exploit stopped under load.\n\nWhy it matters:\n  This is OpenAI's own test, not yet\n  independently reproduced in sources.\n  It suggests exploitability must be\n  measured with adaptive AI attackers.\n\nAction:\n  Upgrade NGINX Open Source to 1.31.9\n  or 1.30.7, per OpenAI/F5 fix versions.\n\nSource:\n  The Denoiser, 15 Dec 2026, 6:16 pm UTC\n\nLink:\n  https://thedenoiser.com/story/2026-12-15-openai-says-an-exploit-driven-by-gpt-6-cyber-at-runtime-reached-code-execution-o/\n\n[9] EU sanctions IRGC cyber unit\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Policy / ICS sabotage\n\nWhat happened:\n  On 14 Dec, the EU listed Shahid Kaveh,\n  an IRGC cyber unit, and three officers\n  over attacks in France, including\n  refrigeration at about 700 supermarkets.\n\nWhy it matters:\n  Asset freezes and travel bans apply.\n  EU links the unit to hacktivist personas\n  and ICS sabotage, espionage and\n  pre-positioning.\n\nAction:\n  Watch: ICS operators should review\n  remote access and refrigeration or\n  industrial control exposure.\n\nSource:\n  Council of the EU, 14 Dec 2026, 12:21 pm\n\nLink:\n  https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/cyber-attacks-council-lists-four-iranian-individuals-and-entity-over-recent-hacks-against-france-and-the-eu/\n\n============================================================\nBOTTOM LINE\n------------------------------------------------------------\n- Patch vCenter, ONLYOFFICE, NetScaler\n  and IIS first; all are exploited.\n- AI agents are now both attackers and\n  vulnerable tools needing isolation.\n- Rotate secrets after supply-chain or\n  appliance compromise; patching alone\n  does not evict an attacker.\n\n------------------------------------------------------------"
+}

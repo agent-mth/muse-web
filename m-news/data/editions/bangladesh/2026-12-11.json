@@ -1,0 +1,114 @@
+{
+  "section": "bangladesh",
+  "sectionLabel": "Bangladesh",
+  "date": "2026-12-11",
+  "publishedLabel": "Saturday 12 December 2026, 7:58 AM",
+  "kind": "full",
+  "tldr": [
+    "Crisis Group warns Hasina return campaign is fuelling unrest; BGB has 113 platoons deployed.",
+    "Ganges treaty expires today, 12 December, with no formal talks on a successor yet under way.",
+    "Three KNF hostages were still held late Friday, despite reported assurances of release.",
+    "Most banks are pulling back on lending even as a further policy-rate cut is discussed."
+  ],
+  "contents": [
+    "Crisis Group warns over Hasina campaign",
+    "Ganges treaty expires with no new deal",
+    "KNF hostages still held late Friday",
+    "Banks pull back on lending",
+    "Jamaat chief warns over vote mandate",
+    "Dengue toll reaches 546 this year"
+  ],
+  "items": [
+    {
+      "n": 1,
+      "headline": "Crisis Group warns over Hasina campaign",
+      "priority": "HIGH",
+      "topic": "Politics / public safety",
+      "what": "The International Crisis Group said Friday that Sheikh Hasina's campaign to return between 16 and 31 December is fuelling unrest. It reported crude-bomb and arson attacks in more than 20 districts since November, with at least 20 people dead by early December. BGB said 113 platoons were deployed across nine districts, 61 of them in Gopalganj. Dhaka police also reported 547 arrests in 24 hours, including 57 suspected Awami League members or affiliates.",
+      "why": "ICG said a return is unlikely, as Dhaka wants extradition only, but the campaign is testing the government and straining India ties.",
+      "watchLabel": "Watch",
+      "watch": "Any violence around 16 December and whether arrests stay targeted, as ICG urged.",
+      "source": "The Daily Star, 11 December 2026, 15:34 bdnews24, 11 December 2026",
+      "links": [
+        "https://www.thedailystar.net/news/news/hasinas-return-campaign-fuelling-dangerous-wave-unrest-crisis-group-4358306",
+        "https://bdnews24.com/bangladesh/8m1l1ka482"
+      ]
+    },
+    {
+      "n": 2,
+      "headline": "Ganges treaty expires with no new deal",
+      "priority": "HIGH",
+      "topic": "Diplomacy / water",
+      "what": "The 30-year Ganges Water Sharing Treaty with India expires today, 12 December, with no successor agreement and no formal negotiation date reported. Dhaka has written four times since June and seeks a new deal with stronger guarantees. India has pointed to the Joint Rivers Commission and its states' needs.",
+      "why": "Flows do not stop at once, but the next dry- season sharing period starts 1 January 2027 without a binding framework if no interim or new arrangement is reached.",
+      "watchLabel": "Watch",
+      "watch": "Any talk date, interim arrangement, or move by Dhaka toward a third-party option.",
+      "source": "Dhaka Tribune, 11 December 2026",
+      "links": [
+        "https://www.dhakatribune.com/bangladesh/foreign-affairs/427246/ganges-treaty-expires-tomorrow-no-new-deal-in"
+      ]
+    },
+    {
+      "n": 3,
+      "headline": "KNF hostages still held late Friday",
+      "priority": "HIGH",
+      "topic": "Hill Tracts / security",
+      "what": "A BGB member and two civilian drivers taken on 3 December had not been released by 11pm Friday, despite reports Thursday that the Kuki-Chin National Front had agreed to free them unconditionally. Mediators said contact continued, but no release date was finalised. Tourists were advised against Ruma, Thanchi and Rowangchhari until further notice.",
+      "why": "The standoff, after four security personnel were killed in the ambush, is now a test of talks alongside military operations.",
+      "watchLabel": "Watch",
+      "watch": "A confirmed handover, or a government move if its stated time limit for talks expires.",
+      "source": "The Business Standard, 11 December 2026",
+      "links": [
+        "https://www.tbsnews.net/bangladesh/knf-yet-free-three-hostages-despite-reported-assurances-1630341"
+      ]
+    },
+    {
+      "n": 4,
+      "headline": "Banks pull back on lending",
+      "priority": "MEDIUM",
+      "topic": "Economy / banking",
+      "what": "Most banks are scaling back lending and lowering credit-growth targets, even as Bangladesh Bank considers another policy- rate cut from 9.5 percent. Private-sector credit growth has stayed below 5 percent for months and is concentrated in a handful of banks. The prime minister's finance adviser has urged a cut to 7 percent.",
+      "why": "Bankers cited energy shortages, weak confidence, capital shortages and bad loans, so cheaper money alone may not revive investment quickly.",
+      "watchLabel": "Watch",
+      "watch": "The next policy decision and whether credit growth broadens beyond a few strong banks.",
+      "source": "The Business Standard via Dhaka Sentinel, 11 December 2026",
+      "links": [
+        "https://dhakasentinel.com/print-post/6421/"
+      ]
+    },
+    {
+      "n": 5,
+      "headline": "Jamaat chief warns over vote mandate",
+      "priority": "MEDIUM",
+      "topic": "Politics / opposition",
+      "what": "Opposition leader and Jamaat-e-Islami chief Shafiqur Rahman warned Friday that another revolution would be inevitable if the people's electoral mandate is dishonoured again. He said Jamaat will stay in parliament only while it can serve people's interests, and tied national unity to implementing the July Charter and referendum verdict.",
+      "why": "The warning raises pressure on the government during Jamaat's December programme of rallies, already reported.",
+      "watchLabel": "Watch",
+      "watch": "Any government timetable for the Charter and referendum commitments.",
+      "source": "Daily Waadaa, 11 December 2026",
+      "links": [
+        "https://www.dailywaadaa.com/politics/2026/12/11/another-revolution-inevitable-if-votes-are-dishonoured-jamaat-ameer-warns"
+      ]
+    },
+    {
+      "n": 6,
+      "headline": "Dengue toll reaches 546 this year",
+      "priority": "MEDIUM",
+      "topic": "Public health",
+      "what": "One more dengue death was reported in the 24 hours to Friday morning, taking this year's nationwide toll to 546. Another 417 people were hospitalised, 188 of them in Dhaka Division.",
+      "why": "Cases remain high in December, with Dhaka Division accounting for 280 deaths this year, the highest nationwide.",
+      "watchLabel": "Watch",
+      "watch": "Daily admissions, especially in Dhaka, Chattogram and Barishal.",
+      "source": "bdnews24, 11 December 2026, 17:40",
+      "links": [
+        "https://bdnews24.com/health/p0z7aw6yo8"
+      ]
+    }
+  ],
+  "bottomLine": [
+    "============================================================",
+    "Security and India ties dominate: Hasina's return campaign, BGB deployment, and the Ganges expiry all land in the same week.",
+    "The KNF hostages and weak bank lending are the other near-term tests to watch."
+  ],
+  "fullText": "============================================================\n[M] NEWS UPDATE\nBangladesh\n============================================================\n\nDhaka: Saturday 12 December 2026, 7:58 AM\nTexas: Friday 11 December 2026, 7:58 PM CST\n\n------------------------------------------------------------\nTL;DR\n------------------------------------------------------------\n1. Crisis Group warns Hasina return campaign is\n   fuelling unrest; BGB has 113 platoons deployed.\n2. Ganges treaty expires today, 12 December, with\n   no formal talks on a successor yet under way.\n3. Three KNF hostages were still held late Friday,\n   despite reported assurances of release.\n4. Most banks are pulling back on lending even as\n   a further policy-rate cut is discussed.\n\n------------------------------------------------------------\nCONTENTS\n------------------------------------------------------------\nA. Bangladesh\n   1. Crisis Group warns over Hasina campaign\n   2. Ganges treaty expires with no new deal\n   3. KNF hostages still held late Friday\n   4. Banks pull back on lending\n   5. Jamaat chief warns over vote mandate\n   6. Dengue toll reaches 546 this year\n\n============================================================\nA. BANGLADESH\n============================================================\n\n[1] Crisis Group warns over Hasina campaign\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Politics / public safety\n\nWhat happened:\n  The International Crisis Group said Friday that\n  Sheikh Hasina's campaign to return between\n  16 and 31 December is fuelling unrest.\n  It reported crude-bomb and arson attacks in\n  more than 20 districts since November, with\n  at least 20 people dead by early December.\n  BGB said 113 platoons were deployed across\n  nine districts, 61 of them in Gopalganj.\n  Dhaka police also reported 547 arrests in\n  24 hours, including 57 suspected Awami\n  League members or affiliates.\n\nWhy it matters:\n  ICG said a return is unlikely, as Dhaka wants\n  extradition only, but the campaign is testing\n  the government and straining India ties.\n\nWatch:\n  Any violence around 16 December and whether\n  arrests stay targeted, as ICG urged.\n\nSource:\n  The Daily Star, 11 December 2026, 15:34\n  bdnews24, 11 December 2026\n\nLink:\n  https://www.thedailystar.net/news/news/hasinas-return-campaign-fuelling-dangerous-wave-unrest-crisis-group-4358306\n  https://bdnews24.com/bangladesh/8m1l1ka482\n\n[2] Ganges treaty expires with no new deal\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Diplomacy / water\n\nWhat happened:\n  The 30-year Ganges Water Sharing Treaty with\n  India expires today, 12 December, with no\n  successor agreement and no formal negotiation\n  date reported.\n  Dhaka has written four times since June and\n  seeks a new deal with stronger guarantees.\n  India has pointed to the Joint Rivers\n  Commission and its states' needs.\n\nWhy it matters:\n  Flows do not stop at once, but the next dry-\n  season sharing period starts 1 January 2027\n  without a binding framework if no interim\n  or new arrangement is reached.\n\nWatch:\n  Any talk date, interim arrangement, or move\n  by Dhaka toward a third-party option.\n\nSource:\n  Dhaka Tribune, 11 December 2026\n\nLink:\n  https://www.dhakatribune.com/bangladesh/foreign-affairs/427246/ganges-treaty-expires-tomorrow-no-new-deal-in\n\n[3] KNF hostages still held late Friday\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Hill Tracts / security\n\nWhat happened:\n  A BGB member and two civilian drivers taken\n  on 3 December had not been released by\n  11pm Friday, despite reports Thursday that\n  the Kuki-Chin National Front had agreed to\n  free them unconditionally.\n  Mediators said contact continued, but no\n  release date was finalised. Tourists were\n  advised against Ruma, Thanchi and\n  Rowangchhari until further notice.\n\nWhy it matters:\n  The standoff, after four security personnel\n  were killed in the ambush, is now a test of\n  talks alongside military operations.\n\nWatch:\n  A confirmed handover, or a government move\n  if its stated time limit for talks expires.\n\nSource:\n  The Business Standard, 11 December 2026\n\nLink:\n  https://www.tbsnews.net/bangladesh/knf-yet-free-three-hostages-despite-reported-assurances-1630341\n\n[4] Banks pull back on lending\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Economy / banking\n\nWhat happened:\n  Most banks are scaling back lending and\n  lowering credit-growth targets, even as\n  Bangladesh Bank considers another policy-\n  rate cut from 9.5 percent.\n  Private-sector credit growth has stayed\n  below 5 percent for months and is\n  concentrated in a handful of banks.\n  The prime minister's finance adviser has\n  urged a cut to 7 percent.\n\nWhy it matters:\n  Bankers cited energy shortages, weak\n  confidence, capital shortages and bad\n  loans, so cheaper money alone may not\n  revive investment quickly.\n\nWatch:\n  The next policy decision and whether credit\n  growth broadens beyond a few strong banks.\n\nSource:\n  The Business Standard via Dhaka Sentinel,\n  11 December 2026\n\nLink:\n  https://dhakasentinel.com/print-post/6421/\n\n[5] Jamaat chief warns over vote mandate\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Politics / opposition\n\nWhat happened:\n  Opposition leader and Jamaat-e-Islami chief\n  Shafiqur Rahman warned Friday that another\n  revolution would be inevitable if the\n  people's electoral mandate is dishonoured\n  again.\n  He said Jamaat will stay in parliament only\n  while it can serve people's interests, and\n  tied national unity to implementing the\n  July Charter and referendum verdict.\n\nWhy it matters:\n  The warning raises pressure on the\n  government during Jamaat's December\n  programme of rallies, already reported.\n\nWatch:\n  Any government timetable for the Charter\n  and referendum commitments.\n\nSource:\n  Daily Waadaa, 11 December 2026\n\nLink:\n  https://www.dailywaadaa.com/politics/2026/12/11/another-revolution-inevitable-if-votes-are-dishonoured-jamaat-ameer-warns\n\n[6] Dengue toll reaches 546 this year\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Public health\n\nWhat happened:\n  One more dengue death was reported in the\n  24 hours to Friday morning, taking this\n  year's nationwide toll to 546.\n  Another 417 people were hospitalised,\n  188 of them in Dhaka Division.\n\nWhy it matters:\n  Cases remain high in December, with Dhaka\n  Division accounting for 280 deaths this\n  year, the highest nationwide.\n\nWatch:\n  Daily admissions, especially in Dhaka,\n  Chattogram and Barishal.\n\nSource:\n  bdnews24, 11 December 2026, 17:40\n\nLink:\n  https://bdnews24.com/health/p0z7aw6yo8\n\n============================================================\nBOTTOM LINE\n============================================================\n- Security and India ties dominate: Hasina's\n  return campaign, BGB deployment, and the\n  Ganges expiry all land in the same week.\n- The KNF hostages and weak bank lending are\n  the other near-term tests to watch.\n\n------------------------------------------------------------"
+}

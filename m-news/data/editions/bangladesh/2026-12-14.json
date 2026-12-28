@@ -1,0 +1,112 @@
+{
+  "section": "bangladesh",
+  "sectionLabel": "Bangladesh",
+  "date": "2026-12-14",
+  "publishedLabel": "Tuesday, 15 December 2026",
+  "kind": "full",
+  "tldr": [
+    "Security forces are on nationwide high alert through December ahead of Sheikh Hasina's stated return window.",
+    "Dhaka gave the KNF an undisclosed deadline to free three hostages; the Red Cross called for their safe return.",
+    "Bangladesh and Maldives exchanged 11 MoUs and set a $50 million trade target over five years."
+  ],
+  "contents": [
+    "Elite forces on high alert through December",
+    "Government sets KNF hostage deadline",
+    "Bangladesh-Maldives exchange 11 MoUs",
+    "Local polls without party symbols",
+    "Rosatom orders health checks at Rooppur",
+    "Dengue toll reaches 553; cold wave approaching"
+  ],
+  "items": [
+    {
+      "n": 1,
+      "headline": "Elite forces on high alert through December",
+      "priority": "HIGH",
+      "topic": "Security / politics",
+      "what": "The Special Response Battalion restricted leave and stepped up patrols and surveillance for December. BGB placed its 600-km southwestern border on highest alert, using floodlights and thermal drones.",
+      "why": "The measures follow crude-bomb and arson incidents and Hasina's stated plan to return between 16 and 31 December. No return date is confirmed.",
+      "watchLabel": "Watch",
+      "watch": "Victory Day on 16 December and any further lockdown calls, blockades or sabotage attempts.",
+      "source": "ThePrint / PTI, 14 December 2026",
+      "links": [
+        "https://theprint.in/world/bangladesh-security-forces-on-high-alert-amid-tensions-linked-to-hasinas-planned-return/3126287/"
+      ]
+    },
+    {
+      "n": 2,
+      "headline": "Government sets KNF hostage deadline",
+      "priority": "HIGH",
+      "topic": "Chittagong Hill Tracts / hostages",
+      "what": "State Minister Humaiun Kobir said the KNF has a government deadline to hand over a BGB member and two drivers, with consequences if it fails. He did not disclose the deadline. The ICRC called for their safe, unconditional return.",
+      "why": "The three have been held since 3 December. KNF still demands release of 76 detained Bawm people and sought ICRC mediation, which Dhaka rejected as legitimising the group.",
+      "watchLabel": "Watch",
+      "watch": "Whether Bawm negotiators make progress, or the undisclosed deadline passes without a release.",
+      "source": "The Daily Star, 14 December 2026",
+      "links": [
+        "https://www.thedailystar.net/news/news/red-cross-calls-safe-return-bgb-member-two-civilians-held-knf-4360891"
+      ]
+    },
+    {
+      "n": 3,
+      "headline": "Bangladesh-Maldives exchange 11 MoUs",
+      "priority": "MEDIUM",
+      "topic": "Diplomacy / trade / workers",
+      "what": "Prime Minister Tarique Rahman and President Mohamed Muizzu held talks in Dhaka on Monday. The countries exchanged 11 MoUs covering defence, police, tourism, education, shipping and more.",
+      "why": "Dhaka proposed raising trade from about $11 million to $50 million in five years. Talks also focused on welfare of over 100,000 Bangladeshi workers in the Maldives and easier remittance channels.",
+      "watchLabel": "Watch",
+      "watch": "Tuesday's business forum and whether a preferential trade agreement and 2027 joint commission follow.",
+      "source": "The Daily Star, 14 December 2026, updated 9:28pm",
+      "links": [
+        "https://www.thedailystar.net/news/bangladesh/diplomacy/news/pm-seeks-raise-bangladesh-maldives-trade-50m-five-years-4360576"
+      ]
+    },
+    {
+      "n": 4,
+      "headline": "Local polls without party symbols",
+      "priority": "MEDIUM",
+      "topic": "Elections / local government",
+      "what": "State Minister Mir Shahe Alam said local elections will have no party nominations or symbols. BNP will still informally back one candidate in each Union Parishad, without party photos or claims.",
+      "why": "Union polls run in five phases in 2027, starting 21 January, with Tk6,000 crore allocated. Enforcement of informal party influence will be the main test of the reform.",
+      "watchLabel": "Watch",
+      "watch": "Election Commission code-of-conduct enforcement as first-phase campaigning begins.",
+      "source": "Dhaka Tribune, 14 December 2026, 8:36pm",
+      "links": [
+        "https://www.dhakatribune.com/bangladesh/politics/427566/shahe-alam-bnp-to-back-one-candidate-in-each-up"
+      ]
+    },
+    {
+      "n": 5,
+      "headline": "Rosatom orders health checks at Rooppur",
+      "priority": "MEDIUM",
+      "topic": "Rooppur nuclear plant / health",
+      "what": "Three Russian project workers died within 10 days, the latest found on 13 December at Green City. Rosatom announced cardiovascular screenings for all its employees on the project.",
+      "why": "Police say 51 Russian project workers have died since 2018, including nine in 2026. Exact causes in the latest cases are not all established, though heart disease is often cited.",
+      "watchLabel": "Watch",
+      "watch": "Screening results and any official findings on the latest deaths.",
+      "source": "Sarabangla English, 14 December 2026",
+      "links": [
+        "https://en.sarabangla.net/health/post-61783/rosatom-to-conduct-health-screenings-after-three-russian-deaths-at-rooppur-in-10-days/"
+      ]
+    },
+    {
+      "n": 6,
+      "headline": "Dengue toll reaches 553; cold wave approaching",
+      "priority": "MEDIUM",
+      "topic": "Public health / weather",
+      "what": "Three more dengue patients died and 529 were hospitalised in 24 hours to 8:00am Monday. The year's toll is 553 deaths and 191,540 admissions, with 2,473 still in treatment. Rain is possible in Chattogram and Barishal, and a cold wave is approaching.",
+      "why": "Admissions fell from 614 the previous day, but hundreds a day in mid-December keeps hospitals under pressure well past the usual season.",
+      "watchLabel": "Watch",
+      "watch": "Whether daily admissions keep falling as colder weather arrives.",
+      "source": "Dhaka Tribune / DGHS, 14 December 2026, 4:27pm",
+      "links": [
+        "https://www.dhakatribune.com/bangladesh/health/427531/three-more-die-of-dengue-529-hospitalized"
+      ]
+    }
+  ],
+  "bottomLine": [
+    "Security around Victory Day and Hasina's stated return window is the immediate national concern.",
+    "The KNF deadline is undisclosed, so the hostage outcome remains uncertain.",
+    "Maldives ties moved forward on trade and workers, while dengue pressure is easing only slowly."
+  ],
+  "fullText": "============================================================\n[M] NEWS UPDATE\nBangladesh\n============================================================\n\nDhaka: Tuesday, 15 December 2026, 8:00am\nTexas: Monday, 14 December 2026, 8:00pm\n\n------------------------------------------------------------\nTL;DR\n------------------------------------------------------------\n1. Security forces are on nationwide high alert through\n   December ahead of Sheikh Hasina's stated return window.\n2. Dhaka gave the KNF an undisclosed deadline to free three\n   hostages; the Red Cross called for their safe return.\n3. Bangladesh and Maldives exchanged 11 MoUs and set a\n   $50 million trade target over five years.\n\n------------------------------------------------------------\nCONTENTS\n------------------------------------------------------------\nA. Bangladesh\n   1. Elite forces on high alert through December\n   2. Government sets KNF hostage deadline\n   3. Bangladesh-Maldives exchange 11 MoUs\n   4. Local polls without party symbols\n   5. Rosatom orders health checks at Rooppur\n   6. Dengue toll reaches 553; cold wave approaching\n\n============================================================\nA. BANGLADESH\n============================================================\n\n[1] Elite forces on high alert through December\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Security / politics\n\nWhat happened:\n  The Special Response Battalion restricted leave and\n  stepped up patrols and surveillance for December.\n  BGB placed its 600-km southwestern border on highest\n  alert, using floodlights and thermal drones.\n\nWhy it matters:\n  The measures follow crude-bomb and arson incidents\n  and Hasina's stated plan to return between\n  16 and 31 December. No return date is confirmed.\n\nWatch:\n  Victory Day on 16 December and any further\n  lockdown calls, blockades or sabotage attempts.\n\nSource:\n  ThePrint / PTI, 14 December 2026\n\nLink:\n  https://theprint.in/world/bangladesh-security-forces-on-high-alert-amid-tensions-linked-to-hasinas-planned-return/3126287/\n\n[2] Government sets KNF hostage deadline\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Chittagong Hill Tracts / hostages\n\nWhat happened:\n  State Minister Humaiun Kobir said the KNF has a\n  government deadline to hand over a BGB member and\n  two drivers, with consequences if it fails.\n  He did not disclose the deadline.\n  The ICRC called for their safe, unconditional return.\n\nWhy it matters:\n  The three have been held since 3 December.\n  KNF still demands release of 76 detained Bawm\n  people and sought ICRC mediation, which Dhaka\n  rejected as legitimising the group.\n\nWatch:\n  Whether Bawm negotiators make progress, or the\n  undisclosed deadline passes without a release.\n\nSource:\n  The Daily Star, 14 December 2026\n\nLink:\n  https://www.thedailystar.net/news/news/red-cross-calls-safe-return-bgb-member-two-civilians-held-knf-4360891\n\n[3] Bangladesh-Maldives exchange 11 MoUs\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Diplomacy / trade / workers\n\nWhat happened:\n  Prime Minister Tarique Rahman and President\n  Mohamed Muizzu held talks in Dhaka on Monday.\n  The countries exchanged 11 MoUs covering defence,\n  police, tourism, education, shipping and more.\n\nWhy it matters:\n  Dhaka proposed raising trade from about $11 million\n  to $50 million in five years. Talks also focused\n  on welfare of over 100,000 Bangladeshi workers\n  in the Maldives and easier remittance channels.\n\nWatch:\n  Tuesday's business forum and whether a preferential\n  trade agreement and 2027 joint commission follow.\n\nSource:\n  The Daily Star, 14 December 2026, updated 9:28pm\n\nLink:\n  https://www.thedailystar.net/news/bangladesh/diplomacy/news/pm-seeks-raise-bangladesh-maldives-trade-50m-five-years-4360576\n\n[4] Local polls without party symbols\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Elections / local government\n\nWhat happened:\n  State Minister Mir Shahe Alam said local elections\n  will have no party nominations or symbols.\n  BNP will still informally back one candidate in\n  each Union Parishad, without party photos or claims.\n\nWhy it matters:\n  Union polls run in five phases in 2027, starting\n  21 January, with Tk6,000 crore allocated.\n  Enforcement of informal party influence will be\n  the main test of the reform.\n\nWatch:\n  Election Commission code-of-conduct enforcement\n  as first-phase campaigning begins.\n\nSource:\n  Dhaka Tribune, 14 December 2026, 8:36pm\n\nLink:\n  https://www.dhakatribune.com/bangladesh/politics/427566/shahe-alam-bnp-to-back-one-candidate-in-each-up\n\n[5] Rosatom orders health checks at Rooppur\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Rooppur nuclear plant / health\n\nWhat happened:\n  Three Russian project workers died within 10 days,\n  the latest found on 13 December at Green City.\n  Rosatom announced cardiovascular screenings for\n  all its employees on the project.\n\nWhy it matters:\n  Police say 51 Russian project workers have died\n  since 2018, including nine in 2026.\n  Exact causes in the latest cases are not all\n  established, though heart disease is often cited.\n\nWatch:\n  Screening results and any official findings on\n  the latest deaths.\n\nSource:\n  Sarabangla English, 14 December 2026\n\nLink:\n  https://en.sarabangla.net/health/post-61783/rosatom-to-conduct-health-screenings-after-three-russian-deaths-at-rooppur-in-10-days/\n\n[6] Dengue toll reaches 553; cold wave approaching\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Public health / weather\n\nWhat happened:\n  Three more dengue patients died and 529 were\n  hospitalised in 24 hours to 8:00am Monday.\n  The year's toll is 553 deaths and 191,540\n  admissions, with 2,473 still in treatment.\n  Rain is possible in Chattogram and Barishal,\n  and a cold wave is approaching.\n\nWhy it matters:\n  Admissions fell from 614 the previous day, but\n  hundreds a day in mid-December keeps hospitals\n  under pressure well past the usual season.\n\nWatch:\n  Whether daily admissions keep falling as\n  colder weather arrives.\n\nSource:\n  Dhaka Tribune / DGHS, 14 December 2026, 4:27pm\n\nLink:\n  https://www.dhakatribune.com/bangladesh/health/427531/three-more-die-of-dengue-529-hospitalized\n\n============================================================\nBOTTOM LINE\n------------------------------------------------------------\n- Security around Victory Day and Hasina's stated\n  return window is the immediate national concern.\n- The KNF deadline is undisclosed, so the hostage\n  outcome remains uncertain.\n- Maldives ties moved forward on trade and workers,\n  while dengue pressure is easing only slowly.\n\n------------------------------------------------------------"
+}

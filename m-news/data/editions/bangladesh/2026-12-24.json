@@ -1,0 +1,134 @@
+{
+  "section": "bangladesh",
+  "sectionLabel": "Bangladesh",
+  "date": "2026-12-24",
+  "publishedLabel": "Friday 25 December 2026",
+  "kind": "full",
+  "tldr": [
+    "Hasina return window opens 25 Dec; aides claim Kolkata 26 Dec, flight 27 Dec, land fallback 28 Dec. Dhaka says no passport, extradition only.",
+    "Track uprooted in Natore derailed Drutojan Express; no casualties, 17 train trips cancelled.",
+    "Bank cyberattack losses now put near Tk54 crore, about Tk20 crore recovered; full digital banking waits for national cyber clearance.",
+    "KNF hostages held 22 days, no release progress; two more detained men sent to jail.",
+    "Measles toll 1,493; dengue 225 hospitalised, no new dengue death. Mild cold wave, fog."
+  ],
+  "contents": [
+    "Hasina return preparations, security tightened",
+    "Train derailed after track uprooted in Natore",
+    "Bank cyberattacks: Tk54 crore, Tk20cr recovered",
+    "Foreign investment fell 28% in Jan-Jun 2026",
+    "KNF hostages still held after 22 days",
+    "Measles toll 1,493; dengue admissions continue",
+    "Mild cold wave in nine districts, fog forecast"
+  ],
+  "items": [
+    {
+      "n": 1,
+      "headline": "Hasina return preparations, security tightened",
+      "priority": "HIGH",
+      "topic": "Politics / security",
+      "what": "Awami League sources said preparations are under way for Sheikh Hasina to return in the 25-27 Dec window. A tentative plan reported Thursday has her reaching Kolkata on 26 Dec, flying to Dhaka on 27 Dec, with Petrapole-Benapole by road on 28 Dec as fallback. This is unconfirmed by Indian authorities. Dhaka has refused a passport or travel document and says she can return only by formal extradition. About 10,000 security personnel, including over 100 BGB platoons, are deployed in key districts. The five-day blockade reached its final day Thursday; Padma Bridge road links to 11 southwestern districts remained largely suspended.",
+      "why": "The next three days are the test of repeated return claims, with transport already badly disrupted.",
+      "watchLabel": "Watch",
+      "watch": "Any confirmed movement from India, border gatherings in Jashore/Benapole, and whether blockades lift.",
+      "source": "ThePrint / PTI, 24 December 2026; Telegraph India, 24 December 2026, 7:50 pm",
+      "links": [
+        "https://theprint.in/world/awami-leaders-say-preparations-on-for-hasinas-return-as-unrest-continues-across-bangladesh/3135497/",
+        "https://www.telegraphindia.com/amp/west-bengal/kolkata/sheikh-hasina-may-reach-kolkata-on-december-26-plans-return-to-bangladesh-by-air-or-land/cid/2195993"
+      ]
+    },
+    {
+      "n": 2,
+      "headline": "Train derailed after track uprooted in Natore",
+      "priority": "HIGH",
+      "topic": "Public safety / transport",
+      "what": "Five coaches of the Dhaka-Panchagarh Drutojan Express derailed around 2:30-3:00 am Thursday in Naldanga, Natore, after about 16 feet of track was removed between Birkutsa and Ahsanganj stations. No casualties were reported. Rail links with northern districts were suspended and Bangladesh Railway cancelled 17 train trips, with refunds; repair was expected by midnight.",
+      "why": "It cut the main northern rail line during the blockade and raises sabotage concerns, though officials said cause needs investigation.",
+      "watchLabel": "Watch",
+      "watch": "Investigation findings and full service restoration.",
+      "source": "The Business Standard, 24 December 2026, 9:55 pm; Prothom Alo English, 24 December 2026, 10:38 am",
+      "links": [
+        "https://www.tbsnews.net/bangladesh/17-train-trips-cancelled-after-drutojan-express-derailment-shuts-main-line-natore-1642526",
+        "https://en.prothomalo.com/amp/story/bangladesh/local-news/qrvd22snz0"
+      ]
+    },
+    {
+      "n": 3,
+      "headline": "Bank cyberattacks: Tk54 crore, Tk20cr recovered",
+      "priority": "HIGH",
+      "topic": "Banking / cybersecurity",
+      "what": "Preliminary Bangladesh Bank and bank-official figures put theft from four banks and Nagad near Tk54 crore, with about Tk20 crore recovered. Krishi Bank lost about Tk27 crore, NRB Bank about Tk21 crore (about Tk19 crore recovered), Dutch- Bangla Tk3.88 crore, Nagad about Tk1.68 crore and Islami Bank Tk38 lakh. Figures are still preliminary and earlier official totals differed. Bangladesh Bank said full digital services will not resume until the National Cyber Security Agency gives full clearance; most banks have restarted only limited online services. Banks must refund customers where losses came from bank system flaws or negligence.",
+      "why": "This is now a concrete customer-loss and trust issue, not only a service shutdown.",
+      "watchLabel": "Watch",
+      "watch": "Final audited losses, refunds, and NCSA clearance.",
+      "source": "The Business Standard, 24 December 2026; Prothom Alo English, 24 December 2026, 4:09 pm",
+      "links": [
+        "https://www.tbsnews.net/economy/banking/cyberattacks-steal-tk54cr-four-banks-nagad-tk20cr-recovered-1642561",
+        "https://en.prothomalo.com/amp/story/business/local/v8b36c222k"
+      ]
+    },
+    {
+      "n": 4,
+      "headline": "Foreign investment fell 28% in Jan-Jun 2026",
+      "priority": "MEDIUM",
+      "topic": "Economy",
+      "what": "Net foreign investment fell 28% year on year to about $795 million in January-June 2026, from over $1.1 billion a year earlier, Bangladesh Bank data cited Thursday show. Net equity inflows fell 55% to $155 million. Dhaka Chamber president Taskeen Ahmed called the fall a major challenge and urged a more business- friendly climate.",
+      "why": "Fresh equity, not only loans, is shrinking while unrest disrupts trade and transport.",
+      "watchLabel": "Watch",
+      "watch": "Whether political stability and policy changes revive investor confidence in 2027.",
+      "source": "The Daily Star reporting cited 24 December 2026",
+      "links": [
+        "https://dossier.themuslim.company/article/foreign-investment-in-bangladesh-falls-28-per-cent-in-first/"
+      ]
+    },
+    {
+      "n": 5,
+      "headline": "KNF hostages still held after 22 days",
+      "priority": "HIGH",
+      "topic": "Chittagong Hill Tracts",
+      "what": "The three men seized by the KNF on 3 December, including BGB Lance Naik Md Mofazzal Hossain and two civilian drivers, remain captive after 22 days. Bandarban police said operations and talks continue with no positive progress reported. Two men detained in Ruma were produced in Rangamati court Thursday and sent to jail in an arms case; a remand hearing is set for 28 December.",
+      "why": "Mediation accounts differ and the hostages' location is unconfirmed, inside Bangladesh or possibly across the Myanmar border.",
+      "watchLabel": "Watch",
+      "watch": "Any KNF statement, ICRC role, or rescue update.",
+      "source": "bdnews24 / Prothom Alo reporting, 24 December 2026",
+      "links": [
+        "https://bdnews.mobile/news/three-hostages-still-held-22-days-after-attack-in-bangladesh-hills-d2aba6"
+      ]
+    },
+    {
+      "n": 6,
+      "headline": "Measles toll 1,493; dengue admissions continue",
+      "priority": "MEDIUM",
+      "topic": "Health",
+      "what": "Four more children died with measles symptoms in the 24 hours to 8:00 am Thursday, taking the toll since 15 March to 1,493. Of these, 107 were confirmed measles and 1,386 suspected. There were 842 new suspected cases and seven confirmed cases in the same period. Dengue caused no new death; 225 people were hospitalised, keeping the year's toll at 565.",
+      "why": "Measles deaths are still being recorded daily, nine months into the outbreak count.",
+      "watchLabel": "Watch",
+      "watch": "Daily DGHS bulletins and vaccination measures.",
+      "source": "Dhaka Tribune, 24 December 2026, 4:25 pm; Sarabangla English, 24 December 2026",
+      "links": [
+        "https://www.dhakatribune.com/bangladesh/health/428459/measles-outbreak-death-toll-reaches-1-493-as-four",
+        "https://en.sarabangla.net/health/post-64957/measles-symptoms-claim-4-more-lives-842-new-cases/"
+      ]
+    },
+    {
+      "n": 7,
+      "headline": "Mild cold wave in nine districts, fog forecast",
+      "priority": "LOW",
+      "topic": "Weather",
+      "what": "A mild cold wave covered nine districts Thursday, with Tetulia at 8 degrees Celsius, the country's lowest. Dhaka's minimum was about 14 degrees. The weather office forecast dry, partly cloudy weather with moderate to dense fog in river basins and the northwest from late night to morning.",
+      "why": "Fog plus disrupted road and rail links makes travel harder and riskier.",
+      "watchLabel": "Watch",
+      "watch": "Morning fog on highways and river routes.",
+      "source": "Bangladesh Meteorological Department via reports, 24 December 2026; BSS, 24 December 2026",
+      "links": [
+        "https://dossier.themuslim.company/article/cold-wave-covers-nine-districts-as-tetulia-falls-to-8/",
+        "https://www.bssnews.net/news/459973"
+      ]
+    }
+  ],
+  "bottomLine": [
+    "25-27 Dec is now the decisive Hasina return window; plans reported so far remain unconfirmed.",
+    "Sabotage fears rose after the Natore derailment, with no casualties but northern rail cut.",
+    "Bank cyber losses are larger than first stated; full digital banking still awaits cyber clearance."
+  ],
+  "fullText": "============================================================\n[M] NEWS UPDATE\nBangladesh\n============================================================\n\nDhaka: Friday 25 December 2026, 8:00 am\nTexas: Thursday 24 December 2026, 8:00 pm\n\n------------------------------------------------------------\nTL;DR\n------------------------------------------------------------\n1. Hasina return window opens 25 Dec; aides claim\n   Kolkata 26 Dec, flight 27 Dec, land fallback 28 Dec.\n   Dhaka says no passport, extradition only.\n2. Track uprooted in Natore derailed Drutojan Express;\n   no casualties, 17 train trips cancelled.\n3. Bank cyberattack losses now put near Tk54 crore,\n   about Tk20 crore recovered; full digital banking\n   waits for national cyber clearance.\n4. KNF hostages held 22 days, no release progress;\n   two more detained men sent to jail.\n5. Measles toll 1,493; dengue 225 hospitalised,\n   no new dengue death. Mild cold wave, fog.\n\n------------------------------------------------------------\nCONTENTS\n------------------------------------------------------------\nA. Bangladesh\n   1. Hasina return preparations, security tightened\n   2. Train derailed after track uprooted in Natore\n   3. Bank cyberattacks: Tk54 crore, Tk20cr recovered\n   4. Foreign investment fell 28% in Jan-Jun 2026\n   5. KNF hostages still held after 22 days\n   6. Measles toll 1,493; dengue admissions continue\n   7. Mild cold wave in nine districts, fog forecast\n\n============================================================\nA. BANGLADESH\n============================================================\n\n[1] Hasina return preparations, security tightened\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Politics / security\n\nWhat happened:\n  Awami League sources said preparations are under way\n  for Sheikh Hasina to return in the 25-27 Dec window.\n  A tentative plan reported Thursday has her reaching\n  Kolkata on 26 Dec, flying to Dhaka on 27 Dec, with\n  Petrapole-Benapole by road on 28 Dec as fallback.\n  This is unconfirmed by Indian authorities.\n  Dhaka has refused a passport or travel document and\n  says she can return only by formal extradition.\n  About 10,000 security personnel, including over 100\n  BGB platoons, are deployed in key districts.\n  The five-day blockade reached its final day Thursday;\n  Padma Bridge road links to 11 southwestern districts\n  remained largely suspended.\n\nWhy it matters:\n  The next three days are the test of repeated return\n  claims, with transport already badly disrupted.\n\nWatch:\n  Any confirmed movement from India, border gatherings\n  in Jashore/Benapole, and whether blockades lift.\n\nSource:\n  ThePrint / PTI, 24 December 2026; Telegraph India,\n  24 December 2026, 7:50 pm\n\nLink:\n  https://theprint.in/world/awami-leaders-say-preparations-on-for-hasinas-return-as-unrest-continues-across-bangladesh/3135497/\n  https://www.telegraphindia.com/amp/west-bengal/kolkata/sheikh-hasina-may-reach-kolkata-on-december-26-plans-return-to-bangladesh-by-air-or-land/cid/2195993\n\n[2] Train derailed after track uprooted in Natore\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Public safety / transport\n\nWhat happened:\n  Five coaches of the Dhaka-Panchagarh Drutojan\n  Express derailed around 2:30-3:00 am Thursday in\n  Naldanga, Natore, after about 16 feet of track was\n  removed between Birkutsa and Ahsanganj stations.\n  No casualties were reported.\n  Rail links with northern districts were suspended\n  and Bangladesh Railway cancelled 17 train trips,\n  with refunds; repair was expected by midnight.\n\nWhy it matters:\n  It cut the main northern rail line during the\n  blockade and raises sabotage concerns, though\n  officials said cause needs investigation.\n\nWatch:\n  Investigation findings and full service restoration.\n\nSource:\n  The Business Standard, 24 December 2026, 9:55 pm;\n  Prothom Alo English, 24 December 2026, 10:38 am\n\nLink:\n  https://www.tbsnews.net/bangladesh/17-train-trips-cancelled-after-drutojan-express-derailment-shuts-main-line-natore-1642526\n  https://en.prothomalo.com/amp/story/bangladesh/local-news/qrvd22snz0\n\n[3] Bank cyberattacks: Tk54 crore, Tk20cr recovered\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Banking / cybersecurity\n\nWhat happened:\n  Preliminary Bangladesh Bank and bank-official\n  figures put theft from four banks and Nagad near\n  Tk54 crore, with about Tk20 crore recovered.\n  Krishi Bank lost about Tk27 crore, NRB Bank about\n  Tk21 crore (about Tk19 crore recovered), Dutch-\n  Bangla Tk3.88 crore, Nagad about Tk1.68 crore and\n  Islami Bank Tk38 lakh. Figures are still preliminary\n  and earlier official totals differed.\n  Bangladesh Bank said full digital services will not\n  resume until the National Cyber Security Agency\n  gives full clearance; most banks have restarted\n  only limited online services.\n  Banks must refund customers where losses came from\n  bank system flaws or negligence.\n\nWhy it matters:\n  This is now a concrete customer-loss and trust\n  issue, not only a service shutdown.\n\nWatch:\n  Final audited losses, refunds, and NCSA clearance.\n\nSource:\n  The Business Standard, 24 December 2026;\n  Prothom Alo English, 24 December 2026, 4:09 pm\n\nLink:\n  https://www.tbsnews.net/economy/banking/cyberattacks-steal-tk54cr-four-banks-nagad-tk20cr-recovered-1642561\n  https://en.prothomalo.com/amp/story/business/local/v8b36c222k\n\n[4] Foreign investment fell 28% in Jan-Jun 2026\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Economy\n\nWhat happened:\n  Net foreign investment fell 28% year on year to\n  about $795 million in January-June 2026, from over\n  $1.1 billion a year earlier, Bangladesh Bank data\n  cited Thursday show.\n  Net equity inflows fell 55% to $155 million.\n  Dhaka Chamber president Taskeen Ahmed called the\n  fall a major challenge and urged a more business-\n  friendly climate.\n\nWhy it matters:\n  Fresh equity, not only loans, is shrinking while\n  unrest disrupts trade and transport.\n\nWatch:\n  Whether political stability and policy changes\n  revive investor confidence in 2027.\n\nSource:\n  The Daily Star reporting cited 24 December 2026\n\nLink:\n  https://dossier.themuslim.company/article/foreign-investment-in-bangladesh-falls-28-per-cent-in-first/\n\n[5] KNF hostages still held after 22 days\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Chittagong Hill Tracts\n\nWhat happened:\n  The three men seized by the KNF on 3 December,\n  including BGB Lance Naik Md Mofazzal Hossain and\n  two civilian drivers, remain captive after 22 days.\n  Bandarban police said operations and talks continue\n  with no positive progress reported.\n  Two men detained in Ruma were produced in Rangamati\n  court Thursday and sent to jail in an arms case;\n  a remand hearing is set for 28 December.\n\nWhy it matters:\n  Mediation accounts differ and the hostages'\n  location is unconfirmed, inside Bangladesh or\n  possibly across the Myanmar border.\n\nWatch:\n  Any KNF statement, ICRC role, or rescue update.\n\nSource:\n  bdnews24 / Prothom Alo reporting, 24 December 2026\n\nLink:\n  https://bdnews.mobile/news/three-hostages-still-held-22-days-after-attack-in-bangladesh-hills-d2aba6\n\n[6] Measles toll 1,493; dengue admissions continue\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Health\n\nWhat happened:\n  Four more children died with measles symptoms in\n  the 24 hours to 8:00 am Thursday, taking the toll\n  since 15 March to 1,493. Of these, 107 were\n  confirmed measles and 1,386 suspected.\n  There were 842 new suspected cases and seven\n  confirmed cases in the same period.\n  Dengue caused no new death; 225 people were\n  hospitalised, keeping the year's toll at 565.\n\nWhy it matters:\n  Measles deaths are still being recorded daily,\n  nine months into the outbreak count.\n\nWatch:\n  Daily DGHS bulletins and vaccination measures.\n\nSource:\n  Dhaka Tribune, 24 December 2026, 4:25 pm;\n  Sarabangla English, 24 December 2026\n\nLink:\n  https://www.dhakatribune.com/bangladesh/health/428459/measles-outbreak-death-toll-reaches-1-493-as-four\n  https://en.sarabangla.net/health/post-64957/measles-symptoms-claim-4-more-lives-842-new-cases/\n\n[7] Mild cold wave in nine districts, fog forecast\n------------------------------------------------------------\nPriority:       LOW\nTopic:          Weather\n\nWhat happened:\n  A mild cold wave covered nine districts Thursday,\n  with Tetulia at 8 degrees Celsius, the country's\n  lowest. Dhaka's minimum was about 14 degrees.\n  The weather office forecast dry, partly cloudy\n  weather with moderate to dense fog in river basins\n  and the northwest from late night to morning.\n\nWhy it matters:\n  Fog plus disrupted road and rail links makes\n  travel harder and riskier.\n\nWatch:\n  Morning fog on highways and river routes.\n\nSource:\n  Bangladesh Meteorological Department via reports,\n  24 December 2026; BSS, 24 December 2026\n\nLink:\n  https://dossier.themuslim.company/article/cold-wave-covers-nine-districts-as-tetulia-falls-to-8/\n  https://www.bssnews.net/news/459973\n\n============================================================\nBOTTOM LINE\n------------------------------------------------------------\n- 25-27 Dec is now the decisive Hasina return window;\n  plans reported so far remain unconfirmed.\n- Sabotage fears rose after the Natore derailment,\n  with no casualties but northern rail cut.\n- Bank cyber losses are larger than first stated;\n  full digital banking still awaits cyber clearance.\n\n------------------------------------------------------------"
+}

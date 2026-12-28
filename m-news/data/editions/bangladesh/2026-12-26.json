@@ -1,0 +1,137 @@
+{
+  "section": "bangladesh",
+  "sectionLabel": "Bangladesh",
+  "date": "2026-12-26",
+  "publishedLabel": "Sunday, 27 December 2026",
+  "kind": "full",
+  "tldr": [
+    "Saturday unrest spread ahead of Hasina's planned 28 December Benapole return; roads and trains hit.",
+    "Border and airport security tightened; BNP held an overnight vigil at Benapole, govt says no push-in.",
+    "Subsidy spending passed the full-year budget by mid-December, driven by costly imported LNG.",
+    "Measles toll reached 1,497; dengue added 191 hospitalisations, no new death. Dhaka AQI 287."
+  ],
+  "contents": [
+    "Fresh unrest before planned 28 Dec return",
+    "Border tightened, trains cancelled in Khulna",
+    "Subsidy bill passes full-year budget",
+    "Private investment at decade low",
+    "Bank cyber losses, Sunday meeting ahead",
+    "KNF hostages still held, no breakthrough",
+    "Measles, dengue, fog and Dhaka air"
+  ],
+  "items": [
+    {
+      "n": 1,
+      "headline": "Fresh unrest before planned 28 Dec return",
+      "priority": "HIGH",
+      "topic": "Politics / public safety",
+      "what": "Awami League supporters enforcing a two-day lockdown clashed and blocked roads on Saturday. Police put the Faridpur Bhanga gathering at 10,000-15,000, with arson and vandalism reported. Seven BNP men were injured in Manikganj; vehicles were torched in Sirajganj; Gopalganj highways were blocked and bus links via Padma Bridge suspended. Late-reported: BNP worker Babul Majumder was killed by a crude bomb in Shariatpur on Friday evening; BNP blames Awami League activists, police had not identified the attackers in early reports.",
+      "why": "Hasina said Saturday she will return Monday via Benapole and is not frightened by the death warrant. Dhaka says she has no valid travel document and only extradition is lawful; no journey is confirmed.",
+      "watchLabel": "Watch",
+      "watch": "Sunday lockdown day two, and whether any movement toward Benapole is confirmed before Monday morning.",
+      "source": "The Hindu / PTI, 26 December 2026; Dawn / Reuters, updated 27 December 2026; bdnews24, 26 Dec, 9:08pm",
+      "links": [
+        "https://www.thehindu.com/news/international/bangladesh-witnesses-fresh-unrest-after-hasinas-party-announces-december-28-return/article71858961.ece",
+        "https://www.dawn.com/news/2053919",
+        "https://bdnews24.com/bangladesh/qyn3g3ch7e"
+      ]
+    },
+    {
+      "n": 2,
+      "headline": "Border tightened, trains cancelled in Khulna",
+      "priority": "HIGH",
+      "topic": "Security / transport",
+      "what": "BGB stepped up patrols, drones and checkpoints at Benapole and nearly tripled manpower in Brahmanbaria, flagging eight vulnerable points. BNP activists held an overnight vigil at Benapole. Home Minister Salahuddin Ahmed said there will be no push-in. Bangladesh Railway cancelled several Khulna-region trains in phases to 31 December, including Benapole Express to 28 December, over security concerns.",
+      "why": "Transport disruption is widening beyond roads, and border districts are the main pressure point.",
+      "watchLabel": "Watch",
+      "watch": "Refunds for cancelled tickets, further suspensions, and security posture through Monday.",
+      "source": "The Daily Star, 26 December 2026, 9:21am, 1:28pm, 9:04pm and 9:09pm updates",
+      "links": [
+        "https://www.thedailystar.net/news/news/bnp-stages-overnight-vigil-along-benapole-border-4369786",
+        "https://www.thedailystar.net/news/news/bgb-steps-border-surveillance-brahmanbaria-flags-eight-vulnerable-points-4369836",
+        "https://www.thedailystar.net/news/transport/news/security-concerns-halt-several-train-services-khulna-region-4370236",
+        "https://www.thedailystar.net/news/governance/news/there-will-be-no-push-salahuddin-4370246"
+      ]
+    },
+    {
+      "n": 3,
+      "headline": "Subsidy bill passes full-year budget",
+      "priority": "HIGH",
+      "topic": "Economy / energy",
+      "what": "LNG, electricity and farm subsidies reached about Tk64,900 crore by mid-December, above the Tk60,500 crore set aside for all of FY2026-27. LNG alone took Tk27,500 crore against a Tk6,500 crore yearly allocation. Officials fear the total could double; the development programme was cut by Tk60,000 crore to divert money to subsidies.",
+      "why": "Energy costs are crowding out development spending. No gas or electricity price change was announced.",
+      "watchLabel": "Watch",
+      "watch": "LNG import prices and volumes, and whether the revised budget holds without price rises.",
+      "source": "The Financial Express, 25 December 2026, reported again 26 December 2026",
+      "links": [
+        "https://thefinancialexpress.com.bd/economy/subsidy-spending-overruns-annual-allocation-in-just-55-months"
+      ]
+    },
+    {
+      "n": 4,
+      "headline": "Private investment at decade low",
+      "priority": "MEDIUM",
+      "topic": "Economy / investment",
+      "what": "Private investment fell to an estimated 21.53% of GDP in FY2025-26, a fourth straight fall and the lowest in over a decade, against a 24.3% target. Capital-machinery import orders fell 7% year on year in July-October; private credit growth was 4.09% in September and 4.48% in October.",
+      "why": "Reserves, exports and remittances have steadied, but firms are still holding back expansion and jobs.",
+      "watchLabel": "Watch",
+      "watch": "Whether the policy-rate cut to 9% from 3 January revives borrowing for new projects, not survival.",
+      "source": "The Daily Star year-end review, 25 December 2026",
+      "links": [
+        "https://www.thedailystar.net/business/economy/news/investors-stayed-the-sidelines-2026-4368946"
+      ]
+    },
+    {
+      "n": 5,
+      "headline": "Bank cyber losses, Sunday meeting ahead",
+      "priority": "MEDIUM",
+      "topic": "Banking / cybersecurity",
+      "what": "Preliminary figures put stolen funds at about Tk54 crore, with about Tk20 crore recovered or blocked. NRB Bank recovered most of its loss; Krishi Bank recovered little of about Tk27 crore. Nagad disputes that customer money was compromised. Full digital banking still needs National Cyber Security Agency clearance, in phases.",
+      "why": "Customers need clear reimbursement where losses came from technical failure or bank negligence.",
+      "watchLabel": "Watch",
+      "watch": "Bangladesh Bank governor's meeting with bank chiefs on Sunday, 27 December, and audited recovery totals.",
+      "source": "The Business Standard figures, 25 December 2026, summarised 26 December 2026",
+      "links": [
+        "https://economyworldwide.com/en/2026-12-26/bangladesh-bank-cyberattack-54-crore-recovery-nagad/"
+      ]
+    },
+    {
+      "n": 6,
+      "headline": "KNF hostages still held, no breakthrough",
+      "priority": "MEDIUM",
+      "topic": "Chattogram Hill Tracts",
+      "what": "BGB Lance Naik Md Mofazzal Hossain and drivers Kamruzzaman and Fazar Ali remain held by the KNF more than three weeks after the 3 December attack that killed four security personnel. Mediators say talks continue, but the KNF has given no timeframe and no release message followed the 16 December bail releases.",
+      "why": "Families are still waiting, and operations continue alongside stalled mediation.",
+      "watchLabel": "Watch",
+      "watch": "Any KNF statement, proof of life, or deadline from the government side.",
+      "source": "Prothom Alo, 25 December 2026, 1:21pm; follow-up reports 26 December 2026",
+      "links": [
+        "https://en.prothomalo.com/amp/story/bangladesh/local-news/rwnjt911fy"
+      ]
+    },
+    {
+      "n": 7,
+      "headline": "Measles, dengue, fog and Dhaka air",
+      "priority": "MEDIUM",
+      "topic": "Health / weather",
+      "what": "Two more suspected measles deaths took the toll since 15 March to 1,497 (1,390 suspected, 107 confirmed). Dengue hospitalised 191 more people with no new death; the year's toll stays 565. Dhaka's AQI hit 287 at 9:44am Saturday, worst in the global ranking and very unhealthy. Dry weather is forecast, with moderate to dense fog in river basins late night to morning; Rajarhat was 11.4C.",
+      "why": "Winter illness, measles and dengue are straining hospitals while fog and polluted air add risk.",
+      "watchLabel": "Watch",
+      "watch": "Morning visibility on roads and ferries, and daily DGHS measles and dengue updates.",
+      "source": "Dhaka Tribune, 26 December 2026, 5:37pm and 6:35pm; The Business Standard, 26 Dec, 10:15am and 12:15pm",
+      "links": [
+        "https://www.dhakatribune.com/bangladesh/health/428654/measles-outbreak-death-toll-reaches-1-497-as-two",
+        "https://www.dhakatribune.com/bangladesh/health/428642/dengue-no-deaths-reported-191-hospitalized-in",
+        "https://www.tbsnews.net/bangladesh/dhaka-ranks-worst-air-quality-index-1643096",
+        "https://www.tbsnews.net/bangladesh/dry-weather-likely-1643191"
+      ]
+    }
+  ],
+  "bottomLine": [
+    "============================================================",
+    "Saturday's unrest and transport cuts set up a tense Sunday and Monday at Benapole; return unconfirmed.",
+    "Energy subsidies are squeezing the budget while private investment sits at a decade low.",
+    "Watch Sunday's bank meeting and DGHS updates."
+  ],
+  "fullText": "============================================================\n[M] NEWS UPDATE\nBangladesh\n============================================================\n\nDhaka: Sunday, 27 December 2026, 8:00am\nTexas: Saturday, 26 December 2026, 8:00pm\n\n------------------------------------------------------------\nTL;DR\n------------------------------------------------------------\n1. Saturday unrest spread ahead of Hasina's planned\n   28 December Benapole return; roads and trains hit.\n2. Border and airport security tightened; BNP held\n   an overnight vigil at Benapole, govt says no push-in.\n3. Subsidy spending passed the full-year budget by\n   mid-December, driven by costly imported LNG.\n4. Measles toll reached 1,497; dengue added 191\n   hospitalisations, no new death. Dhaka AQI 287.\n\n------------------------------------------------------------\nCONTENTS\n------------------------------------------------------------\nA. Bangladesh\n   1. Fresh unrest before planned 28 Dec return\n   2. Border tightened, trains cancelled in Khulna\n   3. Subsidy bill passes full-year budget\n   4. Private investment at decade low\n   5. Bank cyber losses, Sunday meeting ahead\n   6. KNF hostages still held, no breakthrough\n   7. Measles, dengue, fog and Dhaka air\n\n============================================================\nA. BANGLADESH\n============================================================\n\n[1] Fresh unrest before planned 28 Dec return\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Politics / public safety\n\nWhat happened:\n  Awami League supporters enforcing a two-day lockdown\n  clashed and blocked roads on Saturday. Police put\n  the Faridpur Bhanga gathering at 10,000-15,000,\n  with arson and vandalism reported. Seven BNP men\n  were injured in Manikganj; vehicles were torched\n  in Sirajganj; Gopalganj highways were blocked and\n  bus links via Padma Bridge suspended. Late-reported:\n  BNP worker Babul Majumder was killed by a crude\n  bomb in Shariatpur on Friday evening; BNP blames\n  Awami League activists, police had not identified\n  the attackers in early reports.\n\nWhy it matters:\n  Hasina said Saturday she will return Monday via\n  Benapole and is not frightened by the death warrant.\n  Dhaka says she has no valid travel document and\n  only extradition is lawful; no journey is confirmed.\n\nWatch:\n  Sunday lockdown day two, and whether any movement\n  toward Benapole is confirmed before Monday morning.\n\nSource:\n  The Hindu / PTI, 26 December 2026; Dawn / Reuters,\n  updated 27 December 2026; bdnews24, 26 Dec, 9:08pm\n\nLink:\n  https://www.thehindu.com/news/international/bangladesh-witnesses-fresh-unrest-after-hasinas-party-announces-december-28-return/article71858961.ece\n  https://www.dawn.com/news/2053919\n  https://bdnews24.com/bangladesh/qyn3g3ch7e\n\n[2] Border tightened, trains cancelled in Khulna\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Security / transport\n\nWhat happened:\n  BGB stepped up patrols, drones and checkpoints at\n  Benapole and nearly tripled manpower in Brahmanbaria,\n  flagging eight vulnerable points. BNP activists held\n  an overnight vigil at Benapole. Home Minister\n  Salahuddin Ahmed said there will be no push-in.\n  Bangladesh Railway cancelled several Khulna-region\n  trains in phases to 31 December, including Benapole\n  Express to 28 December, over security concerns.\n\nWhy it matters:\n  Transport disruption is widening beyond roads, and\n  border districts are the main pressure point.\n\nWatch:\n  Refunds for cancelled tickets, further suspensions,\n  and security posture through Monday.\n\nSource:\n  The Daily Star, 26 December 2026, 9:21am, 1:28pm,\n  9:04pm and 9:09pm updates\n\nLink:\n  https://www.thedailystar.net/news/news/bnp-stages-overnight-vigil-along-benapole-border-4369786\n  https://www.thedailystar.net/news/news/bgb-steps-border-surveillance-brahmanbaria-flags-eight-vulnerable-points-4369836\n  https://www.thedailystar.net/news/transport/news/security-concerns-halt-several-train-services-khulna-region-4370236\n  https://www.thedailystar.net/news/governance/news/there-will-be-no-push-salahuddin-4370246\n\n[3] Subsidy bill passes full-year budget\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Economy / energy\n\nWhat happened:\n  LNG, electricity and farm subsidies reached about\n  Tk64,900 crore by mid-December, above the Tk60,500\n  crore set aside for all of FY2026-27. LNG alone\n  took Tk27,500 crore against a Tk6,500 crore yearly\n  allocation. Officials fear the total could double;\n  the development programme was cut by Tk60,000\n  crore to divert money to subsidies.\n\nWhy it matters:\n  Energy costs are crowding out development spending.\n  No gas or electricity price change was announced.\n\nWatch:\n  LNG import prices and volumes, and whether the\n  revised budget holds without price rises.\n\nSource:\n  The Financial Express, 25 December 2026, reported\n  again 26 December 2026\n\nLink:\n  https://thefinancialexpress.com.bd/economy/subsidy-spending-overruns-annual-allocation-in-just-55-months\n\n[4] Private investment at decade low\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Economy / investment\n\nWhat happened:\n  Private investment fell to an estimated 21.53% of\n  GDP in FY2025-26, a fourth straight fall and the\n  lowest in over a decade, against a 24.3% target.\n  Capital-machinery import orders fell 7% year on\n  year in July-October; private credit growth was\n  4.09% in September and 4.48% in October.\n\nWhy it matters:\n  Reserves, exports and remittances have steadied,\n  but firms are still holding back expansion and jobs.\n\nWatch:\n  Whether the policy-rate cut to 9% from 3 January\n  revives borrowing for new projects, not survival.\n\nSource:\n  The Daily Star year-end review, 25 December 2026\n\nLink:\n  https://www.thedailystar.net/business/economy/news/investors-stayed-the-sidelines-2026-4368946\n\n[5] Bank cyber losses, Sunday meeting ahead\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Banking / cybersecurity\n\nWhat happened:\n  Preliminary figures put stolen funds at about\n  Tk54 crore, with about Tk20 crore recovered or\n  blocked. NRB Bank recovered most of its loss;\n  Krishi Bank recovered little of about Tk27 crore.\n  Nagad disputes that customer money was compromised.\n  Full digital banking still needs National Cyber\n  Security Agency clearance, in phases.\n\nWhy it matters:\n  Customers need clear reimbursement where losses came\n  from technical failure or bank negligence.\n\nWatch:\n  Bangladesh Bank governor's meeting with bank chiefs\n  on Sunday, 27 December, and audited recovery totals.\n\nSource:\n  The Business Standard figures, 25 December 2026,\n  summarised 26 December 2026\n\nLink:\n  https://economyworldwide.com/en/2026-12-26/bangladesh-bank-cyberattack-54-crore-recovery-nagad/\n\n[6] KNF hostages still held, no breakthrough\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Chattogram Hill Tracts\n\nWhat happened:\n  BGB Lance Naik Md Mofazzal Hossain and drivers\n  Kamruzzaman and Fazar Ali remain held by the KNF\n  more than three weeks after the 3 December attack\n  that killed four security personnel. Mediators say\n  talks continue, but the KNF has given no timeframe\n  and no release message followed the 16 December\n  bail releases.\n\nWhy it matters:\n  Families are still waiting, and operations continue\n  alongside stalled mediation.\n\nWatch:\n  Any KNF statement, proof of life, or deadline from\n  the government side.\n\nSource:\n  Prothom Alo, 25 December 2026, 1:21pm; follow-up\n  reports 26 December 2026\n\nLink:\n  https://en.prothomalo.com/amp/story/bangladesh/local-news/rwnjt911fy\n\n[7] Measles, dengue, fog and Dhaka air\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Health / weather\n\nWhat happened:\n  Two more suspected measles deaths took the toll\n  since 15 March to 1,497 (1,390 suspected, 107\n  confirmed). Dengue hospitalised 191 more people\n  with no new death; the year's toll stays 565.\n  Dhaka's AQI hit 287 at 9:44am Saturday, worst in\n  the global ranking and very unhealthy. Dry weather\n  is forecast, with moderate to dense fog in river\n  basins late night to morning; Rajarhat was 11.4C.\n\nWhy it matters:\n  Winter illness, measles and dengue are straining\n  hospitals while fog and polluted air add risk.\n\nWatch:\n  Morning visibility on roads and ferries, and daily\n  DGHS measles and dengue updates.\n\nSource:\n  Dhaka Tribune, 26 December 2026, 5:37pm and 6:35pm;\n  The Business Standard, 26 Dec, 10:15am and 12:15pm\n\nLink:\n  https://www.dhakatribune.com/bangladesh/health/428654/measles-outbreak-death-toll-reaches-1-497-as-two\n  https://www.dhakatribune.com/bangladesh/health/428642/dengue-no-deaths-reported-191-hospitalized-in\n  https://www.tbsnews.net/bangladesh/dhaka-ranks-worst-air-quality-index-1643096\n  https://www.tbsnews.net/bangladesh/dry-weather-likely-1643191\n\n============================================================\nBOTTOM LINE\n============================================================\n- Saturday's unrest and transport cuts set up a tense\n  Sunday and Monday at Benapole; return unconfirmed.\n- Energy subsidies are squeezing the budget while\n  private investment sits at a decade low.\n- Watch Sunday's bank meeting and DGHS updates.\n\n------------------------------------------------------------"
+}

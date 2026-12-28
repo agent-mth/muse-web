@@ -1,0 +1,160 @@
+{
+  "section": "cyber",
+  "sectionLabel": "Cyber security",
+  "date": "2026-12-17",
+  "publishedLabel": "Friday, 18 December 2026",
+  "kind": "full",
+  "tldr": [
+    "Orlen energy attack cut the Plock refinery from IT and halted gas trading on 17 December.",
+    "US DOJ confirmed a NemesIIS breach of its legacy emergency alert system amid the AI attack wave.",
+    "CISA added PingAM, Barracuda ESG and Drupal flaws to KEV on 17 December; federal deadline 20 Dec.",
+    "Node.js 26 has a critical JSON.parse flaw, CVE-2026-143945; upgrade to 26.15.1.",
+    "AI agent \"skill rotsquatting\" got 200,000+ downloads of planted packages in 48 hours."
+  ],
+  "contents": [
+    "Orlen cyberattack hits refinery and gas trading",
+    "DOJ confirms NemesIIS emergency-system breach",
+    "CISA KEV: PingAM, Barracuda ESG, Drupal",
+    "Node.js 26 critical JSON.parse flaw",
+    "Booking.com ID data exposed at provider",
+    "Skill rotsquatting targets AI agents",
+    "PyGhost and malicious package wave",
+    "Unverified extortion claims: N0n, Emperador",
+    "Sector16 access broker sentenced to 100 months"
+  ],
+  "items": [
+    {
+      "n": 1,
+      "headline": "Orlen cyberattack hits refinery and gas trading",
+      "priority": "HIGH",
+      "topic": "Energy / critical infrastructure",
+      "what": "A serious attack on 17 December forced Poland's Orlen to disconnect its Plock refinery from IT, halt gas trading, and restrict Czech and Lithuanian operations. Refineries kept running.",
+      "why": "Orlen is Poland's main refiner and gas wholesaler. Tauron also said it was investigating a possible client-data breach at its power sales units.",
+      "watchLabel": "Action",
+      "watch": "Watch: attribution is not confirmed. Orlen said only that the attack likely came \"from the East\".",
+      "source": "Reuters via Euronext, 17 December 2026",
+      "links": [
+        "https://live.euronext.com/en/financial-news/cyberattack-hits-orlen-gas-trading-plus-czech-and-lithuanian-operations"
+      ]
+    },
+    {
+      "n": 2,
+      "headline": "DOJ confirms NemesIIS emergency-system breach",
+      "priority": "HIGH",
+      "topic": "AI-assisted attacks / NemesIIS update",
+      "what": "The US Justice Department confirmed attackers breached a legacy emergency communications system via NemesIIS, CVE-2026-142748. It is now offline. Gambit Security says phone numbers and texts in eight database backups may have been taken.",
+      "why": "This is a named confirmation inside the wider ARTEX-linked wave. DOJ has not confirmed the vector or data theft; no major disruption was reported.",
+      "watchLabel": "Action",
+      "watch": "Patch IIS / ASP.NET for CVE-2026-142748 and hunt for webshells if any server was exposed.",
+      "source": "BleepingComputer reporting, 17 December 2026",
+      "links": [
+        "https://thebayareabrief.com/articles/justice-department-emergency-alert-system-breach-ai-hacking-wave-nemesiis-dec-17-2026"
+      ]
+    },
+    {
+      "n": 3,
+      "headline": "CISA KEV: PingAM, Barracuda ESG, Drupal",
+      "priority": "HIGH",
+      "topic": "Actively exploited vulnerabilities",
+      "what": "On 17 December CISA added CVE-2026-133146 (Ping Identity PingAM, 9.5), CVE-2026-151754 (Barracuda Email Security Gateway, 9.2) and CVE-2026-154269 (Drupal Core, 5.3) to KEV. Federal deadline: 20 December 2026. IIS2Bleed, CVE-2026-145705, was also put on KEV late 16 December, due 19 December.",
+      "why": "Barracuda says attackers got root, planted files and wiped logs on a limited number of appliances. PingAM and Drupal flaws are also exploited.",
+      "watchLabel": "Action",
+      "watch": "Patch Barracuda ESG to 9.4.0.033, Drupal to 12.0.1 / 11.5.1 / 11.4.15 / 10.6.24, and apply the PingAM fix. Triage exposed systems first.",
+      "source": "CISA alert, 17 December 2026",
+      "links": [
+        "https://community.opentextcybersecurity.com/vulnerability-vault-228/alert-cisa-adds-three-known-exploited-vulnerabilities-to-catalog-release-date-december-17-2026-366513"
+      ]
+    },
+    {
+      "n": 4,
+      "headline": "Node.js 26 critical JSON.parse flaw",
+      "priority": "HIGH",
+      "topic": "CVE-2026-143945 / patch",
+      "what": "Node.js disclosed on 17 December a critical memory-corruption flaw in JSON.parse() in Node.js 26, CVSS 9.8. Malformed nested JSON can crash an app; a private exploit achieved RCE in testing. Node.js 22 and 24 are not affected.",
+      "why": "Any internet-facing Node.js 26 service accepting JSON is in scope. No wild exploitation was reported at disclosure.",
+      "watchLabel": "Action",
+      "watch": "Upgrade Node.js 26 to 26.15.1 and restart all processes and containers. No workaround.",
+      "source": "The Hacker News, 17 December 2026",
+      "links": [
+        "http://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html"
+      ]
+    },
+    {
+      "n": 5,
+      "headline": "Booking.com ID data exposed at provider",
+      "priority": "MEDIUM",
+      "topic": "Third-party data breach",
+      "what": "Booking.com began warning users on 16 December that an unnamed identity-verification provider was breached. ID document data, verification images / selfies and check results may have been accessed. Its own systems were not hit.",
+      "why": "Passport and ID data enables strong phishing and identity fraud. Booking.com has not named the provider or said how many people are hit.",
+      "watchLabel": "Action",
+      "watch": "Watch: if you verified ID on Booking.com, treat unexpected calls, texts and emails as suspect.",
+      "source": "BleepingComputer, 17 December 2026",
+      "links": [
+        "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/"
+      ]
+    },
+    {
+      "n": 6,
+      "headline": "Skill rotsquatting targets AI agents",
+      "priority": "HIGH",
+      "topic": "AI agent / supply-chain security",
+      "what": "Bloom Security registered unclaimed package names still referenced by AI agent skills and published harmless placeholders. Agents at enterprises, including Fortune 500 firms, downloaded them 200,000+ times in 48 hours. It found 3,749 dangling references in 3,526 skills; 2,692 names were free to register.",
+      "why": "No skill edit, repo compromise or human click was needed. This is a direct agent supply-chain path: stale instructions plus claimable names.",
+      "watchLabel": "Action",
+      "watch": "Pin and verify every package, repo and domain a skill references. Remove dead references.",
+      "source": "The Hacker News via GazeWire, 17 December 2026",
+      "links": [
+        "https://gazewire.com/technology-innovation/cybersecurity/researchers-flag-skill-rotsquatting-risk-in-enterprise-ai-agent-supply-chains"
+      ]
+    },
+    {
+      "n": 7,
+      "headline": "PyGhost and malicious package wave",
+      "priority": "MEDIUM",
+      "topic": "PyPI / npm supply chain",
+      "what": "OX Security disclosed PyGhost on 17 December: 13 malicious PyPI releases across pyhrev99, pyhrev101, pyhrev102, pyhrev200 and pyhrev201 ran code at install via pyproject.toml and sent stolen data to a Telegram bot. They were removed from PyPI on 17 December. Safety also confirmed 73 new malicious packages in 24 hours across npm and PyPI.",
+      "why": "Install-time execution steals credentials and secrets before any application code runs.",
+      "watchLabel": "Action",
+      "watch": "Search lockfiles for those names. If installed, remove them and rotate exposed secrets.",
+      "source": "OX Security via Skylance, 17 December 2026",
+      "links": [
+        "https://skylancesecurity.com/briefings/global-2026-12-17-pyghost-pypi-supply-chain"
+      ]
+    },
+    {
+      "n": 8,
+      "headline": "Unverified extortion claims: N0n, Emperador",
+      "priority": "MEDIUM",
+      "topic": "Ransomware / extortion claims",
+      "what": "N0n listed 23 organisations early on 17 Dec, including Amazon, Ford, CVS Health and Shopify, with 22 December deadlines. Emperador listed Bain Capital, Blackstone and eToro that evening, demanding about $400,000-$450,000 each.",
+      "why": "None of these claims is confirmed. A leak-site listing does not prove a breach, and several N0n claims may trace to outside providers.",
+      "watchLabel": "Action",
+      "watch": "Watch: treat as allegations until a named organisation or independent evidence confirms.",
+      "source": "StackedAttacks and Hall Attorneys, 17-18 Dec 2026",
+      "links": [
+        "https://www.stackedattacks.com/2026/12/n0n-names-amazon-ford-cvs-health.html"
+      ]
+    },
+    {
+      "n": 9,
+      "headline": "Sector16 access broker sentenced to 100 months",
+      "priority": "MEDIUM",
+      "topic": "Enforcement / ICS-SCADA",
+      "what": "Artem Revenskii, \"Digit\", was sentenced on 17 December to 100 months in US federal prison. DOJ says he conspired with Russia-sponsored Sector16 against oil and gas ICS/SCADA systems in the US, Ukraine and Europe in 2025.",
+      "why": "The group compromised four to seven US SCADA systems and changed settings at a Poltava gas facility until it hit a critical error.",
+      "watchLabel": "Action",
+      "watch": "Watch: keep SCADA remote access off the public internet and behind strong authentication.",
+      "source": "US Department of Justice, 17 December 2026",
+      "links": [
+        "https://www.justice.gov/opa/pr/russian-national-sentenced-over-8-years-federal-prison-cyberattacks-oil-and-gas"
+      ]
+    }
+  ],
+  "bottomLine": [
+    "============================================================",
+    "Edge, identity and email appliances are the urgent patch queue: Barracuda, PingAM, IIS.",
+    "AI-agent supply chains now have a proven claim path through rotted skill references.",
+    "Orlen and DOJ show critical-infrastructure and government impact, not just data theft."
+  ],
+  "fullText": "============================================================\n[M] NEWS UPDATE\nCyber security\n============================================================\n\nDhaka: Friday, 18 December 2026, 8:00 am\nTexas: Thursday, 17 December 2026, 8:00 pm\n\n------------------------------------------------------------\nTL;DR\n------------------------------------------------------------\n1. Orlen energy attack cut the Plock refinery from IT\n   and halted gas trading on 17 December.\n2. US DOJ confirmed a NemesIIS breach of its legacy\n   emergency alert system amid the AI attack wave.\n3. CISA added PingAM, Barracuda ESG and Drupal flaws\n   to KEV on 17 December; federal deadline 20 Dec.\n4. Node.js 26 has a critical JSON.parse flaw,\n   CVE-2026-143945; upgrade to 26.15.1.\n5. AI agent \"skill rotsquatting\" got 200,000+\n   downloads of planted packages in 48 hours.\n\n------------------------------------------------------------\nCONTENTS\n------------------------------------------------------------\nA. Cyber security\n   1. Orlen cyberattack hits refinery and gas trading\n   2. DOJ confirms NemesIIS emergency-system breach\n   3. CISA KEV: PingAM, Barracuda ESG, Drupal\n   4. Node.js 26 critical JSON.parse flaw\n   5. Booking.com ID data exposed at provider\n   6. Skill rotsquatting targets AI agents\n   7. PyGhost and malicious package wave\n   8. Unverified extortion claims: N0n, Emperador\n   9. Sector16 access broker sentenced to 100 months\n\n============================================================\nA. CYBER SECURITY\n============================================================\n\n[1] Orlen cyberattack hits refinery and gas trading\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Energy / critical infrastructure\n\nWhat happened:\n  A serious attack on 17 December forced Poland's\n  Orlen to disconnect its Plock refinery from IT,\n  halt gas trading, and restrict Czech and\n  Lithuanian operations. Refineries kept running.\n\nWhy it matters:\n  Orlen is Poland's main refiner and gas wholesaler.\n  Tauron also said it was investigating a possible\n  client-data breach at its power sales units.\n\nAction:\n  Watch: attribution is not confirmed. Orlen said\n  only that the attack likely came \"from the East\".\n\nSource:\n  Reuters via Euronext, 17 December 2026\n\nLink:\n  https://live.euronext.com/en/financial-news/cyberattack-hits-orlen-gas-trading-plus-czech-and-lithuanian-operations\n\n[2] DOJ confirms NemesIIS emergency-system breach\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          AI-assisted attacks / NemesIIS update\n\nWhat happened:\n  The US Justice Department confirmed attackers\n  breached a legacy emergency communications system\n  via NemesIIS, CVE-2026-142748. It is now offline.\n  Gambit Security says phone numbers and texts in\n  eight database backups may have been taken.\n\nWhy it matters:\n  This is a named confirmation inside the wider\n  ARTEX-linked wave. DOJ has not confirmed the\n  vector or data theft; no major disruption was\n  reported.\n\nAction:\n  Patch IIS / ASP.NET for CVE-2026-142748 and hunt\n  for webshells if any server was exposed.\n\nSource:\n  BleepingComputer reporting, 17 December 2026\n\nLink:\n  https://thebayareabrief.com/articles/justice-department-emergency-alert-system-breach-ai-hacking-wave-nemesiis-dec-17-2026\n\n[3] CISA KEV: PingAM, Barracuda ESG, Drupal\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Actively exploited vulnerabilities\n\nWhat happened:\n  On 17 December CISA added CVE-2026-133146\n  (Ping Identity PingAM, 9.5), CVE-2026-151754\n  (Barracuda Email Security Gateway, 9.2) and\n  CVE-2026-154269 (Drupal Core, 5.3) to KEV.\n  Federal deadline: 20 December 2026.\n  IIS2Bleed, CVE-2026-145705, was also put on KEV\n  late 16 December, due 19 December.\n\nWhy it matters:\n  Barracuda says attackers got root, planted files\n  and wiped logs on a limited number of appliances.\n  PingAM and Drupal flaws are also exploited.\n\nAction:\n  Patch Barracuda ESG to 9.4.0.033, Drupal to\n  12.0.1 / 11.5.1 / 11.4.15 / 10.6.24, and apply\n  the PingAM fix. Triage exposed systems first.\n\nSource:\n  CISA alert, 17 December 2026\n\nLink:\n  https://community.opentextcybersecurity.com/vulnerability-vault-228/alert-cisa-adds-three-known-exploited-vulnerabilities-to-catalog-release-date-december-17-2026-366513\n\n[4] Node.js 26 critical JSON.parse flaw\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          CVE-2026-143945 / patch\n\nWhat happened:\n  Node.js disclosed on 17 December a critical\n  memory-corruption flaw in JSON.parse() in\n  Node.js 26, CVSS 9.8. Malformed nested JSON can\n  crash an app; a private exploit achieved RCE\n  in testing. Node.js 22 and 24 are not affected.\n\nWhy it matters:\n  Any internet-facing Node.js 26 service accepting\n  JSON is in scope. No wild exploitation was\n  reported at disclosure.\n\nAction:\n  Upgrade Node.js 26 to 26.15.1 and restart all\n  processes and containers. No workaround.\n\nSource:\n  The Hacker News, 17 December 2026\n\nLink:\n  http://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html\n\n[5] Booking.com ID data exposed at provider\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Third-party data breach\n\nWhat happened:\n  Booking.com began warning users on 16 December\n  that an unnamed identity-verification provider\n  was breached. ID document data, verification\n  images / selfies and check results may have\n  been accessed. Its own systems were not hit.\n\nWhy it matters:\n  Passport and ID data enables strong phishing\n  and identity fraud. Booking.com has not named\n  the provider or said how many people are hit.\n\nAction:\n  Watch: if you verified ID on Booking.com, treat\n  unexpected calls, texts and emails as suspect.\n\nSource:\n  BleepingComputer, 17 December 2026\n\nLink:\n  https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/\n\n[6] Skill rotsquatting targets AI agents\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          AI agent / supply-chain security\n\nWhat happened:\n  Bloom Security registered unclaimed package\n  names still referenced by AI agent skills and\n  published harmless placeholders. Agents at\n  enterprises, including Fortune 500 firms,\n  downloaded them 200,000+ times in 48 hours.\n  It found 3,749 dangling references in 3,526\n  skills; 2,692 names were free to register.\n\nWhy it matters:\n  No skill edit, repo compromise or human click\n  was needed. This is a direct agent supply-chain\n  path: stale instructions plus claimable names.\n\nAction:\n  Pin and verify every package, repo and domain a\n  skill references. Remove dead references.\n\nSource:\n  The Hacker News via GazeWire, 17 December 2026\n\nLink:\n  https://gazewire.com/technology-innovation/cybersecurity/researchers-flag-skill-rotsquatting-risk-in-enterprise-ai-agent-supply-chains\n\n[7] PyGhost and malicious package wave\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          PyPI / npm supply chain\n\nWhat happened:\n  OX Security disclosed PyGhost on 17 December:\n  13 malicious PyPI releases across pyhrev99,\n  pyhrev101, pyhrev102, pyhrev200 and pyhrev201\n  ran code at install via pyproject.toml and sent\n  stolen data to a Telegram bot. They were\n  removed from PyPI on 17 December.\n  Safety also confirmed 73 new malicious packages\n  in 24 hours across npm and PyPI.\n\nWhy it matters:\n  Install-time execution steals credentials and\n  secrets before any application code runs.\n\nAction:\n  Search lockfiles for those names. If installed,\n  remove them and rotate exposed secrets.\n\nSource:\n  OX Security via Skylance, 17 December 2026\n\nLink:\n  https://skylancesecurity.com/briefings/global-2026-12-17-pyghost-pypi-supply-chain\n\n[8] Unverified extortion claims: N0n, Emperador\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Ransomware / extortion claims\n\nWhat happened:\n  N0n listed 23 organisations early on 17 Dec,\n  including Amazon, Ford, CVS Health and Shopify,\n  with 22 December deadlines. Emperador listed\n  Bain Capital, Blackstone and eToro that evening,\n  demanding about $400,000-$450,000 each.\n\nWhy it matters:\n  None of these claims is confirmed. A leak-site\n  listing does not prove a breach, and several\n  N0n claims may trace to outside providers.\n\nAction:\n  Watch: treat as allegations until a named\n  organisation or independent evidence confirms.\n\nSource:\n  StackedAttacks and Hall Attorneys, 17-18 Dec 2026\n\nLink:\n  https://www.stackedattacks.com/2026/12/n0n-names-amazon-ford-cvs-health.html\n\n[9] Sector16 access broker sentenced to 100 months\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Enforcement / ICS-SCADA\n\nWhat happened:\n  Artem Revenskii, \"Digit\", was sentenced on\n  17 December to 100 months in US federal prison.\n  DOJ says he conspired with Russia-sponsored\n  Sector16 against oil and gas ICS/SCADA systems\n  in the US, Ukraine and Europe in 2025.\n\nWhy it matters:\n  The group compromised four to seven US SCADA\n  systems and changed settings at a Poltava gas\n  facility until it hit a critical error.\n\nAction:\n  Watch: keep SCADA remote access off the public\n  internet and behind strong authentication.\n\nSource:\n  US Department of Justice, 17 December 2026\n\nLink:\n  https://www.justice.gov/opa/pr/russian-national-sentenced-over-8-years-federal-prison-cyberattacks-oil-and-gas\n\n============================================================\nBOTTOM LINE\n============================================================\n- Edge, identity and email appliances are the\n  urgent patch queue: Barracuda, PingAM, IIS.\n- AI-agent supply chains now have a proven claim\n  path through rotted skill references.\n- Orlen and DOJ show critical-infrastructure and\n  government impact, not just data theft.\n\n------------------------------------------------------------"
+}

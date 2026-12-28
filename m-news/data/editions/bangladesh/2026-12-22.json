@@ -1,0 +1,144 @@
+{
+  "section": "bangladesh",
+  "sectionLabel": "Bangladesh",
+  "date": "2026-12-22",
+  "publishedLabel": "Wednesday, 23 December 2026",
+  "kind": "full",
+  "tldr": [
+    "Sheikh Hasina narrowed her stated return window to 25-27 December; security stays heavy.",
+    "Bangladesh Bank named 14 entities for cyberattack inspection, then clarified naming does not prove each was hit.",
+    "Measles deaths reached 1,484 and dengue deaths 564, with children's hospitals under pressure."
+  ],
+  "contents": [
+    "Hasina names 25-27 December return window",
+    "Bank cyberattacks: 14 entities inspected",
+    "ECNEC approves Tk 14,032 crore projects",
+    "Trade gap widens, reserves under pressure",
+    "December remittances down sharply",
+    "Measles toll 1,484; dengue toll 564",
+    "KNF hostages: still no breakthrough",
+    "Dhaka mist, poor air, morning showers"
+  ],
+  "items": [
+    {
+      "n": 1,
+      "headline": "Hasina names 25-27 December return window",
+      "priority": "HIGH",
+      "topic": "Politics / security",
+      "what": "Sheikh Hasina said she will return \"any day from December 25 to December 27, 2026\", in a message to a US Awami League rally shared by the party on X on Tuesday. She had earlier missed a 16 December date, then said by 31 December. 135 BGB platoons remain deployed across 11 districts, with three on standby. Police put Saturday's Gopalganj/Madaripur toll at nine dead, 100+ injured; Hasina alleges at least 12 dead, nearly 200 hurt.",
+      "why": "A three-day window concentrates the standoff. The government says a returned Hasina, sentenced to death in absentia, would need a presidential pardon.",
+      "watchLabel": "Watch",
+      "watch": "Any movement from India, border-area programmes, and whether the five-day lockdown to 24 December stays peaceful.",
+      "source": "The Hindu, 22 December 2026",
+      "links": [
+        "https://www.thehindu.com/news/international/former-bangladesh-sheikh-hasina-return-updates/article71843878.ece"
+      ]
+    },
+    {
+      "n": 2,
+      "headline": "Bank cyberattacks: 14 entities inspected",
+      "priority": "HIGH",
+      "topic": "Banking / cybersecurity",
+      "what": "Bangladesh Bank named 12 banks, Meridian Finance and Nagad on Tuesday and sent inspection teams to the 12 banks. Late at night it clarified that being on the inspection list does not necessarily mean an institution was hit; teams will check whether attacks occurred and losses. Reported losses differ: about Tk 3 crore from 3,600 Krishi Bank accounts on 16-17 December per The Daily Star, while a minister cited Tk 48 lakh from three banks. Digital services remain restricted at some banks, hitting online sellers.",
+      "why": "The true scale, and whether money or customer data was taken, is still unknown.",
+      "watchLabel": "Watch",
+      "watch": "Inspection findings and when normal interbank and mobile transfers resume.",
+      "source": "The Business Standard, 22 Dec 2026, 6:15 pm; bdnews24, 22 December 2026",
+      "links": [
+        "https://www.tbsnews.net/economy/banking/bb-shares-names-14-entities-including-banks-and-nagad-hit-cyberattacks-1640201",
+        "https://bdnews24.com/business/q4kcylam7w"
+      ]
+    },
+    {
+      "n": 3,
+      "headline": "ECNEC approves Tk 14,032 crore projects",
+      "priority": "MEDIUM",
+      "topic": "Development spending",
+      "what": "ECNEC on Tuesday approved nine new and five revised projects worth Tk 14,032 crore, chaired by PM Tarique Rahman. Local-government schemes took about 68 percent, including Tk 3,748 crore for Khulna division roads. Also approved: Tk 379 crore to drill three gas wells and Tk 1,552 crore for BUET laboratory upgrades.",
+      "why": "Approvals are large while development spending pace has been slow this year.",
+      "watchLabel": "Watch",
+      "watch": "Whether projects start on time and the revised development budget size.",
+      "source": "New Age, 22 December 2026, 11:29 pm",
+      "links": [
+        "https://www.newagebd.net/post/country/328126/local-infrastructure-dominates-tk-14032cr-ecnec-approvals"
+      ]
+    },
+    {
+      "n": 4,
+      "headline": "Trade gap widens, reserves under pressure",
+      "priority": "MEDIUM",
+      "topic": "Economy",
+      "what": "July-October imports were $25.77 billion against exports of $15.47 billion, a $10.30 billion trade deficit, about 36.4 percent higher year on year. BPM6 reserves fell from $32.91 billion at end-June to $29.23 billion on 14 December. Bangladesh Bank had sold about $1.30 billion to banks this fiscal year to 15 December.",
+      "why": "Import and debt payments are eating the reserve cushion faster than exports and remittances rebuild it.",
+      "watchLabel": "Watch",
+      "watch": "Dollar rate, import costs, especially fuel, and further central-bank sales.",
+      "source": "Barlekha Today, 22 December 2026",
+      "links": [
+        "https://barlekhatoday.com/en/news/bn-20261222-25354"
+      ]
+    },
+    {
+      "n": 5,
+      "headline": "December remittances down sharply",
+      "priority": "MEDIUM",
+      "topic": "Remittances / diaspora",
+      "what": "Remittances in 1-19 December were $1.60 billion, down about 24.8 percent from $2.129 billion a year earlier. The fiscal-year total to 19 December was $16.012 billion, still up 5.6 percent. Bankers link the drop to a Tk 5-6 gap between bank and open-market dollar rates, pushing flows informal.",
+      "why": "Remittances are a key support for reserves; a sustained slide would hurt.",
+      "watchLabel": "Watch",
+      "watch": "The full December total in early January.",
+      "source": "BD Financial Review, 22 December 2026, citing Bangladesh Bank data",
+      "links": [
+        "https://bdfinancialreview.com/articles/bangladeshs-december-remittances-slide-deepens-to-248-percent-as-the-kerb-market"
+      ]
+    },
+    {
+      "n": 6,
+      "headline": "Measles toll 1,484; dengue toll 564",
+      "priority": "HIGH",
+      "topic": "Public health",
+      "what": "Four more measles-symptom deaths in 24 hours to 8 am Tuesday took the toll since 15 March to 1,484 (107 confirmed, 1,377 suspected), DGHS said. There were 930 new suspected and 18 confirmed cases. Dengue killed two more; 269 were hospitalised, admissions down from 398. Dengue toll this year is 564. Children's hospitals also report rising pneumonia and cold-related illness.",
+      "why": "Both outbreaks continue into winter, straining children's wards in Dhaka and districts.",
+      "watchLabel": "Watch",
+      "watch": "Daily DGHS figures and the planned Vitamin A campaign on 29 December.",
+      "source": "Dhaka Tribune, 22 December 2026; The Business Standard, 22 December 2026",
+      "links": [
+        "https://www.dhakatribune.com/bangladesh/health/428267/measles-four-more-children-die-toll-reaches",
+        "https://www.dhakatribune.com/bangladesh/health/428259/dengue-2-more-die-269-hospitalized-in-24-hours"
+      ]
+    },
+    {
+      "n": 7,
+      "headline": "KNF hostages: still no breakthrough",
+      "priority": "MEDIUM",
+      "topic": "Chittagong Hill Tracts",
+      "what": "Eighteen days after the 3 December abduction, there is still no tangible progress on freeing the BGB member and two drivers, an updated report said Tuesday. KNF still demands release of all 76 alleged linked prisoners. Travel to Ruma, Rowangchhari and Thanchi remains barred for tourists.",
+      "why": "The standoff keeps the Hill Tracts tense and disrupts local polls.",
+      "watchLabel": "Watch",
+      "watch": "Mediator or ICRC movement, and any proof-of-life update for families.",
+      "source": "TOB News, updated 22 Dec 2026, 6:56 pm",
+      "links": [
+        "https://tob.news/18-days-in-knf-captivity-no-end-in-sight-to-tri-border-hostage-crisis/"
+      ]
+    },
+    {
+      "n": 8,
+      "headline": "Dhaka mist, poor air, morning showers",
+      "priority": "LOW",
+      "topic": "Weather",
+      "what": "Dhaka early Wednesday was misty at 16C with very unhealthy air (AQI 213). Morning light rain/showers are forecast, then cloudy, high about 25C, low 15C.",
+      "why": "Poor air plus winter illness raises risk for children and older people.",
+      "watchLabel": "Watch",
+      "watch": "Fog on roads and air quality through the week.",
+      "source": "Weather.com Dhaka forecast, 23 December 2026",
+      "links": [
+        "https://weather.com/bd/dhaka/city/dhaka/hourbyhour"
+      ]
+    }
+  ],
+  "bottomLine": [
+    "The next three days centre on Hasina's 25-27 December window and heavy security.",
+    "Bank cyberattack damage is still unmeasured; inspections, not headlines, will settle it.",
+    "Health and external finances both need watching: measles/dengue tolls rising, remittances and reserves slipping."
+  ],
+  "fullText": "============================================================\n[M] NEWS UPDATE\nBangladesh\n============================================================\n\nDhaka: Wednesday, 23 December 2026, 8:00 am\nTexas: Tuesday, 22 December 2026, 8:00 pm\n\n------------------------------------------------------------\nTL;DR\n------------------------------------------------------------\n1. Sheikh Hasina narrowed her stated return window\n   to 25-27 December; security stays heavy.\n2. Bangladesh Bank named 14 entities for cyberattack\n   inspection, then clarified naming does not prove\n   each was hit.\n3. Measles deaths reached 1,484 and dengue deaths\n   564, with children's hospitals under pressure.\n\n------------------------------------------------------------\nCONTENTS\n------------------------------------------------------------\nA. Bangladesh\n   1. Hasina names 25-27 December return window\n   2. Bank cyberattacks: 14 entities inspected\n   3. ECNEC approves Tk 14,032 crore projects\n   4. Trade gap widens, reserves under pressure\n   5. December remittances down sharply\n   6. Measles toll 1,484; dengue toll 564\n   7. KNF hostages: still no breakthrough\n   8. Dhaka mist, poor air, morning showers\n\n============================================================\nA. BANGLADESH\n============================================================\n\n[1] Hasina names 25-27 December return window\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Politics / security\n\nWhat happened:\n  Sheikh Hasina said she will return \"any day\n  from December 25 to December 27, 2026\",\n  in a message to a US Awami League rally\n  shared by the party on X on Tuesday.\n  She had earlier missed a 16 December date,\n  then said by 31 December.\n  135 BGB platoons remain deployed across\n  11 districts, with three on standby.\n  Police put Saturday's Gopalganj/Madaripur\n  toll at nine dead, 100+ injured; Hasina\n  alleges at least 12 dead, nearly 200 hurt.\n\nWhy it matters:\n  A three-day window concentrates the\n  standoff. The government says a returned\n  Hasina, sentenced to death in absentia,\n  would need a presidential pardon.\n\nWatch:\n  Any movement from India, border-area\n  programmes, and whether the five-day\n  lockdown to 24 December stays peaceful.\n\nSource:\n  The Hindu, 22 December 2026\n\nLink:\n  https://www.thehindu.com/news/international/former-bangladesh-sheikh-hasina-return-updates/article71843878.ece\n\n[2] Bank cyberattacks: 14 entities inspected\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Banking / cybersecurity\n\nWhat happened:\n  Bangladesh Bank named 12 banks, Meridian\n  Finance and Nagad on Tuesday and sent\n  inspection teams to the 12 banks.\n  Late at night it clarified that being on\n  the inspection list does not necessarily\n  mean an institution was hit; teams will\n  check whether attacks occurred and losses.\n  Reported losses differ: about Tk 3 crore\n  from 3,600 Krishi Bank accounts on\n  16-17 December per The Daily Star, while\n  a minister cited Tk 48 lakh from three\n  banks. Digital services remain restricted\n  at some banks, hitting online sellers.\n\nWhy it matters:\n  The true scale, and whether money or\n  customer data was taken, is still unknown.\n\nWatch:\n  Inspection findings and when normal\n  interbank and mobile transfers resume.\n\nSource:\n  The Business Standard, 22 Dec 2026, 6:15 pm;\n  bdnews24, 22 December 2026\n\nLink:\n  https://www.tbsnews.net/economy/banking/bb-shares-names-14-entities-including-banks-and-nagad-hit-cyberattacks-1640201\n\nLink:\n  https://bdnews24.com/business/q4kcylam7w\n\n[3] ECNEC approves Tk 14,032 crore projects\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Development spending\n\nWhat happened:\n  ECNEC on Tuesday approved nine new and\n  five revised projects worth Tk 14,032\n  crore, chaired by PM Tarique Rahman.\n  Local-government schemes took about\n  68 percent, including Tk 3,748 crore\n  for Khulna division roads.\n  Also approved: Tk 379 crore to drill\n  three gas wells and Tk 1,552 crore for\n  BUET laboratory upgrades.\n\nWhy it matters:\n  Approvals are large while development\n  spending pace has been slow this year.\n\nWatch:\n  Whether projects start on time and\n  the revised development budget size.\n\nSource:\n  New Age, 22 December 2026, 11:29 pm\n\nLink:\n  https://www.newagebd.net/post/country/328126/local-infrastructure-dominates-tk-14032cr-ecnec-approvals\n\n[4] Trade gap widens, reserves under pressure\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Economy\n\nWhat happened:\n  July-October imports were $25.77 billion\n  against exports of $15.47 billion, a\n  $10.30 billion trade deficit, about\n  36.4 percent higher year on year.\n  BPM6 reserves fell from $32.91 billion\n  at end-June to $29.23 billion on\n  14 December. Bangladesh Bank had sold\n  about $1.30 billion to banks this fiscal\n  year to 15 December.\n\nWhy it matters:\n  Import and debt payments are eating\n  the reserve cushion faster than exports\n  and remittances rebuild it.\n\nWatch:\n  Dollar rate, import costs, especially\n  fuel, and further central-bank sales.\n\nSource:\n  Barlekha Today, 22 December 2026\n\nLink:\n  https://barlekhatoday.com/en/news/bn-20261222-25354\n\n[5] December remittances down sharply\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Remittances / diaspora\n\nWhat happened:\n  Remittances in 1-19 December were\n  $1.60 billion, down about 24.8 percent\n  from $2.129 billion a year earlier.\n  The fiscal-year total to 19 December\n  was $16.012 billion, still up 5.6 percent.\n  Bankers link the drop to a Tk 5-6 gap\n  between bank and open-market dollar\n  rates, pushing flows informal.\n\nWhy it matters:\n  Remittances are a key support for\n  reserves; a sustained slide would hurt.\n\nWatch:\n  The full December total in early January.\n\nSource:\n  BD Financial Review, 22 December 2026,\n  citing Bangladesh Bank data\n\nLink:\n  https://bdfinancialreview.com/articles/bangladeshs-december-remittances-slide-deepens-to-248-percent-as-the-kerb-market\n\n[6] Measles toll 1,484; dengue toll 564\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Public health\n\nWhat happened:\n  Four more measles-symptom deaths in\n  24 hours to 8 am Tuesday took the toll\n  since 15 March to 1,484 (107 confirmed,\n  1,377 suspected), DGHS said. There were\n  930 new suspected and 18 confirmed cases.\n  Dengue killed two more; 269 were\n  hospitalised, admissions down from 398.\n  Dengue toll this year is 564.\n  Children's hospitals also report rising\n  pneumonia and cold-related illness.\n\nWhy it matters:\n  Both outbreaks continue into winter,\n  straining children's wards in Dhaka\n  and districts.\n\nWatch:\n  Daily DGHS figures and the planned\n  Vitamin A campaign on 29 December.\n\nSource:\n  Dhaka Tribune, 22 December 2026;\n  The Business Standard, 22 December 2026\n\nLink:\n  https://www.dhakatribune.com/bangladesh/health/428267/measles-four-more-children-die-toll-reaches\n\nLink:\n  https://www.dhakatribune.com/bangladesh/health/428259/dengue-2-more-die-269-hospitalized-in-24-hours\n\n[7] KNF hostages: still no breakthrough\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Chittagong Hill Tracts\n\nWhat happened:\n  Eighteen days after the 3 December\n  abduction, there is still no tangible\n  progress on freeing the BGB member and\n  two drivers, an updated report said\n  Tuesday. KNF still demands release of\n  all 76 alleged linked prisoners.\n  Travel to Ruma, Rowangchhari and Thanchi\n  remains barred for tourists.\n\nWhy it matters:\n  The standoff keeps the Hill Tracts\n  tense and disrupts local polls.\n\nWatch:\n  Mediator or ICRC movement, and any\n  proof-of-life update for families.\n\nSource:\n  TOB News, updated 22 Dec 2026, 6:56 pm\n\nLink:\n  https://tob.news/18-days-in-knf-captivity-no-end-in-sight-to-tri-border-hostage-crisis/\n\n[8] Dhaka mist, poor air, morning showers\n------------------------------------------------------------\nPriority:       LOW\nTopic:          Weather\n\nWhat happened:\n  Dhaka early Wednesday was misty at\n  16C with very unhealthy air (AQI 213).\n  Morning light rain/showers are forecast,\n  then cloudy, high about 25C, low 15C.\n\nWhy it matters:\n  Poor air plus winter illness raises\n  risk for children and older people.\n\nWatch:\n  Fog on roads and air quality through\n  the week.\n\nSource:\n  Weather.com Dhaka forecast,\n  23 December 2026\n\nLink:\n  https://weather.com/bd/dhaka/city/dhaka/hourbyhour\n\n============================================================\nBOTTOM LINE\n------------------------------------------------------------\n- The next three days centre on Hasina's\n  25-27 December window and heavy security.\n- Bank cyberattack damage is still unmeasured;\n  inspections, not headlines, will settle it.\n- Health and external finances both need\n  watching: measles/dengue tolls rising,\n  remittances and reserves slipping.\n\n------------------------------------------------------------"
+}

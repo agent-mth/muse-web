@@ -1,0 +1,129 @@
+{
+  "section": "cyber",
+  "sectionLabel": "Cyber security",
+  "date": "2026-12-12",
+  "publishedLabel": "Sunday 13 December 2026",
+  "kind": "full",
+  "tldr": [
+    "NemesIIS attacks have turned to ransomware. At least 3,395 IIS servers are compromised.",
+    "Fortinet fixed more critical no-login flaws in FortiWeb, FortiAuthenticator, FortiManager.",
+    "Ledger users with old Taproot signing should update, then move funds to a new account.",
+    "HashiCorp confirmed HCP Terraform customers were affected; the service stays suspended."
+  ],
+  "contents": [
+    "NemesIIS ransomware on unpatchable servers",
+    "Fortinet critical FortiWeb/Authenticator flaws",
+    "Ledger signing flaw risks private keys",
+    "HashiCorp HCP Terraform customers affected",
+    "EVE Online breach links players to identities",
+    "Wizz Air emails and password hashes reported",
+    "Maryland emergency over AI-assisted attacks"
+  ],
+  "items": [
+    {
+      "n": 1,
+      "headline": "NemesIIS ransomware on unpatchable servers",
+      "priority": "HIGH",
+      "topic": "Exploited CVE / ransomware",
+      "what": "Huntress counts at least 3,395 compromised IIS servers. In a small number of cases, attackers encrypted files with a .sorry extension soon after exploiting NemesIIS (CVE-2026-142748). Those servers ran Windows Server 2012 R2, now unpatched.",
+      "why": "Patching alone may not clean a server. Microsoft also saw ARTEX AI agents hunting machine keys, database passwords and tokens after entry, so stolen keys can persist.",
+      "watchLabel": "Action",
+      "watch": "Patch and reboot IIS/ASP.NET, isolate any Server 2012 R2, hunt for compromise, and rotate machine keys where exposure is likely.",
+      "source": "Kyberkit roundup / Huntress, 12 Dec 2026",
+      "links": [
+        "https://kyberkit.com/en/articles/security-daily-roundup-12-december-2026"
+      ]
+    },
+    {
+      "n": 2,
+      "headline": "Fortinet critical FortiWeb/Authenticator flaws",
+      "priority": "HIGH",
+      "topic": "Vendor patches",
+      "what": "Fortinet fixed CVE-2026-142383 in FortiWeb (CVSS 9.8), a GUI path traversal allowing unauthenticated admin requests, and CVE-2026-149138 in FortiAuthenticator (CVSS 9.1), weak password recovery that can expose user accounts. A second critical FortiManager flaw, CVE-2026-149137 (9.8), was also fixed. No exploitation reported yet.",
+      "why": "These are internet-facing security products. No workaround was offered for the first two.",
+      "watchLabel": "Action",
+      "watch": "Upgrade FortiWeb and FortiAuthenticator to fixed releases, patch FortiManager/Analyzer, and keep management interfaces off the internet.",
+      "source": "Kyberkit, 12 Dec 2026; Fortinet advisories dated 9 Dec 2026",
+      "links": [
+        "https://kyberkit.com/en/articles/fortiweb-fortiauthenticator-critical-flaws-cve-2026-142383"
+      ]
+    },
+    {
+      "n": 3,
+      "headline": "Ledger signing flaw risks private keys",
+      "priority": "HIGH",
+      "topic": "Crypto wallet security",
+      "what": "A randomness flaw in Ledger's SDK can let an attacker derive a private key after enough signatures. It affects Taproot accounts that sent bitcoin with a Bitcoin app older than 2.6.0, plus seven other device apps. Ledger found about 1 BTC in transactions consistent with possible exploitation.",
+      "why": "Updating alone does not protect keys already exposed by past public signatures. Recovery phrases are reported unaffected.",
+      "watchLabel": "Action",
+      "watch": "Affected users: update first, then move funds to a new recovery phrase or different account, not just the next Taproot address.",
+      "source": "The Hacker News, 12 Dec 2026",
+      "links": [
+        "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html"
+      ]
+    },
+    {
+      "n": 4,
+      "headline": "HashiCorp HCP Terraform customers affected",
+      "priority": "HIGH",
+      "topic": "Supply chain / cloud breach",
+      "what": "HashiCorp's 11 Dec update to HCSEC-2026-64 says a small subset of HCP Terraform customers was impacted and notified directly. The hosted service remains suspended with no return date. Self-managed products and published releases were reported unaffected.",
+      "why": "HCP Terraform can hold state files, variables, provider credentials and tokens, so affected workspaces may need urgent secret rotation.",
+      "watchLabel": "Action",
+      "watch": "HCP users should check for direct notice, inventory workspace secrets, and be ready to rotate credentials and review cloud logs.",
+      "source": "HashiCorp bulletin update, 11 Dec 2026, 18:25 UTC, reported 12 Dec 2026",
+      "links": [
+        "https://dev.to/hackerme/hcp-terraform-breach-hit-customers-7-checks-to-run-now-1mgo"
+      ]
+    },
+    {
+      "n": 5,
+      "headline": "EVE Online breach links players to identities",
+      "priority": "MEDIUM",
+      "topic": "Data breach",
+      "what": "Fenris Creations says an attacker scraped email addresses, usernames and character names on 5 Dec, plus real names and dates of birth for older accounts. Passwords and payment data were not involved.",
+      "why": "Linking in-game characters to real identities raises phishing, harassment and doxxing risk.",
+      "watchLabel": "Action",
+      "watch": "Watch: players should expect targeted phishing and enable two-factor authentication.",
+      "source": "Kyberkit roundup, 12 Dec 2026; EVE Online update, 11 Dec 2026",
+      "links": [
+        "https://kyberkit.com/en/articles/security-daily-roundup-12-december-2026"
+      ]
+    },
+    {
+      "n": 6,
+      "headline": "Wizz Air emails and password hashes reported",
+      "priority": "MEDIUM",
+      "topic": "Data breach",
+      "what": "According to dpa reporting, an unauthorised party obtained email addresses and password hashes for wizzair.com accounts on 10 Dec. The airline is telling customers to change their passwords.",
+      "why": "Password hashes can be cracked offline, and reused passwords put other accounts at risk.",
+      "watchLabel": "Action",
+      "watch": "Wizz Air customers should change the password and any reused password elsewhere, and use two-factor authentication where available.",
+      "source": "Kyberkit roundup citing dpa, 12 Dec 2026",
+      "links": [
+        "https://kyberkit.com/en/articles/security-daily-roundup-12-december-2026"
+      ]
+    },
+    {
+      "n": 7,
+      "headline": "Maryland emergency over AI-assisted attacks",
+      "priority": "MEDIUM",
+      "topic": "AI attacks / public sector",
+      "what": "Maryland declared a state of emergency. The state says attackers are using AI tools in a coordinated pattern across several states; its BEACON unemployment system is down and the National Guard is involved.",
+      "why": "This follows reports of AI attacks on unemployment systems in at least 17 states, showing AI speeding up public-sector attacks.",
+      "watchLabel": "Action",
+      "watch": "Watch: expect more state system outages and fraud controls; verify benefit messages only through official state channels.",
+      "source": "Kyberkit roundup, 12 Dec 2026; Maryland governor statement, 11 Dec 2026",
+      "links": [
+        "https://kyberkit.com/en/articles/security-daily-roundup-12-december-2026"
+      ]
+    }
+  ],
+  "bottomLine": [
+    "============================================================",
+    "Edge and web servers remain the urgent patch queue: IIS/NemesIIS and Fortinet first.",
+    "Secrets are the second queue: Ledger keys, HCP Terraform credentials, reused passwords.",
+    "Watch for Vite exploitation before the 14 Dec CISA deadline and HCP restoration news."
+  ],
+  "fullText": "============================================================\n[M] NEWS UPDATE\nCyber security\n============================================================\n\nDhaka: Sunday 13 December 2026, 8:00 AM\nTexas: Saturday 12 December 2026, 8:00 PM CST\n\n------------------------------------------------------------\nTL;DR\n------------------------------------------------------------\n1. NemesIIS attacks have turned to ransomware.\n   At least 3,395 IIS servers are compromised.\n2. Fortinet fixed more critical no-login flaws\n   in FortiWeb, FortiAuthenticator, FortiManager.\n3. Ledger users with old Taproot signing should\n   update, then move funds to a new account.\n4. HashiCorp confirmed HCP Terraform customers\n   were affected; the service stays suspended.\n\n------------------------------------------------------------\nCONTENTS\n------------------------------------------------------------\nA. Cyber security\n   1. NemesIIS ransomware on unpatchable servers\n   2. Fortinet critical FortiWeb/Authenticator flaws\n   3. Ledger signing flaw risks private keys\n   4. HashiCorp HCP Terraform customers affected\n   5. EVE Online breach links players to identities\n   6. Wizz Air emails and password hashes reported\n   7. Maryland emergency over AI-assisted attacks\n\n============================================================\nA. CYBER SECURITY\n============================================================\n\n[1] NemesIIS ransomware on unpatchable servers\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Exploited CVE / ransomware\n\nWhat happened:\n  Huntress counts at least 3,395 compromised\n  IIS servers. In a small number of cases,\n  attackers encrypted files with a .sorry\n  extension soon after exploiting NemesIIS\n  (CVE-2026-142748). Those servers ran\n  Windows Server 2012 R2, now unpatched.\n\nWhy it matters:\n  Patching alone may not clean a server.\n  Microsoft also saw ARTEX AI agents hunting\n  machine keys, database passwords and tokens\n  after entry, so stolen keys can persist.\n\nAction:\n  Patch and reboot IIS/ASP.NET, isolate any\n  Server 2012 R2, hunt for compromise, and\n  rotate machine keys where exposure is likely.\n\nSource:\n  Kyberkit roundup / Huntress, 12 Dec 2026\n\nLink:\n  https://kyberkit.com/en/articles/security-daily-roundup-12-december-2026\n\n[2] Fortinet critical FortiWeb/Authenticator flaws\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Vendor patches\n\nWhat happened:\n  Fortinet fixed CVE-2026-142383 in FortiWeb\n  (CVSS 9.8), a GUI path traversal allowing\n  unauthenticated admin requests, and\n  CVE-2026-149138 in FortiAuthenticator\n  (CVSS 9.1), weak password recovery that can\n  expose user accounts. A second critical\n  FortiManager flaw, CVE-2026-149137 (9.8),\n  was also fixed. No exploitation reported yet.\n\nWhy it matters:\n  These are internet-facing security products.\n  No workaround was offered for the first two.\n\nAction:\n  Upgrade FortiWeb and FortiAuthenticator to\n  fixed releases, patch FortiManager/Analyzer,\n  and keep management interfaces off the internet.\n\nSource:\n  Kyberkit, 12 Dec 2026; Fortinet advisories\n  dated 9 Dec 2026\n\nLink:\n  https://kyberkit.com/en/articles/fortiweb-fortiauthenticator-critical-flaws-cve-2026-142383\n\n[3] Ledger signing flaw risks private keys\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Crypto wallet security\n\nWhat happened:\n  A randomness flaw in Ledger's SDK can let an\n  attacker derive a private key after enough\n  signatures. It affects Taproot accounts that\n  sent bitcoin with a Bitcoin app older than\n  2.6.0, plus seven other device apps. Ledger\n  found about 1 BTC in transactions consistent\n  with possible exploitation.\n\nWhy it matters:\n  Updating alone does not protect keys already\n  exposed by past public signatures. Recovery\n  phrases are reported unaffected.\n\nAction:\n  Affected users: update first, then move funds\n  to a new recovery phrase or different account,\n  not just the next Taproot address.\n\nSource:\n  The Hacker News, 12 Dec 2026\n\nLink:\n  https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html\n\n[4] HashiCorp HCP Terraform customers affected\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Supply chain / cloud breach\n\nWhat happened:\n  HashiCorp's 11 Dec update to HCSEC-2026-64\n  says a small subset of HCP Terraform\n  customers was impacted and notified directly.\n  The hosted service remains suspended with no\n  return date. Self-managed products and\n  published releases were reported unaffected.\n\nWhy it matters:\n  HCP Terraform can hold state files, variables,\n  provider credentials and tokens, so affected\n  workspaces may need urgent secret rotation.\n\nAction:\n  HCP users should check for direct notice,\n  inventory workspace secrets, and be ready\n  to rotate credentials and review cloud logs.\n\nSource:\n  HashiCorp bulletin update, 11 Dec 2026,\n  18:25 UTC, reported 12 Dec 2026\n\nLink:\n  https://dev.to/hackerme/hcp-terraform-breach-hit-customers-7-checks-to-run-now-1mgo\n\n[5] EVE Online breach links players to identities\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Data breach\n\nWhat happened:\n  Fenris Creations says an attacker scraped\n  email addresses, usernames and character\n  names on 5 Dec, plus real names and dates\n  of birth for older accounts. Passwords and\n  payment data were not involved.\n\nWhy it matters:\n  Linking in-game characters to real identities\n  raises phishing, harassment and doxxing risk.\n\nAction:\n  Watch: players should expect targeted phishing\n  and enable two-factor authentication.\n\nSource:\n  Kyberkit roundup, 12 Dec 2026; EVE Online\n  update, 11 Dec 2026\n\nLink:\n  https://kyberkit.com/en/articles/security-daily-roundup-12-december-2026\n\n[6] Wizz Air emails and password hashes reported\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Data breach\n\nWhat happened:\n  According to dpa reporting, an unauthorised\n  party obtained email addresses and password\n  hashes for wizzair.com accounts on 10 Dec.\n  The airline is telling customers to change\n  their passwords.\n\nWhy it matters:\n  Password hashes can be cracked offline, and\n  reused passwords put other accounts at risk.\n\nAction:\n  Wizz Air customers should change the password\n  and any reused password elsewhere, and use\n  two-factor authentication where available.\n\nSource:\n  Kyberkit roundup citing dpa, 12 Dec 2026\n\nLink:\n  https://kyberkit.com/en/articles/security-daily-roundup-12-december-2026\n\n[7] Maryland emergency over AI-assisted attacks\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          AI attacks / public sector\n\nWhat happened:\n  Maryland declared a state of emergency.\n  The state says attackers are using AI tools\n  in a coordinated pattern across several\n  states; its BEACON unemployment system is\n  down and the National Guard is involved.\n\nWhy it matters:\n  This follows reports of AI attacks on\n  unemployment systems in at least 17 states,\n  showing AI speeding up public-sector attacks.\n\nAction:\n  Watch: expect more state system outages and\n  fraud controls; verify benefit messages only\n  through official state channels.\n\nSource:\n  Kyberkit roundup, 12 Dec 2026; Maryland\n  governor statement, 11 Dec 2026\n\nLink:\n  https://kyberkit.com/en/articles/security-daily-roundup-12-december-2026\n\n============================================================\nBOTTOM LINE\n============================================================\n- Edge and web servers remain the urgent patch\n  queue: IIS/NemesIIS and Fortinet first.\n- Secrets are the second queue: Ledger keys,\n  HCP Terraform credentials, reused passwords.\n- Watch for Vite exploitation before the\n  14 Dec CISA deadline and HCP restoration news.\n\n------------------------------------------------------------"
+}

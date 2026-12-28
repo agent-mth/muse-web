@@ -1,0 +1,164 @@
+{
+  "section": "bangladesh",
+  "sectionLabel": "Bangladesh",
+  "date": "2026-12-25",
+  "publishedLabel": "Saturday, 26 December 2026",
+  "kind": "full",
+  "tldr": [
+    "Awami League now says Hasina will return on Monday, 28 December, through Benapole. Her spokesperson still says 25-27 December.",
+    "Police seized 12 IEDs in Keraniganj; a felled tree stopped the Haor Express in Sreepur.",
+    "Draft constitution proposes a 10-year cap on any person's time as prime minister.",
+    "Measles toll reached 1,495; cold wave and fog continue, Tetulia fell to 6.8C."
+  ],
+  "contents": [
+    "Hasina return date moved to 28 December",
+    "IEDs seized; tree placed on rail line",
+    "Clashes injure police in Habiganj, Barguna",
+    "Draft constitution: 10-year PM cap",
+    "Bank cyberattack recovery update",
+    "KNF hostages held 22 days, no progress",
+    "Christmas celebrated under tight security",
+    "Measles toll 1,495; dengue admissions fall",
+    "Cold wave, fog and unhealthy Dhaka air"
+  ],
+  "items": [
+    {
+      "n": 1,
+      "headline": "Hasina return date moved to 28 December",
+      "priority": "HIGH",
+      "topic": "Politics / security",
+      "what": "The Awami League said on Friday that Sheikh Hasina will return on the morning of Monday, 28 December, through Benapole land port, and called supporters to gather in Sharsha, Jashore. Her spokesperson Syed Mozammel Ali separately told PTI the 25-27 December plan still stands. No return happened on Friday. Home Minister Salahuddin Ahmed warned any attempt at anarchy would meet a \"firm hand\". About 10,000 personnel, including 135 BGB platoons, are deployed in Dhaka, at border crossings and in 11 southern districts.",
+      "why": "The two dates conflict, and how she would travel without valid travel documents is still unresolved. Dhaka wants extradition as a convict; India says voluntary return and extradition are separate matters.",
+      "watchLabel": "Watch",
+      "watch": "Any Indian or Bangladeshi statement on travel documents, and gatherings near Benapole and Sharsha before Monday.",
+      "source": "Reuters via ThePrint, 25 December 2026; The Hindu / PTI, 25 December 2026",
+      "links": [
+        "https://theprint.in/world/ousted-bangladeshi-pm-hasina-plans-to-return-on-december-28-despite-risks/3136567/",
+        "https://www.thehindu.com/news/international/bangladesh-on-high-alert-as-hasinas-return-deadline-nears/article71856186.ece"
+      ]
+    },
+    {
+      "n": 2,
+      "headline": "IEDs seized; tree placed on rail line",
+      "priority": "HIGH",
+      "topic": "Public safety",
+      "what": "Dhaka police said they recovered 12 IEDs, 14 crude bombs and 8kg of explosives from a Keraniganj flat at about 2:30 am Friday, after eight Awami League and Chhatra League activists were arrested in Hazaribagh on Thursday over an alleged sabotage plot. The devices were neutralised. This is a police allegation; no target was named. At about 1:30 am Friday, a felled tree was found across the Dhaka-Mymensingh line at Izzatpur, Sreepur, stopping the Haor Express with hundreds aboard. No casualties or major damage were reported and services resumed.",
+      "why": "It follows Thursday's Natore derailment after track was removed. No suspect or link between the incidents has been announced.",
+      "watchLabel": "Watch",
+      "watch": "Arrests or charges in either case, and rail security over the weekend.",
+      "source": "Dhaka Tribune, 25 December 2026, 3:43 pm; The Business Standard, 25 December 2026",
+      "links": [
+        "https://www.dhakatribune.com/bangladesh/crime/428547/ieds-crude-bombs-and-explosives-recovered-during",
+        "https://www.tbsnews.net/bangladesh/crime/train-narrowly-escapes-major-accident-gazipur-after-tree-placed-tracks-suspected"
+      ]
+    },
+    {
+      "n": 3,
+      "headline": "Clashes injure police in Habiganj, Barguna",
+      "priority": "MEDIUM",
+      "topic": "Public safety / politics",
+      "what": "Five police, including an officer-in-charge who needed five head stitches, were injured early Friday in Shayestaganj, Habiganj, when a crowd allegedly tried to free a detained Awami League leader. Police say the group was preparing to travel; reports differ on the destination. On Thursday in Barguna, at least 35 people, including the district police chief and 15 other police, were injured in clashes; motorcycles were torched and the BNP office vandalised, local media reported.",
+      "why": "Unrest continued even as the five-day Awami League shutdown ended on Thursday.",
+      "watchLabel": "Watch",
+      "watch": "Whether gatherings grow ahead of the announced 28 December return.",
+      "source": "The Daily Star, 25 December 2026; IANS via MENAFN, 24 December 2026",
+      "links": [
+        "https://www.thedailystar.net/news/politics/news/awami-league-activists-clash-police-over-leaders-detention-habiganj-5-cops-injured-4369426",
+        "https://menafn.com/1112161777/Violence-Rocks-Bangladesh-35-Injured-In-Barguna-Clashes-Road-Blockades-Paralyse-Gopalganj"
+      ]
+    },
+    {
+      "n": 4,
+      "headline": "Draft constitution: 10-year PM cap",
+      "priority": "MEDIUM",
+      "topic": "Government / reform",
+      "what": "A parliamentary special committee draft proposes limiting any person to 10 years in total as prime minister, regardless of terms. It also proposes wider presidential appointment powers for some commissions. Nothing is finalised; one or two more committee meetings are needed, with a bill expected in January and parliament sitting from 4 January.",
+      "why": "The current constitution sets no limit. The proposal comes from the July Charter position agreed by 30 parties.",
+      "watchLabel": "Watch",
+      "watch": "The final draft text and whether a referendum is required for core changes.",
+      "source": "Prothom Alo, 25 December 2026, 4:52 pm",
+      "links": [
+        "https://en.prothomalo.com/amp/story/bangladesh/government/da6lklhijk"
+      ]
+    },
+    {
+      "n": 5,
+      "headline": "Bank cyberattack recovery update",
+      "priority": "MEDIUM",
+      "topic": "Economy / banking",
+      "what": "NRB Bank said it has recovered about Tk19 crore of nearly Tk21 crore stolen, and refunded affected customers; about Tk2 crore remains unrecovered after nearly 400 debit transactions bypassed alerts. Reports say most of Bangladesh Krishi Bank's Tk27 crore loss was withdrawn through mobile-money accounts. Full digital banking still waits for National Cyber Security Agency clearance, as reported yesterday; figures remain preliminary.",
+      "why": "Recovery is uneven across banks, and how customers are protected is still unclear.",
+      "watchLabel": "Watch",
+      "watch": "Bangladesh Bank's investigation findings and when digital services fully resume.",
+      "source": "The Business Standard, updated 25 December 2026, 7:51 pm",
+      "links": [
+        "https://www.tbsnews.net/economy/banking/nrb-bank-recovers-tk19cr-tk21cr-stolen-cyberattack-refunds-customers-1642301"
+      ]
+    },
+    {
+      "n": 6,
+      "headline": "KNF hostages held 22 days, no progress",
+      "priority": "MEDIUM",
+      "topic": "Chittagong Hill Tracts",
+      "what": "Three men held by the Kuki-Chin National Front, including BGB Lance Naik Md Mofazzal Hossain and two drivers, remain captive 22 days after the 3 December attack that killed four security personnel. Officials say operations and talks continue with no positive progress. Police arrested two people on Thursday near Keokradong over the attack.",
+      "why": "Mediators say the KNF has given no timeframe for a decision on release.",
+      "watchLabel": "Watch",
+      "watch": "Any KNF message or rescue development.",
+      "source": "Prothom Alo, 25 December 2026, 1:21 pm",
+      "links": [
+        "https://en.prothomalo.com/amp/story/bangladesh/local-news/rwnjt911fy"
+      ]
+    },
+    {
+      "n": 7,
+      "headline": "Christmas celebrated under tight security",
+      "priority": "LOW",
+      "topic": "Society",
+      "what": "Christians celebrated Christmas on Friday with prayers and festivities. President Mirza Fakhrul Islam Alamgir and Prime Minister Tarique Rahman sent greetings. Security was strengthened at churches and crowded places, and Dhaka restricted fireworks and sky lanterns until 6 am Saturday. A record Tk3 crore government grant supported celebrations.",
+      "why": "No major incident was reported in the coverage checked.",
+      "watchLabel": "Watch",
+      "watch": "Nothing specific.",
+      "source": "The Business Standard, 25 December 2026",
+      "links": [
+        "https://www.tbsnews.net/bangladesh/christmas-being-celebrated-bangladesh-amid-festivity-1642771"
+      ]
+    },
+    {
+      "n": 8,
+      "headline": "Measles toll 1,495; dengue admissions fall",
+      "priority": "MEDIUM",
+      "topic": "Health",
+      "what": "Two more children died with measles-like symptoms in the 24 hours to 8 am Friday, taking the combined confirmed and suspected toll since 15 March to 1,495 (107 confirmed, 1,388 suspected). There were 858 new suspected cases. Dengue admissions fell to 158 with no deaths; the year's dengue toll stays at 565.",
+      "why": "Measles cases remain high after more than nine months of outbreak.",
+      "watchLabel": "Watch",
+      "watch": "Daily DGHS bulletins and vaccination campaign progress.",
+      "source": "DGHS via bdnews24 and The Business Standard, 25 December 2026",
+      "links": [
+        "https://bdnews24.com/health/9tsdzq4hp4",
+        "https://www.tbsnews.net/bangladesh/health/measles-death-toll-reaches-1495-2-more-children-die-24hrs-1642846"
+      ]
+    },
+    {
+      "n": 9,
+      "headline": "Cold wave, fog and unhealthy Dhaka air",
+      "priority": "LOW",
+      "topic": "Weather",
+      "what": "A mild to moderate cold wave is sweeping Rangpur and Rajshahi divisions and several other districts, with moderate to thick fog over river basins. Tetulia fell to 6.8C on Friday. Dhaka was foggy on Saturday morning at about 18C, with air quality index 247, rated very unhealthy.",
+      "why": "Fog may disrupt road, river and air travel, especially overnight and early morning.",
+      "watchLabel": "Watch",
+      "watch": "BMD updates; cold may persist a few days.",
+      "source": "Daily Asian Age / BMD, 25-26 December 2026; Weather.com Dhaka, 26 December 2026",
+      "links": [
+        "https://dailyasianage.com/news/346776/cold-wave-fog-to--dominate-weather",
+        "https://weather.com/bd/dhaka/city/dhaka/hourbyhour"
+      ]
+    }
+  ],
+  "bottomLine": [
+    "============================================================",
+    "Monday, 28 December, is now the date to watch, but the return plan is unconfirmed and the dates from her camp conflict.",
+    "Explosives, rail sabotage and clashes show the security risk is not only at Benapole.",
+    "Reform, banking recovery, hostages and measles all remain unresolved."
+  ],
+  "fullText": "============================================================\n[M] NEWS UPDATE\nBangladesh\n============================================================\n\nDhaka: Saturday, 26 December 2026, 8:00 am\nTexas: Friday, 25 December 2026, 8:00 pm\n\n------------------------------------------------------------\nTL;DR\n------------------------------------------------------------\n1. Awami League now says Hasina will return on\n   Monday, 28 December, through Benapole. Her\n   spokesperson still says 25-27 December.\n2. Police seized 12 IEDs in Keraniganj; a felled\n   tree stopped the Haor Express in Sreepur.\n3. Draft constitution proposes a 10-year cap\n   on any person's time as prime minister.\n4. Measles toll reached 1,495; cold wave and\n   fog continue, Tetulia fell to 6.8C.\n\n------------------------------------------------------------\nCONTENTS\n------------------------------------------------------------\nA. Bangladesh\n   1. Hasina return date moved to 28 December\n   2. IEDs seized; tree placed on rail line\n   3. Clashes injure police in Habiganj, Barguna\n   4. Draft constitution: 10-year PM cap\n   5. Bank cyberattack recovery update\n   6. KNF hostages held 22 days, no progress\n   7. Christmas celebrated under tight security\n   8. Measles toll 1,495; dengue admissions fall\n   9. Cold wave, fog and unhealthy Dhaka air\n\n============================================================\nA. BANGLADESH\n============================================================\n\n[1] Hasina return date moved to 28 December\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Politics / security\n\nWhat happened:\n  The Awami League said on Friday that Sheikh\n  Hasina will return on the morning of Monday,\n  28 December, through Benapole land port, and\n  called supporters to gather in Sharsha,\n  Jashore. Her spokesperson Syed Mozammel Ali\n  separately told PTI the 25-27 December plan\n  still stands. No return happened on Friday.\n  Home Minister Salahuddin Ahmed warned any\n  attempt at anarchy would meet a \"firm hand\".\n  About 10,000 personnel, including 135 BGB\n  platoons, are deployed in Dhaka, at border\n  crossings and in 11 southern districts.\n\nWhy it matters:\n  The two dates conflict, and how she would\n  travel without valid travel documents is\n  still unresolved. Dhaka wants extradition\n  as a convict; India says voluntary return\n  and extradition are separate matters.\n\nWatch:\n  Any Indian or Bangladeshi statement on\n  travel documents, and gatherings near\n  Benapole and Sharsha before Monday.\n\nSource:\n  Reuters via ThePrint, 25 December 2026;\n  The Hindu / PTI, 25 December 2026\n\nLink:\n  https://theprint.in/world/ousted-bangladeshi-pm-hasina-plans-to-return-on-december-28-despite-risks/3136567/\n  https://www.thehindu.com/news/international/bangladesh-on-high-alert-as-hasinas-return-deadline-nears/article71856186.ece\n\n[2] IEDs seized; tree placed on rail line\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Public safety\n\nWhat happened:\n  Dhaka police said they recovered 12 IEDs,\n  14 crude bombs and 8kg of explosives from\n  a Keraniganj flat at about 2:30 am Friday,\n  after eight Awami League and Chhatra League\n  activists were arrested in Hazaribagh on\n  Thursday over an alleged sabotage plot.\n  The devices were neutralised. This is a\n  police allegation; no target was named.\n  At about 1:30 am Friday, a felled tree was\n  found across the Dhaka-Mymensingh line at\n  Izzatpur, Sreepur, stopping the Haor Express\n  with hundreds aboard. No casualties or major\n  damage were reported and services resumed.\n\nWhy it matters:\n  It follows Thursday's Natore derailment\n  after track was removed. No suspect or link\n  between the incidents has been announced.\n\nWatch:\n  Arrests or charges in either case, and\n  rail security over the weekend.\n\nSource:\n  Dhaka Tribune, 25 December 2026, 3:43 pm;\n  The Business Standard, 25 December 2026\n\nLink:\n  https://www.dhakatribune.com/bangladesh/crime/428547/ieds-crude-bombs-and-explosives-recovered-during\n  https://www.tbsnews.net/bangladesh/crime/train-narrowly-escapes-major-accident-gazipur-after-tree-placed-tracks-suspected\n\n[3] Clashes injure police in Habiganj, Barguna\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Public safety / politics\n\nWhat happened:\n  Five police, including an officer-in-charge\n  who needed five head stitches, were injured\n  early Friday in Shayestaganj, Habiganj,\n  when a crowd allegedly tried to free a\n  detained Awami League leader. Police say\n  the group was preparing to travel; reports\n  differ on the destination.\n  On Thursday in Barguna, at least 35 people,\n  including the district police chief and 15\n  other police, were injured in clashes;\n  motorcycles were torched and the BNP office\n  vandalised, local media reported.\n\nWhy it matters:\n  Unrest continued even as the five-day\n  Awami League shutdown ended on Thursday.\n\nWatch:\n  Whether gatherings grow ahead of the\n  announced 28 December return.\n\nSource:\n  The Daily Star, 25 December 2026;\n  IANS via MENAFN, 24 December 2026\n\nLink:\n  https://www.thedailystar.net/news/politics/news/awami-league-activists-clash-police-over-leaders-detention-habiganj-5-cops-injured-4369426\n  https://menafn.com/1112161777/Violence-Rocks-Bangladesh-35-Injured-In-Barguna-Clashes-Road-Blockades-Paralyse-Gopalganj\n\n[4] Draft constitution: 10-year PM cap\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Government / reform\n\nWhat happened:\n  A parliamentary special committee draft\n  proposes limiting any person to 10 years\n  in total as prime minister, regardless of\n  terms. It also proposes wider presidential\n  appointment powers for some commissions.\n  Nothing is finalised; one or two more\n  committee meetings are needed, with a bill\n  expected in January and parliament sitting\n  from 4 January.\n\nWhy it matters:\n  The current constitution sets no limit.\n  The proposal comes from the July Charter\n  position agreed by 30 parties.\n\nWatch:\n  The final draft text and whether a\n  referendum is required for core changes.\n\nSource:\n  Prothom Alo, 25 December 2026, 4:52 pm\n\nLink:\n  https://en.prothomalo.com/amp/story/bangladesh/government/da6lklhijk\n\n[5] Bank cyberattack recovery update\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Economy / banking\n\nWhat happened:\n  NRB Bank said it has recovered about\n  Tk19 crore of nearly Tk21 crore stolen,\n  and refunded affected customers; about\n  Tk2 crore remains unrecovered after nearly\n  400 debit transactions bypassed alerts.\n  Reports say most of Bangladesh Krishi\n  Bank's Tk27 crore loss was withdrawn\n  through mobile-money accounts. Full digital\n  banking still waits for National Cyber\n  Security Agency clearance, as reported\n  yesterday; figures remain preliminary.\n\nWhy it matters:\n  Recovery is uneven across banks, and how\n  customers are protected is still unclear.\n\nWatch:\n  Bangladesh Bank's investigation findings\n  and when digital services fully resume.\n\nSource:\n  The Business Standard, updated\n  25 December 2026, 7:51 pm\n\nLink:\n  https://www.tbsnews.net/economy/banking/nrb-bank-recovers-tk19cr-tk21cr-stolen-cyberattack-refunds-customers-1642301\n\n[6] KNF hostages held 22 days, no progress\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Chittagong Hill Tracts\n\nWhat happened:\n  Three men held by the Kuki-Chin National\n  Front, including BGB Lance Naik Md\n  Mofazzal Hossain and two drivers, remain\n  captive 22 days after the 3 December\n  attack that killed four security personnel.\n  Officials say operations and talks continue\n  with no positive progress. Police arrested\n  two people on Thursday near Keokradong\n  over the attack.\n\nWhy it matters:\n  Mediators say the KNF has given no\n  timeframe for a decision on release.\n\nWatch:\n  Any KNF message or rescue development.\n\nSource:\n  Prothom Alo, 25 December 2026, 1:21 pm\n\nLink:\n  https://en.prothomalo.com/amp/story/bangladesh/local-news/rwnjt911fy\n\n[7] Christmas celebrated under tight security\n------------------------------------------------------------\nPriority:       LOW\nTopic:          Society\n\nWhat happened:\n  Christians celebrated Christmas on Friday\n  with prayers and festivities. President\n  Mirza Fakhrul Islam Alamgir and Prime\n  Minister Tarique Rahman sent greetings.\n  Security was strengthened at churches and\n  crowded places, and Dhaka restricted\n  fireworks and sky lanterns until 6 am\n  Saturday. A record Tk3 crore government\n  grant supported celebrations.\n\nWhy it matters:\n  No major incident was reported in the\n  coverage checked.\n\nWatch:\n  Nothing specific.\n\nSource:\n  The Business Standard, 25 December 2026\n\nLink:\n  https://www.tbsnews.net/bangladesh/christmas-being-celebrated-bangladesh-amid-festivity-1642771\n\n[8] Measles toll 1,495; dengue admissions fall\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Health\n\nWhat happened:\n  Two more children died with measles-like\n  symptoms in the 24 hours to 8 am Friday,\n  taking the combined confirmed and suspected\n  toll since 15 March to 1,495 (107 confirmed,\n  1,388 suspected). There were 858 new\n  suspected cases. Dengue admissions fell to\n  158 with no deaths; the year's dengue toll\n  stays at 565.\n\nWhy it matters:\n  Measles cases remain high after more than\n  nine months of outbreak.\n\nWatch:\n  Daily DGHS bulletins and vaccination\n  campaign progress.\n\nSource:\n  DGHS via bdnews24 and The Business\n  Standard, 25 December 2026\n\nLink:\n  https://bdnews24.com/health/9tsdzq4hp4\n  https://www.tbsnews.net/bangladesh/health/measles-death-toll-reaches-1495-2-more-children-die-24hrs-1642846\n\n[9] Cold wave, fog and unhealthy Dhaka air\n------------------------------------------------------------\nPriority:       LOW\nTopic:          Weather\n\nWhat happened:\n  A mild to moderate cold wave is sweeping\n  Rangpur and Rajshahi divisions and several\n  other districts, with moderate to thick fog\n  over river basins. Tetulia fell to 6.8C on\n  Friday. Dhaka was foggy on Saturday morning\n  at about 18C, with air quality index 247,\n  rated very unhealthy.\n\nWhy it matters:\n  Fog may disrupt road, river and air travel,\n  especially overnight and early morning.\n\nWatch:\n  BMD updates; cold may persist a few days.\n\nSource:\n  Daily Asian Age / BMD, 25-26 December 2026;\n  Weather.com Dhaka, 26 December 2026\n\nLink:\n  https://dailyasianage.com/news/346776/cold-wave-fog-to--dominate-weather\n  https://weather.com/bd/dhaka/city/dhaka/hourbyhour\n\n============================================================\nBOTTOM LINE\n============================================================\n- Monday, 28 December, is now the date to\n  watch, but the return plan is unconfirmed\n  and the dates from her camp conflict.\n- Explosives, rail sabotage and clashes show\n  the security risk is not only at Benapole.\n- Reform, banking recovery, hostages and\n  measles all remain unresolved.\n\n------------------------------------------------------------"
+}

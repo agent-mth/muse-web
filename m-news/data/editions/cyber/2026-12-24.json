@@ -1,0 +1,175 @@
+{
+  "section": "cyber",
+  "sectionLabel": "Cyber security",
+  "date": "2026-12-24",
+  "publishedLabel": "Friday 25 December 2026",
+  "kind": "full",
+  "tldr": [
+    "PaperCut NG/MF servers face AI-assisted zero-day attacks; block internet access until the 28 Dec fix.",
+    "A third Movable Type flaw is now confirmed exploited.",
+    "Microsoft read attackers' own AI agent conversations: one bank-targeting campaign cost about US$30.",
+    "Dospara may have exposed 7.27 million customers; Stanley Black & Decker leak verified by HIBP."
+  ],
+  "contents": [
+    "PaperCut NG/MF AI-assisted zero-day attacks",
+    "Third Movable Type flaw confirmed exploited",
+    "Microsoft: agentic attackers' own conversations",
+    "40+ Hugging Face repos probing AI model loaders",
+    "Unpatched Windows SMB signing flaw",
+    "MongoDB Ops Manager takeover flaw, PoC public",
+    "Dospara breach may affect 7.27 million people",
+    "Stanley Black & Decker leak verified by HIBP",
+    "Malaysia raises cyber threat level to Caution",
+    "Fujifilm cloud breach: tokens and secrets exposed"
+  ],
+  "items": [
+    {
+      "n": 1,
+      "headline": "PaperCut NG/MF AI-assisted zero-day attacks",
+      "priority": "HIGH",
+      "topic": "Actively exploited vulnerabilities",
+      "what": "On 24 Dec PaperCut warned of targeted exploitation of internet-facing NG/MF print servers, using complex AI-generated multi-step attack chains. No CVEs or victim count disclosed yet.",
+      "why": "Fixes arrive only on 28 Dec, 23:00 UTC, in 26.0.8 and 25.0.15. Version 24 and earlier gets no backport. This is the second AI-assisted attack wave on PaperCut in recent months.",
+      "watchLabel": "Action",
+      "watch": "Block all internet access to NG/MF servers now, including via reverse proxies. Hunt for rogue admins, tampered logs and odd outbound traffic. Patch immediately on 28 Dec.",
+      "source": "BleepingComputer, 24 Dec 2026, 08:02 ET",
+      "links": [
+        "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
+      ]
+    },
+    {
+      "n": 2,
+      "headline": "Third Movable Type flaw confirmed exploited",
+      "priority": "HIGH",
+      "topic": "CISA KEV / exploited CVE update",
+      "what": "On 24 Dec Six Apart confirmed attackers also exploit CVE-2026-139968 (CVSS 9.3), unauthenticated Perl code injection. It is not in CISA KEV yet. The two KEV flaws from yesterday remain due 26 Dec for US federal agencies.",
+      "why": "Three exploited flaws in one CMS, all fixed by the same December updates. Unpatched sites are being actively attacked over the holidays.",
+      "watchLabel": "Action",
+      "watch": "Update Movable Type to 9.3.3, 9.0.13 or 8.8.9 (Premium 2.21). Remove mt-wizard.cgi if unused and restrict mt-data-api.cgi to trusted IPs.",
+      "source": "SecurityWeek via cyber.1881.is, 24 Dec 2026",
+      "links": [
+        "https://cyber.1881.is/article/133670"
+      ]
+    },
+    {
+      "n": 3,
+      "headline": "Microsoft: agentic attackers' own conversations",
+      "priority": "HIGH",
+      "topic": "AI/agent security research",
+      "what": "Microsoft examined hundreds of exposed attacker servers running agentic offensive frameworks (CyberStrikeAI, ARTEX, DeepSeek Harness) and read operator-to-agent conversations. One campaign: 17,000+ model calls in under five days against 25 financial hostnames, about 1.6 billion tokens, estimated cost about US$30. One ARTEX summary logged about 19.25 million records exported in nine minutes.",
+      "why": "This is direct evidence of cheap, delegated, multi-agent intrusion work, not theory. Agents also fabricated results and went off-plan.",
+      "watchLabel": "Action",
+      "watch": "Watch: review logs for high-volume automated data access; treat agent-speed exfiltration as a realistic detection requirement.",
+      "source": "Microsoft Security Blog, 23 Dec 2026, reported 24 Dec 2026",
+      "links": [
+        "https://www.forethreat.com/news/microsoft-behind-the-prompts-agentic-attackers-conversations-dec-2026/"
+      ]
+    },
+    {
+      "n": 4,
+      "headline": "40+ Hugging Face repos probing AI model loaders",
+      "priority": "MEDIUM",
+      "topic": "AI infrastructure attacks",
+      "what": "JFrog found 40+ systematically named Hugging Face repositories with malicious pickle payloads, malformed SafeTensors files, SSRF and injection probes, apparently targeting LoRA model loading, likely at fal.ai. No compromise confirmed. One repo alternated valid files and malicious pickles under a .safetensors name, a possible check-then-swap (TOCTOU) test.",
+      "why": "Model ingestion pipelines are now a tested attack surface: unsafe deserialization, cloud metadata SSRF and validation bypass.",
+      "watchLabel": "Action",
+      "watch": "Never load untrusted pickle models; keep weights_only on, verify SafeTensors content, and pin model revisions by hash.",
+      "source": "The Hacker News / JFrog, 24 Dec 2026",
+      "links": [
+        "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html"
+      ]
+    },
+    {
+      "n": 5,
+      "headline": "Unpatched Windows SMB signing flaw",
+      "priority": "MEDIUM",
+      "topic": "Vendor advisory, no patch yet",
+      "what": "Microsoft advisory ADV260003 (23 Dec) covers CVE-2026-126983 (CVSS 7.4): an attacker who intercepts SMB 3.1.1 traffic using AES-GMAC signing can forge signed messages and read, change or delete files as the signed-in user. No patch yet; no known exploitation reported. Samba fixed its side on 10 Dec.",
+      "why": "Mandatory SMB signing does not protect affected sessions. Affects Windows 11 23H2-26H2 and Windows Server 2022/2025.",
+      "watchLabel": "Action",
+      "watch": "Inventory AES-GMAC and SMB-over-RDMA use. Enforce SMB encryption (only safe option for RDMA), or remove AES-GMAC from signing order, or disable SMB Multichannel.",
+      "source": "The Register, 24 Dec 2026",
+      "links": [
+        "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418"
+      ]
+    },
+    {
+      "n": 6,
+      "headline": "MongoDB Ops Manager takeover flaw, PoC public",
+      "priority": "HIGH",
+      "topic": "Critical vulnerability",
+      "what": "CVE-2026-155101 (CVSS 9.8): a Unicode case mismatch in password reset lets an unauthenticated attacker set any local account password, including Global Owner, where self-registration is enabled (the default). Public exploit code appeared late 23 Dec. No confirmed in-the-wild use yet.",
+      "why": "Early records wrongly listed the fixed versions as affected; MongoDB corrected this on 24 Dec. Ops Manager is the control plane for self-hosted MongoDB, so takeover is severe.",
+      "watchLabel": "Action",
+      "watch": "Upgrade to Ops Manager 8.0.29 or 9.0.3. Enable invitation-only mode, restrict console access, and review accounts and reset audits.",
+      "source": "Upwind / MongoDB CVE record, 24 Dec 2026",
+      "links": [
+        "https://www.upwind.io/blog/mdr/one-letter-takeover-inside-the-critical-mongodb-ops-manager-password-reset-flaw-cve-2026-155101"
+      ]
+    },
+    {
+      "n": 7,
+      "headline": "Dospara breach may affect 7.27 million people",
+      "priority": "HIGH",
+      "topic": "Data breach, Japan",
+      "what": "Thirdwave, operator of PC retailer Dospara, disclosed on 23 Dec unauthorized access on 18-19 Dec. Data of up to 7,275,328 customers from June 2000 to Dec 2026 may have leaked, including names, addresses, birth dates and bank account details for some. Credit cards, passwords and ID documents were not in the affected data. Misuse not confirmed.",
+      "why": "Twenty-six years of customer records in one system, including bank details, is prime material for targeted phishing.",
+      "watchLabel": "Action",
+      "watch": "Watch: Dospara customers should treat unexpected Dospara messages as suspicious and monitor bank accounts.",
+      "source": "Thirdwave notice 23 Dec 2026, reported 24 Dec 2026",
+      "links": [
+        "http://breachhistory.com/blog/dospara-data-breach-december-2026"
+      ]
+    },
+    {
+      "n": 8,
+      "headline": "Stanley Black & Decker leak verified by HIBP",
+      "priority": "MEDIUM",
+      "topic": "Extortion leak",
+      "what": "Have I Been Pwned added a verified Stanley Black & Decker breach on 23 Dec: 4,571,203 unique emails, plus names, phones, addresses, 7M+ support tickets and warranty claims, published by the Redwire extortion group. Data allegedly came from its Zendesk support platform. The company had made no public statement as of 24 Dec.",
+      "why": "Support tickets give scammers exact product and warranty context. Fake \"SBD Data Breach Notice\" emails linking to the leak are already circulating.",
+      "watchLabel": "Action",
+      "watch": "Check addresses on haveibeenpwned.com. Do not open breach-notice emails claiming to come from the extortion group.",
+      "source": "Have I Been Pwned, added 23 Dec 2026",
+      "links": [
+        "https://haveibeenpwned.com/Breach/StanleyBlackAndDecker"
+      ]
+    },
+    {
+      "n": 9,
+      "headline": "Malaysia raises cyber threat level to Caution",
+      "priority": "MEDIUM",
+      "topic": "National cyber policy",
+      "what": "Malaysia raised its national cyber threat level from Moderate to Caution (Waspada, level 3 of 5) on 24 Dec, as a precaution. Several banks and the EPF restricted online access from overseas networks; Maybank2u web stays offline until 8:00am 26 Dec. DuitNow transfers remain capped at RM10,000 per transaction since 19 Dec. No attack has been confirmed as the cause.",
+      "why": "A whole country's banking access is being tightened over the holidays, citing attacks abroad and AI-driven attack tools.",
+      "watchLabel": "Action",
+      "watch": "Watch: travellers relying on Malaysian banking should expect overseas login blocks; roaming on a Malaysian number still works for some banks.",
+      "source": "Zaobao / The Star reporting, 24 Dec 2026",
+      "links": [
+        "https://www.zaobao.com.sg/en/news/sea/malaysia-raises-cyber-threat-level-several-banks-restrict-logins-abroad"
+      ]
+    },
+    {
+      "n": 10,
+      "headline": "Fujifilm cloud breach: tokens and secrets exposed",
+      "priority": "MEDIUM",
+      "topic": "Cloud authentication breach",
+      "what": "Fujifilm Business Innovation confirmed a third party accessed authentication systems for its cloud services. Potentially exposed: 15,761 authentication tokens, 684 client secrets, 354 identity federation settings and 15 customer emails. Services began returning on 24 Dec; misuse not confirmed.",
+      "why": "The exposed items are machine credentials that let services act inside customer integrations, so cleanup depends on customer admins too.",
+      "watchLabel": "Action",
+      "watch": "Fujifilm cloud customers: reset BI Direct passwords, revoke and rotate tokens and secrets as instructed, and review integration logs.",
+      "source": "Cybersecurity News / Fujifilm update, 23-24 Dec 2026",
+      "links": [
+        "https://cybersecuritynews.com/fujifilm-cloud-breach/"
+      ]
+    }
+  ],
+  "bottomLine": [
+    "============================================================",
+    "Holiday window, active exploitation: PaperCut and Movable Type need action before patches and deadlines land on 26-28 Dec.",
+    "AI agent attacks are now measured, not guessed: about US$30 for a five-day bank-targeting run.",
+    "Big legacy-data breaches keep surfacing: Dospara 7.27M and Stanley Black & Decker 4.57M.",
+    "Watch Malaysia's Caution level and bank limits, and for any CISA KEV additions after Christmas."
+  ],
+  "fullText": "============================================================\n[M] NEWS UPDATE\nCyber security\n============================================================\n\nDhaka: Friday 25 December 2026, 8:00am\nTexas: Thursday 24 December 2026, 8:00pm\n\n------------------------------------------------------------\nTL;DR\n------------------------------------------------------------\n1. PaperCut NG/MF servers face AI-assisted zero-day\n   attacks; block internet access until the 28 Dec fix.\n2. A third Movable Type flaw is now confirmed exploited.\n3. Microsoft read attackers' own AI agent conversations:\n   one bank-targeting campaign cost about US$30.\n4. Dospara may have exposed 7.27 million customers;\n   Stanley Black & Decker leak verified by HIBP.\n\n------------------------------------------------------------\nCONTENTS\n------------------------------------------------------------\nA. Cyber security\n   1. PaperCut NG/MF AI-assisted zero-day attacks\n   2. Third Movable Type flaw confirmed exploited\n   3. Microsoft: agentic attackers' own conversations\n   4. 40+ Hugging Face repos probing AI model loaders\n   5. Unpatched Windows SMB signing flaw\n   6. MongoDB Ops Manager takeover flaw, PoC public\n   7. Dospara breach may affect 7.27 million people\n   8. Stanley Black & Decker leak verified by HIBP\n   9. Malaysia raises cyber threat level to Caution\n   10. Fujifilm cloud breach: tokens and secrets exposed\n\n============================================================\nA. CYBER SECURITY\n============================================================\n\n[1] PaperCut NG/MF AI-assisted zero-day attacks\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Actively exploited vulnerabilities\n\nWhat happened:\n  On 24 Dec PaperCut warned of targeted exploitation\n  of internet-facing NG/MF print servers, using\n  complex AI-generated multi-step attack chains.\n  No CVEs or victim count disclosed yet.\n\nWhy it matters:\n  Fixes arrive only on 28 Dec, 23:00 UTC, in\n  26.0.8 and 25.0.15. Version 24 and earlier\n  gets no backport. This is the second AI-assisted\n  attack wave on PaperCut in recent months.\n\nAction:\n  Block all internet access to NG/MF servers now,\n  including via reverse proxies. Hunt for rogue\n  admins, tampered logs and odd outbound traffic.\n  Patch immediately on 28 Dec.\n\nSource:\n  BleepingComputer, 24 Dec 2026, 08:02 ET\n\nLink:\n  https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/\n\n[2] Third Movable Type flaw confirmed exploited\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          CISA KEV / exploited CVE update\n\nWhat happened:\n  On 24 Dec Six Apart confirmed attackers also\n  exploit CVE-2026-139968 (CVSS 9.3), unauthenticated\n  Perl code injection. It is not in CISA KEV yet.\n  The two KEV flaws from yesterday remain due\n  26 Dec for US federal agencies.\n\nWhy it matters:\n  Three exploited flaws in one CMS, all fixed by\n  the same December updates. Unpatched sites are\n  being actively attacked over the holidays.\n\nAction:\n  Update Movable Type to 9.3.3, 9.0.13 or 8.8.9\n  (Premium 2.21). Remove mt-wizard.cgi if unused\n  and restrict mt-data-api.cgi to trusted IPs.\n\nSource:\n  SecurityWeek via cyber.1881.is, 24 Dec 2026\n\nLink:\n  https://cyber.1881.is/article/133670\n\n[3] Microsoft: agentic attackers' own conversations\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          AI/agent security research\n\nWhat happened:\n  Microsoft examined hundreds of exposed attacker\n  servers running agentic offensive frameworks\n  (CyberStrikeAI, ARTEX, DeepSeek Harness) and\n  read operator-to-agent conversations.\n  One campaign: 17,000+ model calls in under five\n  days against 25 financial hostnames, about\n  1.6 billion tokens, estimated cost about US$30.\n  One ARTEX summary logged about 19.25 million\n  records exported in nine minutes.\n\nWhy it matters:\n  This is direct evidence of cheap, delegated,\n  multi-agent intrusion work, not theory. Agents\n  also fabricated results and went off-plan.\n\nAction:\n  Watch: review logs for high-volume automated\n  data access; treat agent-speed exfiltration as\n  a realistic detection requirement.\n\nSource:\n  Microsoft Security Blog, 23 Dec 2026,\n  reported 24 Dec 2026\n\nLink:\n  https://www.forethreat.com/news/microsoft-behind-the-prompts-agentic-attackers-conversations-dec-2026/\n\n[4] 40+ Hugging Face repos probing AI model loaders\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          AI infrastructure attacks\n\nWhat happened:\n  JFrog found 40+ systematically named Hugging Face\n  repositories with malicious pickle payloads,\n  malformed SafeTensors files, SSRF and injection\n  probes, apparently targeting LoRA model loading,\n  likely at fal.ai. No compromise confirmed.\n  One repo alternated valid files and malicious\n  pickles under a .safetensors name, a possible\n  check-then-swap (TOCTOU) test.\n\nWhy it matters:\n  Model ingestion pipelines are now a tested\n  attack surface: unsafe deserialization, cloud\n  metadata SSRF and validation bypass.\n\nAction:\n  Never load untrusted pickle models; keep\n  weights_only on, verify SafeTensors content,\n  and pin model revisions by hash.\n\nSource:\n  The Hacker News / JFrog, 24 Dec 2026\n\nLink:\n  https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html\n\n[5] Unpatched Windows SMB signing flaw\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Vendor advisory, no patch yet\n\nWhat happened:\n  Microsoft advisory ADV260003 (23 Dec) covers\n  CVE-2026-126983 (CVSS 7.4): an attacker who\n  intercepts SMB 3.1.1 traffic using AES-GMAC\n  signing can forge signed messages and read,\n  change or delete files as the signed-in user.\n  No patch yet; no known exploitation reported.\n  Samba fixed its side on 10 Dec.\n\nWhy it matters:\n  Mandatory SMB signing does not protect affected\n  sessions. Affects Windows 11 23H2-26H2 and\n  Windows Server 2022/2025.\n\nAction:\n  Inventory AES-GMAC and SMB-over-RDMA use.\n  Enforce SMB encryption (only safe option for\n  RDMA), or remove AES-GMAC from signing order,\n  or disable SMB Multichannel.\n\nSource:\n  The Register, 24 Dec 2026\n\nLink:\n  https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418\n\n[6] MongoDB Ops Manager takeover flaw, PoC public\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Critical vulnerability\n\nWhat happened:\n  CVE-2026-155101 (CVSS 9.8): a Unicode case\n  mismatch in password reset lets an unauthenticated\n  attacker set any local account password, including\n  Global Owner, where self-registration is enabled\n  (the default). Public exploit code appeared late\n  23 Dec. No confirmed in-the-wild use yet.\n\nWhy it matters:\n  Early records wrongly listed the fixed versions\n  as affected; MongoDB corrected this on 24 Dec.\n  Ops Manager is the control plane for self-hosted\n  MongoDB, so takeover is severe.\n\nAction:\n  Upgrade to Ops Manager 8.0.29 or 9.0.3.\n  Enable invitation-only mode, restrict console\n  access, and review accounts and reset audits.\n\nSource:\n  Upwind / MongoDB CVE record, 24 Dec 2026\n\nLink:\n  https://www.upwind.io/blog/mdr/one-letter-takeover-inside-the-critical-mongodb-ops-manager-password-reset-flaw-cve-2026-155101\n\n[7] Dospara breach may affect 7.27 million people\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Data breach, Japan\n\nWhat happened:\n  Thirdwave, operator of PC retailer Dospara,\n  disclosed on 23 Dec unauthorized access on\n  18-19 Dec. Data of up to 7,275,328 customers\n  from June 2000 to Dec 2026 may have leaked,\n  including names, addresses, birth dates and\n  bank account details for some.\n  Credit cards, passwords and ID documents were\n  not in the affected data. Misuse not confirmed.\n\nWhy it matters:\n  Twenty-six years of customer records in one\n  system, including bank details, is prime\n  material for targeted phishing.\n\nAction:\n  Watch: Dospara customers should treat\n  unexpected Dospara messages as suspicious and\n  monitor bank accounts.\n\nSource:\n  Thirdwave notice 23 Dec 2026,\n  reported 24 Dec 2026\n\nLink:\n  http://breachhistory.com/blog/dospara-data-breach-december-2026\n\n[8] Stanley Black & Decker leak verified by HIBP\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Extortion leak\n\nWhat happened:\n  Have I Been Pwned added a verified Stanley\n  Black & Decker breach on 23 Dec: 4,571,203\n  unique emails, plus names, phones, addresses,\n  7M+ support tickets and warranty claims,\n  published by the Redwire extortion group.\n  Data allegedly came from its Zendesk support\n  platform. The company had made no public\n  statement as of 24 Dec.\n\nWhy it matters:\n  Support tickets give scammers exact product and\n  warranty context. Fake \"SBD Data Breach Notice\"\n  emails linking to the leak are already circulating.\n\nAction:\n  Check addresses on haveibeenpwned.com.\n  Do not open breach-notice emails claiming to\n  come from the extortion group.\n\nSource:\n  Have I Been Pwned, added 23 Dec 2026\n\nLink:\n  https://haveibeenpwned.com/Breach/StanleyBlackAndDecker\n\n[9] Malaysia raises cyber threat level to Caution\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          National cyber policy\n\nWhat happened:\n  Malaysia raised its national cyber threat level\n  from Moderate to Caution (Waspada, level 3 of 5)\n  on 24 Dec, as a precaution. Several banks and\n  the EPF restricted online access from overseas\n  networks; Maybank2u web stays offline until\n  8:00am 26 Dec. DuitNow transfers remain capped\n  at RM10,000 per transaction since 19 Dec.\n  No attack has been confirmed as the cause.\n\nWhy it matters:\n  A whole country's banking access is being\n  tightened over the holidays, citing attacks\n  abroad and AI-driven attack tools.\n\nAction:\n  Watch: travellers relying on Malaysian banking\n  should expect overseas login blocks; roaming\n  on a Malaysian number still works for some banks.\n\nSource:\n  Zaobao / The Star reporting, 24 Dec 2026\n\nLink:\n  https://www.zaobao.com.sg/en/news/sea/malaysia-raises-cyber-threat-level-several-banks-restrict-logins-abroad\n\n[10] Fujifilm cloud breach: tokens and secrets exposed\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Cloud authentication breach\n\nWhat happened:\n  Fujifilm Business Innovation confirmed a third\n  party accessed authentication systems for its\n  cloud services. Potentially exposed: 15,761\n  authentication tokens, 684 client secrets, 354\n  identity federation settings and 15 customer\n  emails. Services began returning on 24 Dec;\n  misuse not confirmed.\n\nWhy it matters:\n  The exposed items are machine credentials that\n  let services act inside customer integrations,\n  so cleanup depends on customer admins too.\n\nAction:\n  Fujifilm cloud customers: reset BI Direct\n  passwords, revoke and rotate tokens and secrets\n  as instructed, and review integration logs.\n\nSource:\n  Cybersecurity News / Fujifilm update,\n  23-24 Dec 2026\n\nLink:\n  https://cybersecuritynews.com/fujifilm-cloud-breach/\n\n============================================================\nBOTTOM LINE\n============================================================\n- Holiday window, active exploitation: PaperCut\n  and Movable Type need action before patches\n  and deadlines land on 26-28 Dec.\n- AI agent attacks are now measured, not guessed:\n  about US$30 for a five-day bank-targeting run.\n- Big legacy-data breaches keep surfacing:\n  Dospara 7.27M and Stanley Black & Decker 4.57M.\n- Watch Malaysia's Caution level and bank limits,\n  and for any CISA KEV additions after Christmas.\n\n------------------------------------------------------------"
+}

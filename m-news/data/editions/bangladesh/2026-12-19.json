@@ -1,0 +1,131 @@
+{
+  "section": "bangladesh",
+  "sectionLabel": "Bangladesh",
+  "date": "2026-12-19",
+  "publishedLabel": "Sunday, 20 December 2026",
+  "kind": "full",
+  "tldr": [
+    "Highway clashes in Gopalganj and Madaripur killed at least four to seven people; counts vary.",
+    "Four men detained over alleged foreign intelligence links.",
+    "Bandarban travel ban as KNF hostages remain held.",
+    "Garment order losses reported up to $400 million.",
+    "Measles toll 1,473; dengue admissions 397 in a day."
+  ],
+  "contents": [
+    "Deadly clashes on Dhaka-Barishal highway",
+    "Four detained over alleged espionage",
+    "PM tells judges justice must not follow power",
+    "Travel ban in Bandarban; KNF hostages held",
+    "Garment orders shifting amid wage unrest",
+    "Measles toll rises; dengue admissions climb",
+    "Cold wave over 17 districts; gold cheaper"
+  ],
+  "items": [
+    {
+      "n": 1,
+      "headline": "Deadly clashes on Dhaka-Barishal highway",
+      "priority": "HIGH",
+      "topic": "Politics / public safety",
+      "what": "Awami League activists enforcing a lockdown blocked the highway in Gopalganj's Muksudpur and Madaripur's Rajoir on Saturday, 19 Dec. Clashes with police and BGB left at least four to seven dead and 50-100+ injured; hospital and media counts still differ. Blockades also hit Shariatpur; Padma Bridge bus services to 11 districts were suspended.",
+      "why": "This is the deadliest day yet in unrest over Sheikh Hasina's pledged return by 31 Dec, and security forces reportedly withdrew from some flashpoints under pressure.",
+      "watchLabel": "Watch",
+      "watch": "Settled casualty count, Sunday programmes, and any firm Hasina return date.",
+      "source": "Straits Times / AFP, 19-20 Dec 2026; The Hindu, 19 Dec 2026",
+      "links": [
+        "https://WWW.STRAITSTIMES.COM/asia/south-asia/clashes-between-ex-pm-hasina-supporters-police-kill-four-in-bangladesh",
+        "https://www.thehindu.com/news/international/fresh-clashes-in-bangladesh-leave-20-injured-amid-hasinas-planned-return/article71835170.ece"
+      ]
+    },
+    {
+      "n": 2,
+      "headline": "Four detained over alleged espionage",
+      "priority": "HIGH",
+      "topic": "Security",
+      "what": "Detective Branch in Dhaka and Chattogram police detained four men overnight over alleged leaking of state secrets to a foreign intelligence agency, police said Saturday. Names reported: Ajoy Kumar Sarkar, Suman Kumar, Animesh Kumar Sen and Jhulan Kanti Roy.",
+      "why": "A claimed espionage network, if charged, would deepen the India-Bangladesh tension already running through the Hasina row. No charges were reported yet.",
+      "watchLabel": "Watch",
+      "watch": "Court production and specific charges.",
+      "source": "The Hindu / bdnews24, 19 Dec 2026",
+      "links": [
+        "https://www.thehindu.com/news/international/fresh-clashes-in-bangladesh-leave-20-injured-amid-hasinas-planned-return/article71835170.ece"
+      ]
+    },
+    {
+      "n": 3,
+      "headline": "PM tells judges justice must not follow power",
+      "priority": "MEDIUM",
+      "topic": "Government / judiciary",
+      "what": "PM Tarique Rahman told the Bangladesh Judicial Service Association conference in Dhaka on Saturday that access to justice, fundamental rights and security of life must not depend on political identity or proximity to power. He cited higher lower-court pay and allowances.",
+      "why": "The pledge lands amid mass arrests and questions over selective enforcement against the banned opposition.",
+      "watchLabel": "Watch",
+      "watch": "Whether court practice matches the pledge in protest-related cases.",
+      "source": "Nexora Bangladesh Today, 19 Dec 2026",
+      "links": [
+        "https://www.nexorabd.org/article/bangladesh-today-2026-12-19"
+      ]
+    },
+    {
+      "n": 4,
+      "headline": "Travel ban in Bandarban; KNF hostages held",
+      "priority": "HIGH",
+      "topic": "Chittagong Hill Tracts",
+      "what": "Bandarban administration barred tourists and outsiders from Ruma, Rowangchhari and Thanchi until further notice on 19 Dec, as operations against the KNF continue. The three hostages taken on 3 Dec remain captive; the ICRC says it can mediate only with explicit consent from all parties.",
+      "why": "A formal travel ban signals no near-term resolution and wider risk in the hills.",
+      "watchLabel": "Watch",
+      "watch": "Government response on ICRC mediation; any hostage release talks.",
+      "source": "The Business Standard, 19 Dec 2026, 2:00 pm",
+      "links": [
+        "https://www.tbsnews.net/bangladesh/travel-ban-imposed-ruma-rowangchhari-and-thanchi-bandarban-amid-security-concerns-1637266"
+      ]
+    },
+    {
+      "n": 5,
+      "headline": "Garment orders shifting amid wage unrest",
+      "priority": "HIGH",
+      "topic": "Economy / garments",
+      "what": "Former BGMEA director Shovon Islam said $200-400 million in purchase orders have moved away, with knitwear shifting to India's Tiruppur and elsewhere, after the Tk17,000 minimum wage (workers sought Tk30,000), unrest and yarn import limits. November garment exports fell 0.4% year on year to $3.13 billion.",
+      "why": "Garments earn over 80% of export income and employ nearly four million people; buyer flight would hit jobs and reserves. Industry leaders dispute how much went to India, so treat figures as contested.",
+      "watchLabel": "Watch",
+      "watch": "December exports, wage talks, and any government credit or yarn-policy relief.",
+      "source": "Deshweek / Daily Bonik Barta, 18 Dec 2026; Aaj Post, 19 Dec 2026",
+      "links": [
+        "https://deshweek.com/2026/12/18/bangladesh-loses-up-to-400-million-in-garment-orders-amid-wage-hikes-and-labor-unrest-industry-executive-says/"
+      ]
+    },
+    {
+      "n": 6,
+      "headline": "Measles toll rises; dengue admissions climb",
+      "priority": "MEDIUM",
+      "topic": "Public health",
+      "what": "DGHS: three more children died with measles-like symptoms in 24h to 8am Saturday, taking the toll since 15 March to 1,473 (1,366 suspected, 107 confirmed). Dengue hospitalised 397 in the same day, no new death; year's dengue toll 558.",
+      "why": "Two outbreaks still strain hospitals in winter, outside dengue's peak season.",
+      "watchLabel": "Watch",
+      "watch": "Daily DGHS bulletins and vaccination drive.",
+      "source": "DGHS via Daily World Today, 20 Dec 2026; New Age, 19 Dec 2026",
+      "links": [
+        "https://www.dailyworldtoday.live/articles/health-bangladesh-measles-toll-1473-dengue-397-hospitalised"
+      ]
+    },
+    {
+      "n": 7,
+      "headline": "Cold wave over 17 districts; gold cheaper",
+      "priority": "LOW",
+      "topic": "Weather / prices",
+      "what": "A mild cold wave swept 17 districts, including all of Rangpur division; lowest 8.5C in Rajshahi at 6am Saturday. Fog is likely late night to morning until 23 Dec. BAJUS cut 22-carat gold by Tk3,150 a bhori to Tk203,653 from 10am Saturday.",
+      "why": "Fog will slow road and river travel; gold easing slightly helps buyers.",
+      "watchLabel": "Watch",
+      "watch": "Fog disruption on highways and ferries.",
+      "source": "Meteorological Department / BAJUS via Nexora, 19 Dec 2026",
+      "links": [
+        "https://www.nexorabd.org/article/bangladesh-today-2026-12-19"
+      ]
+    }
+  ],
+  "bottomLine": [
+    "-----------------------------------------------============",
+    "Saturday's highway deaths mark a sharp escalation in the Hasina-return unrest; the final toll is still unsettled.",
+    "Espionage detentions, the Bandarban ban and garment order losses add security and economic pressure at once.",
+    "Watch Sunday for casualty confirmation, court charges for the four detainees, and any KNF mediation move."
+  ],
+  "fullText": "============================================================\n[M] NEWS UPDATE\nBangladesh\n============================================================\n\nDhaka: Sunday, 20 December 2026, 8:00 am\nTexas: Saturday, 19 December 2026, 8:00 pm\n\n------------------------------------------------------------\nTL;DR\n------------------------------------------------------------\n1. Highway clashes in Gopalganj and Madaripur\n   killed at least four to seven people; counts vary.\n2. Four men detained over alleged foreign\n   intelligence links.\n3. Bandarban travel ban as KNF hostages remain held.\n4. Garment order losses reported up to $400 million.\n5. Measles toll 1,473; dengue admissions 397 in a day.\n\n------------------------------------------------------------\nCONTENTS\n------------------------------------------------------------\nA. Bangladesh\n   1. Deadly clashes on Dhaka-Barishal highway\n   2. Four detained over alleged espionage\n   3. PM tells judges justice must not follow power\n   4. Travel ban in Bandarban; KNF hostages held\n   5. Garment orders shifting amid wage unrest\n   6. Measles toll rises; dengue admissions climb\n   7. Cold wave over 17 districts; gold cheaper\n\n============================================================\nA. BANGLADESH\n============================================================\n\n[1] Deadly clashes on Dhaka-Barishal highway\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Politics / public safety\n\nWhat happened:\n  Awami League activists enforcing a lockdown\n  blocked the highway in Gopalganj's Muksudpur\n  and Madaripur's Rajoir on Saturday, 19 Dec.\n  Clashes with police and BGB left at least\n  four to seven dead and 50-100+ injured;\n  hospital and media counts still differ.\n  Blockades also hit Shariatpur; Padma Bridge\n  bus services to 11 districts were suspended.\n\nWhy it matters:\n  This is the deadliest day yet in unrest over\n  Sheikh Hasina's pledged return by 31 Dec,\n  and security forces reportedly withdrew\n  from some flashpoints under pressure.\n\nWatch:\n  Settled casualty count, Sunday programmes,\n  and any firm Hasina return date.\n\nSource:\n  Straits Times / AFP, 19-20 Dec 2026;\n  The Hindu, 19 Dec 2026\n\nLink:\n  https://WWW.STRAITSTIMES.COM/asia/south-asia/clashes-between-ex-pm-hasina-supporters-police-kill-four-in-bangladesh\n  https://www.thehindu.com/news/international/fresh-clashes-in-bangladesh-leave-20-injured-amid-hasinas-planned-return/article71835170.ece\n\n[2] Four detained over alleged espionage\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Security\n\nWhat happened:\n  Detective Branch in Dhaka and Chattogram\n  police detained four men overnight over\n  alleged leaking of state secrets to a\n  foreign intelligence agency, police said\n  Saturday. Names reported: Ajoy Kumar Sarkar,\n  Suman Kumar, Animesh Kumar Sen and\n  Jhulan Kanti Roy.\n\nWhy it matters:\n  A claimed espionage network, if charged,\n  would deepen the India-Bangladesh tension\n  already running through the Hasina row.\n  No charges were reported yet.\n\nWatch:\n  Court production and specific charges.\n\nSource:\n  The Hindu / bdnews24, 19 Dec 2026\n\nLink:\n  https://www.thehindu.com/news/international/fresh-clashes-in-bangladesh-leave-20-injured-amid-hasinas-planned-return/article71835170.ece\n\n[3] PM tells judges justice must not follow power\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Government / judiciary\n\nWhat happened:\n  PM Tarique Rahman told the Bangladesh\n  Judicial Service Association conference in\n  Dhaka on Saturday that access to justice,\n  fundamental rights and security of life must\n  not depend on political identity or proximity\n  to power. He cited higher lower-court pay\n  and allowances.\n\nWhy it matters:\n  The pledge lands amid mass arrests and\n  questions over selective enforcement\n  against the banned opposition.\n\nWatch:\n  Whether court practice matches the pledge\n  in protest-related cases.\n\nSource:\n  Nexora Bangladesh Today, 19 Dec 2026\n\nLink:\n  https://www.nexorabd.org/article/bangladesh-today-2026-12-19\n\n[4] Travel ban in Bandarban; KNF hostages held\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Chittagong Hill Tracts\n\nWhat happened:\n  Bandarban administration barred tourists\n  and outsiders from Ruma, Rowangchhari and\n  Thanchi until further notice on 19 Dec,\n  as operations against the KNF continue.\n  The three hostages taken on 3 Dec remain\n  captive; the ICRC says it can mediate only\n  with explicit consent from all parties.\n\nWhy it matters:\n  A formal travel ban signals no near-term\n  resolution and wider risk in the hills.\n\nWatch:\n  Government response on ICRC mediation;\n  any hostage release talks.\n\nSource:\n  The Business Standard, 19 Dec 2026, 2:00 pm\n\nLink:\n  https://www.tbsnews.net/bangladesh/travel-ban-imposed-ruma-rowangchhari-and-thanchi-bandarban-amid-security-concerns-1637266\n\n[5] Garment orders shifting amid wage unrest\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Economy / garments\n\nWhat happened:\n  Former BGMEA director Shovon Islam said\n  $200-400 million in purchase orders have\n  moved away, with knitwear shifting to\n  India's Tiruppur and elsewhere, after the\n  Tk17,000 minimum wage (workers sought\n  Tk30,000), unrest and yarn import limits.\n  November garment exports fell 0.4% year on\n  year to $3.13 billion.\n\nWhy it matters:\n  Garments earn over 80% of export income\n  and employ nearly four million people;\n  buyer flight would hit jobs and reserves.\n  Industry leaders dispute how much went\n  to India, so treat figures as contested.\n\nWatch:\n  December exports, wage talks, and any\n  government credit or yarn-policy relief.\n\nSource:\n  Deshweek / Daily Bonik Barta, 18 Dec 2026;\n  Aaj Post, 19 Dec 2026\n\nLink:\n  https://deshweek.com/2026/12/18/bangladesh-loses-up-to-400-million-in-garment-orders-amid-wage-hikes-and-labor-unrest-industry-executive-says/\n\n[6] Measles toll rises; dengue admissions climb\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Public health\n\nWhat happened:\n  DGHS: three more children died with\n  measles-like symptoms in 24h to 8am\n  Saturday, taking the toll since 15 March\n  to 1,473 (1,366 suspected, 107 confirmed).\n  Dengue hospitalised 397 in the same day,\n  no new death; year's dengue toll 558.\n\nWhy it matters:\n  Two outbreaks still strain hospitals in\n  winter, outside dengue's peak season.\n\nWatch:\n  Daily DGHS bulletins and vaccination drive.\n\nSource:\n  DGHS via Daily World Today, 20 Dec 2026;\n  New Age, 19 Dec 2026\n\nLink:\n  https://www.dailyworldtoday.live/articles/health-bangladesh-measles-toll-1473-dengue-397-hospitalised\n\n[7] Cold wave over 17 districts; gold cheaper\n------------------------------------------------------------\nPriority:       LOW\nTopic:          Weather / prices\n\nWhat happened:\n  A mild cold wave swept 17 districts,\n  including all of Rangpur division; lowest\n  8.5C in Rajshahi at 6am Saturday. Fog is\n  likely late night to morning until 23 Dec.\n  BAJUS cut 22-carat gold by Tk3,150 a bhori\n  to Tk203,653 from 10am Saturday.\n\nWhy it matters:\n  Fog will slow road and river travel;\n  gold easing slightly helps buyers.\n\nWatch:\n  Fog disruption on highways and ferries.\n\nSource:\n  Meteorological Department / BAJUS via\n  Nexora, 19 Dec 2026\n\nLink:\n  https://www.nexorabd.org/article/bangladesh-today-2026-12-19\n\n============================================================\nBOTTOM LINE\n------------------------------------------------============\n- Saturday's highway deaths mark a sharp\n  escalation in the Hasina-return unrest;\n  the final toll is still unsettled.\n- Espionage detentions, the Bandarban ban\n  and garment order losses add security\n  and economic pressure at once.\n- Watch Sunday for casualty confirmation,\n  court charges for the four detainees,\n  and any KNF mediation move.\n\n------------------------------------------------------------"
+}

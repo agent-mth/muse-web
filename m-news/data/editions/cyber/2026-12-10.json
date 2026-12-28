@@ -1,0 +1,144 @@
+{
+  "section": "cyber",
+  "sectionLabel": "Cyber security",
+  "date": "2026-12-10",
+  "publishedLabel": "Friday 11 December 2026",
+  "kind": "full",
+  "tldr": [
+    "Microsoft IIS flaw NemesIIS is under mass exploitation; patch and restart IIS servers now.",
+    "Fortinet and Cisco flaws are also actively exploited, with federal deadlines on 12-13 Dec.",
+    "Nestle confirmed a breach; TURNTAG malware hit over 100 US water utilities in July.",
+    "AI-linked attacks hit unemployment systems in at least 17 US states, including Texas."
+  ],
+  "contents": [
+    "NemesIIS IIS flaw under mass exploitation",
+    "Fortinet FortiManager flaw exploited",
+    "Cisco email gateway zero-day exploited",
+    "Nestle confirms data breach",
+    "TURNTAG malware targeted US water utilities",
+    "AI attacks hit 17 states' unemployment systems",
+    "Exposed server reveals 238 FortiGate breaches",
+    "Chaos ransomware network dismantled"
+  ],
+  "items": [
+    {
+      "n": 1,
+      "headline": "NemesIIS IIS flaw under mass exploitation",
+      "priority": "HIGH",
+      "topic": "CVE-2026-142748, Microsoft IIS",
+      "what": "A CVSS 9.8 pre-authentication remote code execution flaw in ASP.NET on .NET Framework is being exploited at scale. Huntress counted over 1,400 affected organisations within about 36 hours of disclosure. Microsoft also issued an out-of-band fix on 10 Dec for a second exploited IIS flaw, CVE-2026-105519.",
+      "why": "One crafted request can hijack an IIS server, including Exchange, SharePoint and remote access portals. Attackers are stealing keys and credentials for persistence.",
+      "watchLabel": "Action",
+      "watch": "Install the December .NET and Windows updates, restart servers, and hunt for web shells, stolen machine keys and AWS credentials. CISA federal deadline: 12 December 2026.",
+      "source": "The Register, 9 December 2026, updated 10 December 2026",
+      "links": [
+        "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704"
+      ]
+    },
+    {
+      "n": 2,
+      "headline": "Fortinet FortiManager flaw exploited",
+      "priority": "HIGH",
+      "topic": "CVE-2026-147577, Fortinet",
+      "what": "Fortinet warned CVE-2026-147577 (CVSS 9.6) in FortiManager and FortiAnalyzer is being exploited. An unauthenticated attacker can run code via crafted HTTP or HTTPS requests to the administrative interface.",
+      "why": "FortiManager centrally manages firewalls, so compromise can expose the wider network. CISA added it to KEV with a 13 Dec deadline.",
+      "watchLabel": "Action",
+      "watch": "Upgrade to 8.0.3 or 7.6.9 or later. Check for /tmp/a_auth_keys.bak and Fortinet's listed attacker IPs. Restrict admin access meanwhile.",
+      "source": "BleepingComputer, 10 December 2026",
+      "links": [
+        "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/"
+      ]
+    },
+    {
+      "n": 3,
+      "headline": "Cisco email gateway zero-day exploited",
+      "priority": "HIGH",
+      "topic": "CVE-2026-131530, Cisco",
+      "what": "Cisco says attackers exploit CVE-2026-131530 in Secure Email Gateway AsyncOS Anti-Spam engine. A crafted email can give root-level command execution with no login.",
+      "why": "Cisco rates it Critical despite a 6.5 CVSS score, as chained weaknesses reach root. There is no workaround. CISA deadline: 12 Dec.",
+      "watchLabel": "Action",
+      "watch": "Update Anti-Spam engine to 3.13.3-118 or later, then check system_logs for \"System Security\" signs of compromise.",
+      "source": "The Register, 10 December 2026",
+      "links": [
+        "https://www.theregister.com/patches/2026/12/10/cisco-secure-email-gateway-remote-code-execution-vuln-under-active-exploit-says-cisa/5315861"
+      ]
+    },
+    {
+      "n": 4,
+      "headline": "Nestle confirms data breach",
+      "priority": "HIGH",
+      "topic": "Breach, ransomware claim",
+      "what": "On 10 Dec Nestle confirmed unauthorised access to some company data, including employee, consumer and partner data. Operations remain unaffected. Two groups claimed theft; one demanded $80 million. Nestle has not confirmed those claims.",
+      "why": "Alleged data includes nearly one million identity records. Phishing using real employee or partner details is a risk.",
+      "watchLabel": "Action",
+      "watch": "Watch: treat unexpected Nestle-related mail with caution and verify sender domains.",
+      "source": "Infosecurity Magazine, 10 December 2026; Nestle statement, 10 December 2026",
+      "links": [
+        "https://www.infosecurity-magazine.com/news/nestl-confirms-cyber-incident/"
+      ]
+    },
+    {
+      "n": 5,
+      "headline": "TURNTAG malware targeted US water utilities",
+      "priority": "HIGH",
+      "topic": "ICS malware, critical infrastructure",
+      "what": "Dragos identified TURNTAG, the tenth known ICS malware. In late July it targeted over 2,000 internet-exposed Rockwell controllers in 24 countries, affecting over 100 US water utilities.",
+      "why": "It needed no credentials or exploit. It changed alarm, safety and operating settings on 97% of accessed CompactLogix controllers.",
+      "watchLabel": "Action",
+      "watch": "Watch: remove controllers from direct internet access, segment OT networks, and monitor who communicates with PLCs.",
+      "source": "BleepingComputer, 10 December 2026",
+      "links": [
+        "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/"
+      ]
+    },
+    {
+      "n": 6,
+      "headline": "AI attacks hit 17 states' unemployment systems",
+      "priority": "HIGH",
+      "topic": "AI-assisted attacks, fraud",
+      "what": "AI attacks hit at least 17 US states' unemployment systems over six days, forcing at least seven portals offline. Texas was among states with sites offline. Signs included claims for deceased people and changes to email and banking details.",
+      "why": "Speed suggests automation beyond human pace. A federal criminal investigation is under way.",
+      "watchLabel": "Action",
+      "watch": "Watch: if using Texas benefits services, use official channels and check account email and bank details for changes.",
+      "source": "Associated Press via Fast Company, 10 December 2026; CNN, 9-10 December 2026",
+      "links": [
+        "https://www.cnn.com/2026/12/09/us/ai-attacks-us-unemployment-intl-hnk?cid=external-feeds_iluminar_meta"
+      ]
+    },
+    {
+      "n": 7,
+      "headline": "Exposed server reveals 238 FortiGate breaches",
+      "priority": "MEDIUM",
+      "topic": "Ransomware, FortiGate",
+      "what": "SOCRadar found an exposed ransomware staging server revealing compromise of 238 FortiGate firewalls in 27 countries, with stolen configs, session cookies and credentials. Backdoor names match earlier FortiOS authentication-bypass exploitation.",
+      "why": "It shows how edge-device access is kept for later ransomware and corporate network entry.",
+      "watchLabel": "Action",
+      "watch": "Audit FortiGate admin accounts, rotate credentials, and check for rogue accounts and malicious automation stitches.",
+      "source": "BleepingComputer, December 2026, reported within the last day",
+      "links": [
+        "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/"
+      ]
+    },
+    {
+      "n": 8,
+      "headline": "Chaos ransomware network dismantled",
+      "priority": "MEDIUM",
+      "topic": "Ransomware enforcement",
+      "what": "German police seized Chaos ransomware leak and extortion sites. Four suspects were arrested in Ukraine after 70 searches. Chaos is linked to BlackSuit and Royal, over 670 victims and about $370 million in estimated damage.",
+      "why": "Rebranding did not evade investigators. At least three suspects reportedly remain at large, so the risk is not fully gone.",
+      "watchLabel": "Action",
+      "watch": "Watch: keep backups isolated and tested; a takedown does not delete stolen data.",
+      "source": "Reporting on German police announcement, 8 December 2026, updated 10 December 2026",
+      "links": [
+        "https://securitynews.ch/news/german-police-dismantle-chaos-ransomware-network-in-operation-checkmate-four-arrested-in-ukraine/print"
+      ]
+    }
+  ],
+  "bottomLine": [
+    "============================================================",
+    "Patch IIS, Fortinet and Cisco first; all three flaws are actively exploited.",
+    "Edge devices and exposed controllers remain the fastest route into networks.",
+    "Watch for Nestle-themed phishing and for further AI-driven fraud against benefits."
+  ],
+  "fullText": "============================================================\n[M] NEWS UPDATE\nCyber security\n============================================================\n\nDhaka: Friday 11 December 2026, 8:00 AM\nTexas: Thursday 10 December 2026, 8:00 PM CST\n\n------------------------------------------------------------\nTL;DR\n------------------------------------------------------------\n1. Microsoft IIS flaw NemesIIS is under mass\n   exploitation; patch and restart IIS servers now.\n2. Fortinet and Cisco flaws are also actively\n   exploited, with federal deadlines on 12-13 Dec.\n3. Nestle confirmed a breach; TURNTAG malware hit\n   over 100 US water utilities in July.\n4. AI-linked attacks hit unemployment systems in\n   at least 17 US states, including Texas.\n\n------------------------------------------------------------\nCONTENTS\n------------------------------------------------------------\nA. Cyber security\n   1. NemesIIS IIS flaw under mass exploitation\n   2. Fortinet FortiManager flaw exploited\n   3. Cisco email gateway zero-day exploited\n   4. Nestle confirms data breach\n   5. TURNTAG malware targeted US water utilities\n   6. AI attacks hit 17 states' unemployment systems\n   7. Exposed server reveals 238 FortiGate breaches\n   8. Chaos ransomware network dismantled\n\n============================================================\nA. CYBER SECURITY\n============================================================\n\n[1] NemesIIS IIS flaw under mass exploitation\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          CVE-2026-142748, Microsoft IIS\n\nWhat happened:\n  A CVSS 9.8 pre-authentication remote code\n  execution flaw in ASP.NET on .NET Framework\n  is being exploited at scale. Huntress counted\n  over 1,400 affected organisations within\n  about 36 hours of disclosure. Microsoft also\n  issued an out-of-band fix on 10 Dec for a\n  second exploited IIS flaw, CVE-2026-105519.\n\nWhy it matters:\n  One crafted request can hijack an IIS server,\n  including Exchange, SharePoint and remote\n  access portals. Attackers are stealing keys\n  and credentials for persistence.\n\nAction:\n  Install the December .NET and Windows updates,\n  restart servers, and hunt for web shells,\n  stolen machine keys and AWS credentials.\n  CISA federal deadline: 12 December 2026.\n\nSource:\n  The Register, 9 December 2026,\n  updated 10 December 2026\n\nLink:\n  https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704\n\n[2] Fortinet FortiManager flaw exploited\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          CVE-2026-147577, Fortinet\n\nWhat happened:\n  Fortinet warned CVE-2026-147577 (CVSS 9.6)\n  in FortiManager and FortiAnalyzer is being\n  exploited. An unauthenticated attacker can\n  run code via crafted HTTP or HTTPS requests\n  to the administrative interface.\n\nWhy it matters:\n  FortiManager centrally manages firewalls,\n  so compromise can expose the wider network.\n  CISA added it to KEV with a 13 Dec deadline.\n\nAction:\n  Upgrade to 8.0.3 or 7.6.9 or later. Check for\n  /tmp/a_auth_keys.bak and Fortinet's listed\n  attacker IPs. Restrict admin access meanwhile.\n\nSource:\n  BleepingComputer, 10 December 2026\n\nLink:\n  https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/\n\n[3] Cisco email gateway zero-day exploited\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          CVE-2026-131530, Cisco\n\nWhat happened:\n  Cisco says attackers exploit CVE-2026-131530\n  in Secure Email Gateway AsyncOS Anti-Spam\n  engine. A crafted email can give root-level\n  command execution with no login.\n\nWhy it matters:\n  Cisco rates it Critical despite a 6.5 CVSS\n  score, as chained weaknesses reach root.\n  There is no workaround. CISA deadline: 12 Dec.\n\nAction:\n  Update Anti-Spam engine to 3.13.3-118 or\n  later, then check system_logs for\n  \"System Security\" signs of compromise.\n\nSource:\n  The Register, 10 December 2026\n\nLink:\n  https://www.theregister.com/patches/2026/12/10/cisco-secure-email-gateway-remote-code-execution-vuln-under-active-exploit-says-cisa/5315861\n\n[4] Nestle confirms data breach\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Breach, ransomware claim\n\nWhat happened:\n  On 10 Dec Nestle confirmed unauthorised\n  access to some company data, including\n  employee, consumer and partner data.\n  Operations remain unaffected. Two groups\n  claimed theft; one demanded $80 million.\n  Nestle has not confirmed those claims.\n\nWhy it matters:\n  Alleged data includes nearly one million\n  identity records. Phishing using real\n  employee or partner details is a risk.\n\nAction:\n  Watch: treat unexpected Nestle-related mail\n  with caution and verify sender domains.\n\nSource:\n  Infosecurity Magazine, 10 December 2026;\n  Nestle statement, 10 December 2026\n\nLink:\n  https://www.infosecurity-magazine.com/news/nestl-confirms-cyber-incident/\n\n[5] TURNTAG malware targeted US water utilities\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          ICS malware, critical infrastructure\n\nWhat happened:\n  Dragos identified TURNTAG, the tenth known\n  ICS malware. In late July it targeted over\n  2,000 internet-exposed Rockwell controllers\n  in 24 countries, affecting over 100 US\n  water utilities.\n\nWhy it matters:\n  It needed no credentials or exploit. It\n  changed alarm, safety and operating settings\n  on 97% of accessed CompactLogix controllers.\n\nAction:\n  Watch: remove controllers from direct\n  internet access, segment OT networks, and\n  monitor who communicates with PLCs.\n\nSource:\n  BleepingComputer, 10 December 2026\n\nLink:\n  https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/\n\n[6] AI attacks hit 17 states' unemployment systems\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          AI-assisted attacks, fraud\n\nWhat happened:\n  AI attacks hit at least 17 US states'\n  unemployment systems over six days, forcing\n  at least seven portals offline. Texas was\n  among states with sites offline. Signs\n  included claims for deceased people and\n  changes to email and banking details.\n\nWhy it matters:\n  Speed suggests automation beyond human pace.\n  A federal criminal investigation is under way.\n\nAction:\n  Watch: if using Texas benefits services,\n  use official channels and check account\n  email and bank details for changes.\n\nSource:\n  Associated Press via Fast Company,\n  10 December 2026; CNN, 9-10 December 2026\n\nLink:\n  https://www.cnn.com/2026/12/09/us/ai-attacks-us-unemployment-intl-hnk?cid=external-feeds_iluminar_meta\n\n[7] Exposed server reveals 238 FortiGate breaches\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Ransomware, FortiGate\n\nWhat happened:\n  SOCRadar found an exposed ransomware staging\n  server revealing compromise of 238 FortiGate\n  firewalls in 27 countries, with stolen\n  configs, session cookies and credentials.\n  Backdoor names match earlier FortiOS\n  authentication-bypass exploitation.\n\nWhy it matters:\n  It shows how edge-device access is kept for\n  later ransomware and corporate network entry.\n\nAction:\n  Audit FortiGate admin accounts, rotate\n  credentials, and check for rogue accounts\n  and malicious automation stitches.\n\nSource:\n  BleepingComputer, December 2026,\n  reported within the last day\n\nLink:\n  https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/\n\n[8] Chaos ransomware network dismantled\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Ransomware enforcement\n\nWhat happened:\n  German police seized Chaos ransomware leak\n  and extortion sites. Four suspects were\n  arrested in Ukraine after 70 searches.\n  Chaos is linked to BlackSuit and Royal,\n  over 670 victims and about $370 million\n  in estimated damage.\n\nWhy it matters:\n  Rebranding did not evade investigators.\n  At least three suspects reportedly remain\n  at large, so the risk is not fully gone.\n\nAction:\n  Watch: keep backups isolated and tested;\n  a takedown does not delete stolen data.\n\nSource:\n  Reporting on German police announcement,\n  8 December 2026, updated 10 December 2026\n\nLink:\n  https://securitynews.ch/news/german-police-dismantle-chaos-ransomware-network-in-operation-checkmate-four-arrested-in-ukraine/print\n\n============================================================\nBOTTOM LINE\n============================================================\n- Patch IIS, Fortinet and Cisco first; all\n  three flaws are actively exploited.\n- Edge devices and exposed controllers remain\n  the fastest route into networks.\n- Watch for Nestle-themed phishing and for\n  further AI-driven fraud against benefits.\n\n------------------------------------------------------------"
+}

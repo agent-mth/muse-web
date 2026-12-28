@@ -1,0 +1,145 @@
+{
+  "section": "bangladesh",
+  "sectionLabel": "Bangladesh",
+  "date": "2026-12-15",
+  "publishedLabel": "Wednesday, 16 December 2026",
+  "kind": "full",
+  "tldr": [
+    "A KNF member was killed and a BGB member wounded in fresh clashes; the three hostages are still held.",
+    "Security is at its highest ahead of Victory Day, with Sheikh Hasina's return window opening today.",
+    "The government kept its 6.5% growth target despite outside forecasts below 4%, and cut development spending by Tk 60,000 crore.",
+    "Bangladesh opened exploratory FTA talks with the EU in Brussels to protect post-LDC market access.",
+    "Dengue toll reached 554, with 585 more hospitalised."
+  ],
+  "contents": [
+    "KNF clash kills one, hostages still held",
+    "Victory Day security; Hasina return window opens",
+    "PM urges BNP restraint, defends sovereignty",
+    "Growth target kept; ADP cut; 21 projects approved",
+    "Bangladesh-EU FTA exploratory talks begin",
+    "Maldives direct cargo shipping deal signed",
+    "Law minister pledges zero tolerance on disappearances",
+    "Dengue toll 554; Dhaka fog and unhealthy air"
+  ],
+  "items": [
+    {
+      "n": 1,
+      "headline": "KNF clash kills one, hostages still held",
+      "priority": "HIGH",
+      "topic": "Public safety / Hill Tracts",
+      "what": "A Kuki-Chin National Front member was killed in an Army operation in Ruma, Bandarban on 15 December, ISPR said, with arms recovered and the raid ongoing. Earlier, BGB Lance Naik Muminul Islam was shot in the hand in a joint patrol clash near the 3 December ambush site and airlifted to Chattogram CMH. The three hostages remain held; talks are stalled over the KNF demand to free 76 Bawm detainees, and the ICRC urged their safe return. Three KNF-linked detainees separately secured bail on Tuesday.",
+      "why": "The crisis turned violent again while Dhaka presses an undisclosed deadline, raising risk to hostages.",
+      "watchLabel": "Watch",
+      "watch": "Any hostage release, ICRC role, or further clashes.",
+      "source": "The Business Standard, 15 December 2026",
+      "links": [
+        "https://www.tbsnews.net/bangladesh/knf-member-killed-army-operation-bandarbans-ruma-raid-ongoing-ispr-1634306"
+      ]
+    },
+    {
+      "n": 2,
+      "headline": "Victory Day security; Hasina return window opens",
+      "priority": "HIGH",
+      "topic": "Politics / security",
+      "what": "Bangladesh stepped up border patrols on Wednesday ahead of ousted PM Sheikh Hasina's planned return. She first named 16 December, Victory Day, then said sometime before 31 December, possibly by land. Police said over 11,000 Awami League activists were arrested in November; security is tightened around government buildings and diplomatic areas, with the Special Response Battalion at highest alert.",
+      "why": "No date or route is confirmed, but the return claim is driving a nationwide security operation.",
+      "watchLabel": "Watch",
+      "watch": "Victory Day events today and any confirmed movement or fresh sabotage incidents.",
+      "source": "Arab News / AFP, 16 December 2026",
+      "links": [
+        "https://www.arabnews.com/world/bangladesh-boosts-security-ahead-of-ex-pm-hasinas-planned-return-3016641"
+      ]
+    },
+    {
+      "n": 3,
+      "headline": "PM urges BNP restraint, defends sovereignty",
+      "priority": "MEDIUM",
+      "topic": "Politics",
+      "what": "At a BNP Victory Day discussion in Dhaka on 15 December, PM Tarique Rahman urged party leaders and activists to shed ruling-party privilege, obey the law and exercise self-restraint to keep public trust. He also accused opponents who fled abroad of threatening Bangladeshis with that country's military.",
+      "why": "It sets the government's tone for Victory Day: discipline at home, sovereignty against outside pressure and the Hasina return campaign.",
+      "watchLabel": "Watch",
+      "watch": "Whether BNP discipline holds during December rallies.",
+      "source": "The Business Standard, 15 December 2026, 7:20 pm; Prothom Alo, 15 December 2026, 9:11 pm",
+      "links": [
+        "https://www.tbsnews.net/bangladesh/politics/pm-urges-bnp-men-shun-ruling-party-attitude-abide-law-and-exercise-self"
+      ]
+    },
+    {
+      "n": 4,
+      "headline": "Growth target kept; ADP cut; 21 projects approved",
+      "priority": "HIGH",
+      "topic": "Economy",
+      "what": "The government retained its 6.5% FY27 growth target and 7.5% inflation goal despite ADB, World Bank and IMF forecasts below 4%. The Annual Development Programme was cut by Tk 60,000 crore, mainly toward power and energy subsidies, keeping the overall budget at Tk 938,000 crore. Ecnec approved 21 projects worth Tk 53,525 crore. Bangladesh Bank also eased lending curbs on four state banks to help revive closed industries.",
+      "why": "Dhaka is betting on a rebound outsiders do not see; targets may be reviewed in March or April.",
+      "watchLabel": "Watch",
+      "watch": "Inflation, private credit, and any policy-rate cut.",
+      "source": "The Daily Star, 15 December 2026",
+      "links": [
+        "https://www.thedailystar.net/business/news/top-business-news-developments-december-15-4361626"
+      ]
+    },
+    {
+      "n": 5,
+      "headline": "Bangladesh-EU FTA exploratory talks begin",
+      "priority": "MEDIUM",
+      "topic": "Trade",
+      "what": "Bangladesh and the EU began three-day exploratory talks in Brussels on 15 December on a possible free trade agreement, running to 17 December. Day one covered rules of origin and market access; later days cover sustainability, intellectual property, procurement and technical barriers.",
+      "why": "Bangladesh now has duty-free EU access under Everything But Arms; an FTA is meant to protect exports after LDC graduation preferences end.",
+      "watchLabel": "Watch",
+      "watch": "Whether talks produce a framework for formal negotiations, expected over many rounds.",
+      "source": "The Business Standard, 15 December 2026",
+      "links": [
+        "https://www.tbsnews.net/foreign-policy/bangladesh-eu-begin-fta-exploratory-talks-brussels-today-1633456"
+      ]
+    },
+    {
+      "n": 6,
+      "headline": "Maldives direct cargo shipping deal signed",
+      "priority": "LOW",
+      "topic": "Trade / Maldives",
+      "what": "Bangladesh and the Maldives signed a deal to launch direct cargo shipping, cutting transit time and costs and boosting exports without transshipment, The Daily Star reported on 15 December. It follows the Maldives president's state visit this week.",
+      "why": "A practical follow-through from the visit's MoUs, aimed at raising bilateral trade.",
+      "watchLabel": "Watch",
+      "watch": "When the direct service actually starts.",
+      "source": "The Daily Star, 15 December 2026",
+      "links": [
+        "https://www.thedailystar.net/business/news/top-business-news-developments-december-15-4361626"
+      ]
+    },
+    {
+      "n": 7,
+      "headline": "Law minister pledges zero tolerance on disappearances",
+      "priority": "MEDIUM",
+      "topic": "Human rights",
+      "what": "Law Minister Md Asaduzzaman said on 15 December the government has zero tolerance for enforced disappearances and extrajudicial killings, and will pursue trials for rights violations. He said an independent investigation into the alleged disappearance of Miraj Sheikh of Bagerhat is under way, and a Human Rights Commission search process begins in the last week of December.",
+      "why": "It is a public test of the new government's rights commitments in a live disappearance allegation.",
+      "watchLabel": "Watch",
+      "watch": "Findings on Miraj Sheikh and commission appointments.",
+      "source": "The Business Standard, 15 December 2026, 10:00 pm",
+      "links": [
+        "https://www.tbsnews.net/bangladesh/law-minister-pledges-zero-tolerance-enforced-disappearances-extrajudicial-killings"
+      ]
+    },
+    {
+      "n": 8,
+      "headline": "Dengue toll 554; Dhaka fog and unhealthy air",
+      "priority": "MEDIUM",
+      "topic": "Health / weather",
+      "what": "One more dengue patient died and 585 were hospitalised in the 24 hours to 8 am on 15 December, DGHS reported, taking this year's toll to 554 deaths and 192,125 hospital admissions. Dhaka division had the most new admissions. Dhaka woke on Victory Day to fog at about 14C, with air quality unhealthy (AQI 193), clearing to a high near 23C.",
+      "why": "Dengue remains severe well into December, and fog plus poor air affect travel and health in the capital.",
+      "watchLabel": "Watch",
+      "watch": "Daily DGHS counts and morning fog on roads/rivers.",
+      "source": "DGHS via The Financial Post, 15 December 2026; weather.com, 16 December 2026",
+      "links": [
+        "https://www.thefinancialpostbd.com/news/8689"
+      ]
+    }
+  ],
+  "bottomLine": [
+    "============================================================",
+    "The Hill Tracts hostage crisis escalated again, with one KNF member dead and no release yet.",
+    "Victory Day opens under maximum security as Hasina's stated return window begins, with nothing confirmed.",
+    "Economically, Dhaka kept ambitious targets, cut development spending, and opened EU trade talks to protect future export access."
+  ],
+  "fullText": "============================================================\n[M] NEWS UPDATE\nBangladesh\n============================================================\n\nDhaka: Wednesday, 16 December 2026, 8:00 am\nTexas: Tuesday, 15 December 2026, 8:00 pm\n\n------------------------------------------------------------\nTL;DR\n------------------------------------------------------------\n1. A KNF member was killed and a BGB member wounded\n   in fresh clashes; the three hostages are still held.\n2. Security is at its highest ahead of Victory Day,\n   with Sheikh Hasina's return window opening today.\n3. The government kept its 6.5% growth target despite\n   outside forecasts below 4%, and cut development\n   spending by Tk 60,000 crore.\n4. Bangladesh opened exploratory FTA talks with the EU\n   in Brussels to protect post-LDC market access.\n5. Dengue toll reached 554, with 585 more hospitalised.\n\n------------------------------------------------------------\nCONTENTS\n------------------------------------------------------------\nA. Bangladesh\n   1. KNF clash kills one, hostages still held\n   2. Victory Day security; Hasina return window opens\n   3. PM urges BNP restraint, defends sovereignty\n   4. Growth target kept; ADP cut; 21 projects approved\n   5. Bangladesh-EU FTA exploratory talks begin\n   6. Maldives direct cargo shipping deal signed\n   7. Law minister pledges zero tolerance on disappearances\n   8. Dengue toll 554; Dhaka fog and unhealthy air\n\n============================================================\nA. BANGLADESH\n============================================================\n\n[1] KNF clash kills one, hostages still held\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Public safety / Hill Tracts\n\nWhat happened:\n  A Kuki-Chin National Front member was killed in an\n  Army operation in Ruma, Bandarban on 15 December,\n  ISPR said, with arms recovered and the raid ongoing.\n  Earlier, BGB Lance Naik Muminul Islam was shot in\n  the hand in a joint patrol clash near the 3 December\n  ambush site and airlifted to Chattogram CMH.\n  The three hostages remain held; talks are stalled\n  over the KNF demand to free 76 Bawm detainees, and\n  the ICRC urged their safe return. Three KNF-linked\n  detainees separately secured bail on Tuesday.\n\nWhy it matters:\n  The crisis turned violent again while Dhaka presses\n  an undisclosed deadline, raising risk to hostages.\n\nWatch:\n  Any hostage release, ICRC role, or further clashes.\n\nSource:\n  The Business Standard, 15 December 2026\n\nLink:\n  https://www.tbsnews.net/bangladesh/knf-member-killed-army-operation-bandarbans-ruma-raid-ongoing-ispr-1634306\n\n[2] Victory Day security; Hasina return window opens\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Politics / security\n\nWhat happened:\n  Bangladesh stepped up border patrols on Wednesday\n  ahead of ousted PM Sheikh Hasina's planned return.\n  She first named 16 December, Victory Day, then said\n  sometime before 31 December, possibly by land.\n  Police said over 11,000 Awami League activists were\n  arrested in November; security is tightened around\n  government buildings and diplomatic areas, with the\n  Special Response Battalion at highest alert.\n\nWhy it matters:\n  No date or route is confirmed, but the return claim\n  is driving a nationwide security operation.\n\nWatch:\n  Victory Day events today and any confirmed movement\n  or fresh sabotage incidents.\n\nSource:\n  Arab News / AFP, 16 December 2026\n\nLink:\n  https://www.arabnews.com/world/bangladesh-boosts-security-ahead-of-ex-pm-hasinas-planned-return-3016641\n\n[3] PM urges BNP restraint, defends sovereignty\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Politics\n\nWhat happened:\n  At a BNP Victory Day discussion in Dhaka on\n  15 December, PM Tarique Rahman urged party leaders\n  and activists to shed ruling-party privilege, obey\n  the law and exercise self-restraint to keep public\n  trust. He also accused opponents who fled abroad of\n  threatening Bangladeshis with that country's military.\n\nWhy it matters:\n  It sets the government's tone for Victory Day:\n  discipline at home, sovereignty against outside\n  pressure and the Hasina return campaign.\n\nWatch:\n  Whether BNP discipline holds during December rallies.\n\nSource:\n  The Business Standard, 15 December 2026, 7:20 pm;\n  Prothom Alo, 15 December 2026, 9:11 pm\n\nLink:\n  https://www.tbsnews.net/bangladesh/politics/pm-urges-bnp-men-shun-ruling-party-attitude-abide-law-and-exercise-self\n\n[4] Growth target kept; ADP cut; 21 projects approved\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Economy\n\nWhat happened:\n  The government retained its 6.5% FY27 growth target\n  and 7.5% inflation goal despite ADB, World Bank and\n  IMF forecasts below 4%. The Annual Development\n  Programme was cut by Tk 60,000 crore, mainly toward\n  power and energy subsidies, keeping the overall\n  budget at Tk 938,000 crore.\n  Ecnec approved 21 projects worth Tk 53,525 crore.\n  Bangladesh Bank also eased lending curbs on four\n  state banks to help revive closed industries.\n\nWhy it matters:\n  Dhaka is betting on a rebound outsiders do not see;\n  targets may be reviewed in March or April.\n\nWatch:\n  Inflation, private credit, and any policy-rate cut.\n\nSource:\n  The Daily Star, 15 December 2026\n\nLink:\n  https://www.thedailystar.net/business/news/top-business-news-developments-december-15-4361626\n\n[5] Bangladesh-EU FTA exploratory talks begin\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Trade\n\nWhat happened:\n  Bangladesh and the EU began three-day exploratory\n  talks in Brussels on 15 December on a possible free\n  trade agreement, running to 17 December. Day one\n  covered rules of origin and market access; later\n  days cover sustainability, intellectual property,\n  procurement and technical barriers.\n\nWhy it matters:\n  Bangladesh now has duty-free EU access under\n  Everything But Arms; an FTA is meant to protect\n  exports after LDC graduation preferences end.\n\nWatch:\n  Whether talks produce a framework for formal\n  negotiations, expected over many rounds.\n\nSource:\n  The Business Standard, 15 December 2026\n\nLink:\n  https://www.tbsnews.net/foreign-policy/bangladesh-eu-begin-fta-exploratory-talks-brussels-today-1633456\n\n[6] Maldives direct cargo shipping deal signed\n------------------------------------------------------------\nPriority:       LOW\nTopic:          Trade / Maldives\n\nWhat happened:\n  Bangladesh and the Maldives signed a deal to launch\n  direct cargo shipping, cutting transit time and\n  costs and boosting exports without transshipment,\n  The Daily Star reported on 15 December. It follows\n  the Maldives president's state visit this week.\n\nWhy it matters:\n  A practical follow-through from the visit's MoUs,\n  aimed at raising bilateral trade.\n\nWatch:\n  When the direct service actually starts.\n\nSource:\n  The Daily Star, 15 December 2026\n\nLink:\n  https://www.thedailystar.net/business/news/top-business-news-developments-december-15-4361626\n\n[7] Law minister pledges zero tolerance on disappearances\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Human rights\n\nWhat happened:\n  Law Minister Md Asaduzzaman said on 15 December the\n  government has zero tolerance for enforced\n  disappearances and extrajudicial killings, and will\n  pursue trials for rights violations. He said an\n  independent investigation into the alleged\n  disappearance of Miraj Sheikh of Bagerhat is under\n  way, and a Human Rights Commission search process\n  begins in the last week of December.\n\nWhy it matters:\n  It is a public test of the new government's rights\n  commitments in a live disappearance allegation.\n\nWatch:\n  Findings on Miraj Sheikh and commission appointments.\n\nSource:\n  The Business Standard, 15 December 2026, 10:00 pm\n\nLink:\n  https://www.tbsnews.net/bangladesh/law-minister-pledges-zero-tolerance-enforced-disappearances-extrajudicial-killings\n\n[8] Dengue toll 554; Dhaka fog and unhealthy air\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Health / weather\n\nWhat happened:\n  One more dengue patient died and 585 were\n  hospitalised in the 24 hours to 8 am on 15 December,\n  DGHS reported, taking this year's toll to 554 deaths\n  and 192,125 hospital admissions. Dhaka division had\n  the most new admissions.\n  Dhaka woke on Victory Day to fog at about 14C, with\n  air quality unhealthy (AQI 193), clearing to a high\n  near 23C.\n\nWhy it matters:\n  Dengue remains severe well into December, and fog\n  plus poor air affect travel and health in the capital.\n\nWatch:\n  Daily DGHS counts and morning fog on roads/rivers.\n\nSource:\n  DGHS via The Financial Post, 15 December 2026;\n  weather.com, 16 December 2026\n\nLink:\n  https://www.thefinancialpostbd.com/news/8689\n\n============================================================\nBOTTOM LINE\n============================================================\n- The Hill Tracts hostage crisis escalated again, with\n  one KNF member dead and no release yet.\n- Victory Day opens under maximum security as Hasina's\n  stated return window begins, with nothing confirmed.\n- Economically, Dhaka kept ambitious targets, cut\n  development spending, and opened EU trade talks to\n  protect future export access.\n\n------------------------------------------------------------"
+}

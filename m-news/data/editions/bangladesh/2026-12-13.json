@@ -1,0 +1,163 @@
+{
+  "section": "bangladesh",
+  "sectionLabel": "Bangladesh",
+  "date": "2026-12-13",
+  "publishedLabel": "Monday, 14 December 2026",
+  "kind": "full",
+  "tldr": [
+    "A banned Awami League half-day lockdown on Sunday brought 129 BGB platoons onto the streets, suspended Padma Bridge bus services to 11 districts, and saw two crude bombs explode inside the Secretariat. No casualties were reported there.",
+    "Prime Minister Tarique Rahman urged people in Chattogram to unite in a revolt against fascism and for democracy.",
+    "The KNF says its three hostages are safe but will not free them unless 76 detained Bawm people are released; the ICRC confirmed receiving its letter.",
+    "Maldives President Mohamed Muizzu arrived in Dhaka for a three-day state visit, with official talks scheduled for Monday.",
+    "Bangladesh Bank signalled a further policy-rate cut, while Dhaka prepared for a January US tariff hearing that could raise duties sharply."
+  ],
+  "contents": [
+    "Lockdown Sunday: 129 BGB platoons, Secretariat blasts",
+    "Tarique calls for revolt against fascism",
+    "KNF insists on 76 detainees for three hostages",
+    "Maldives president arrives for state visit",
+    "Central bank signals further policy-rate cut",
+    "Government prepares for US tariff hearing",
+    "Government, opposition weigh reform compromise",
+    "Dengue death toll reaches 550 this year",
+    "Fog and winter rain darken Dhaka; cold may deepen"
+  ],
+  "items": [
+    {
+      "n": 1,
+      "headline": "Lockdown Sunday: 129 BGB platoons, Secretariat blasts",
+      "priority": "HIGH",
+      "topic": "Public safety / politics",
+      "what": "Bus services across 11 southern and southwestern districts via the Padma Bridge were suspended on Sunday after the banned Awami League called a half-day lockdown. Border Guard Bangladesh deployed 129 platoons across Dhaka and eight districts. Separately, two crude bombs exploded inside the Secretariat in the early afternoon; no casualties were reported. Energy Minister Iqbal Hasan Mahmud Tuku said the BNP would not need police help to rein in the Awami League.",
+      "why": "Sunday showed both the scale of the security deployment and its limits, with blasts inside the seat of government a day after five crude-bomb explosions in Dhaka. Sheikh Hasina has said she will return sometime after 16 December and before 31 December, keeping tension high.",
+      "watchLabel": "Watch",
+      "watch": "Police attribution and arrests for the Secretariat blasts, and any further lockdowns or violence around Victory Day on 16 December.",
+      "source": "Business Standard, 13 December 2026; The Business Standard, 13 December 2026, 2:10 PM",
+      "links": [
+        "https://www.business-standard.com/world-news/bangladesh-minister-says-bnp-can-contain-hasina-s-party-without-police-126121300921_1.html",
+        "https://www.tbsnews.net/bangladesh/crude-bomb-explodes-near-secretariat-gate-2-1631611"
+      ]
+    },
+    {
+      "n": 2,
+      "headline": "Tarique calls for revolt against fascism",
+      "priority": "HIGH",
+      "topic": "Politics / government",
+      "what": "Prime Minister and BNP Chairman Tarique Rahman told a public programme in Chattogram on Sunday that democracy-loving people should unite against fascism, declaring a revolt against those he blamed for arson, enforced disappearances, killings and looting. He said politics must centre on democracy and improving people's lives, not disappearances, killings or dummy elections. The programme distributed Family Cards and Farmers' Cards and honorariums to religious leaders.",
+      "why": "The speech sets the government's public line as unrest linked to Hasina's announced return grows: mobilisation against the old order, paired with welfare programmes for women, farmers and workers.",
+      "watchLabel": "Watch",
+      "watch": "Whether the rhetoric is followed by arrests, dialogue, or a harder security posture this week.",
+      "source": "The Daily Star, 13 December 2026, updated 9:19 PM",
+      "links": [
+        "https://www.thedailystar.net/news/politics/news/today-we-declare-our-revolt-against-fascism-and-stand-favour-democracy-4359991"
+      ]
+    },
+    {
+      "n": 3,
+      "headline": "KNF insists on 76 detainees for three hostages",
+      "priority": "HIGH",
+      "topic": "Chattogram Hill Tracts hostages",
+      "what": "The Kuki-Chin National Front said on Sunday evening that the three people it abducted in Rangamati on 3 December are safe and well, but ruled out an unconditional release. It insists 76 detained Bawm community members must be freed in exchange, even if the ICRC mediates. The ICRC confirmed on Sunday that it had received a copy of the KNF letter seeking its mediation. The government said it remains hopeful of a negotiated release.",
+      "why": "The public demand has not moved, so the BGB member and two civilian drivers remain in limbo eleven days after an ambush that killed four security personnel.",
+      "watchLabel": "Watch",
+      "watch": "Whether the ICRC agrees to mediate, and whether either side confirms any smaller exchange figure.",
+      "source": "bdnews24.com, 13 December 2026",
+      "links": [
+        "https://bdnews24.com/bangladesh/yd1ozghy42"
+      ]
+    },
+    {
+      "n": 4,
+      "headline": "Maldives president arrives for state visit",
+      "priority": "MEDIUM",
+      "topic": "Diplomacy",
+      "what": "Maldives President Mohamed Muizzu arrived in Dhaka at about 4pm on Sunday for a three-day state visit at Prime Minister Tarique Rahman's invitation, accompanied by First Lady Sajidha Mohamed and a delegation. Official talks with the prime minister are scheduled for Monday, and a Maldives-Bangladesh Business Forum is planned during the visit.",
+      "why": "It is the first state visit by a foreign head of state or government since the BNP-led government took office in February. Cooperation in trade, investment, tourism, education, human resources and maritime connectivity is on the agenda.",
+      "watchLabel": "Watch",
+      "watch": "Agreements or memorandums exchanged after Monday's talks, especially on labour and maritime links.",
+      "source": "The Business Standard, 13 December 2026, 8:20 PM; Presidency of the Maldives, 13 December 2026",
+      "links": [
+        "https://www.tbsnews.net/foreign-policy/muizzu-looks-open-new-chapter-bangladesh-maldives-relations-1632101",
+        "https://presidency.gov.mv/Press/Article/37896"
+      ]
+    },
+    {
+      "n": 5,
+      "headline": "Central bank signals further policy-rate cut",
+      "priority": "MEDIUM",
+      "topic": "Economy / banking",
+      "what": "Bangladesh Bank signalled on Sunday that it may cut the policy rate further to bring down borrowing costs and boost business. The rate stands at 9.50 percent after a cut from 10 percent in July, while lending rates hover around 14 to 15 percent. The central bank also warned banks against destabilising the foreign-exchange market. Point-to-point inflation eased to 7.97 percent in November, below 8 percent for the first time in 52 months.",
+      "why": "Cheaper money could help weak private investment, but only if banks actually lend and the taka stays steady.",
+      "watchLabel": "Watch",
+      "watch": "The next monetary-policy decision, lending rates, and any renewed pressure on the dollar.",
+      "source": "The Daily Star, 13 December 2026, updated 10:10 PM",
+      "links": [
+        "https://www.thedailystar.net/business/news/bb-signals-further-policy-rate-cut-boost-business-4360031"
+      ]
+    },
+    {
+      "n": 6,
+      "headline": "Government prepares for US tariff hearing",
+      "priority": "HIGH",
+      "topic": "Bangladesh-US trade",
+      "what": "The government is preparing for a US hearing from 25 January on a proposed tariff of up to 18 percent on Bangladeshi goods, Commerce Minister Khandakar Abdul Muktadir said. The proposal includes a 10 percent duty imposed in July, so the increase would be no more than eight percentage points, but the overall rate could reach 33.62 percent, compared with 25.62 percent now. Bangladesh must submit written comments and any request to testify by 5 January.",
+      "why": "Garments are at the centre of the US claim of excess manufacturing capacity. A higher duty would squeeze Bangladesh's main export sector and the jobs that depend on it.",
+      "watchLabel": "Watch",
+      "watch": "Dhaka's written submission by 5 January and any negotiation before the 25 January hearing.",
+      "source": "The Daily Star, 13 December 2026, updated 12:24 PM",
+      "links": [
+        "https://www.thedailystar.net/business/economy/news/govt-prepares-us-tariff-hearing-jan-25-4359161"
+      ]
+    },
+    {
+      "n": 7,
+      "headline": "Government, opposition weigh reform compromise",
+      "priority": "MEDIUM",
+      "topic": "Constitutional reform",
+      "what": "A compromise may be taking shape over constitutional reform, bdnews24.com reported, even as the Jamaat-led opposition says it has yet to hear a clear government proposal. At least six ministers and lawmakers have indicated openness to compromise, and the chief whip said opposition views would be considered before a bill reaches parliament. Jamaat wants the July National Charter implemented through a constitution reform council; the BNP favours amendments through the existing parliamentary process.",
+      "why": "This is the core post-uprising settlement question. The sides agree on several aims, including limiting a prime minister to two consecutive terms and protecting judicial independence, but not on the route or the upper house.",
+      "watchLabel": "Watch",
+      "watch": "A formal government proposal to the opposition and the special committee's draft, expected this month.",
+      "source": "bdnews24.com, 13 December 2026",
+      "links": [
+        "https://bdnews24.com/politics/kpj1ghpivz"
+      ]
+    },
+    {
+      "n": 8,
+      "headline": "Dengue death toll reaches 550 this year",
+      "priority": "MEDIUM",
+      "topic": "Public health",
+      "what": "Three more people died of dengue and 614 new patients were hospitalised in the 24 hours to 8am on Sunday, taking this year's death toll to 550, the Directorate General of Health Services said. Two deaths were in Barishal division and one in Chattogram. A total of 191,011 patients have been hospitalised this year, and 2,643 were still in hospital.",
+      "why": "Mid-December should be the season's tail, yet hundreds are still entering hospital each day, keeping pressure on wards across the country.",
+      "watchLabel": "Watch",
+      "watch": "Whether daily admissions fall steadily as colder weather arrives, and any official mosquito-control explanation for December transmission.",
+      "source": "The Business Standard, 13 December 2026, 5:50 PM",
+      "links": [
+        "https://www.tbsnews.net/bangladesh/health/dengue-death-toll-reaches-550-3-more-die-1631891"
+      ]
+    },
+    {
+      "n": 9,
+      "headline": "Fog and winter rain darken Dhaka; cold may deepen",
+      "priority": "MEDIUM",
+      "topic": "Weather",
+      "what": "Night-like darkness descended on parts of Dhaka early on Sunday afternoon as thick cloud, fog and winter rain cut visibility and forced motorists to switch on headlights. The Meteorological Department blamed a westerly disturbance, forecast moderate to heavy rain across almost all divisions, and said light drizzle may continue on Monday, with cold likely to intensify once the rain subsides. Dense fog also disrupted ferry services for about two hours on Sunday morning.",
+      "why": "Poor visibility and rain disrupted commuting and river transport, and a colder spell around 15-16 December would hit people without warm clothing or shelter hardest.",
+      "watchLabel": "Watch",
+      "watch": "Monday's rain, fog on roads and rivers, and how far night temperatures fall this week.",
+      "source": "The Business Standard, 13 December 2026, 2:50 PM; Dhaka Tribune, 13 December 2026, 8:55 PM",
+      "links": [
+        "https://www.tbsnews.net/bangladesh/why-night-gloom-descended-dhaka-midday-1631656",
+        "https://www.dhakatribune.com/bangladesh/dhaka/427473/dhaka-darkens-as-winter-rain-sweeps-country"
+      ]
+    }
+  ],
+  "bottomLine": [
+    "============================================================",
+    "Security dominates again: a lockdown, 129 BGB platoons, and blasts inside the Secretariat, with Victory Day and Hasina's announced return ahead.",
+    "Diplomacy and trade move in parallel: Muizzu's state visit on Monday, and a 5 January deadline to answer the proposed US tariff.",
+    "The KNF hostages, dengue admissions, and colder weather are the human stories to keep watching."
+  ],
+  "fullText": "============================================================\n[M] NEWS UPDATE\nBangladesh\n============================================================\n\nDhaka: Monday, 14 December 2026, 8:00 AM\nTexas: Sunday, 13 December 2026, 8:00 PM CST\n\n------------------------------------------------------------\nTL;DR\n------------------------------------------------------------\n1. A banned Awami League half-day lockdown on Sunday\n   brought 129 BGB platoons onto the streets, suspended\n   Padma Bridge bus services to 11 districts, and saw\n   two crude bombs explode inside the Secretariat.\n   No casualties were reported there.\n2. Prime Minister Tarique Rahman urged people in\n   Chattogram to unite in a revolt against fascism\n   and for democracy.\n3. The KNF says its three hostages are safe but will\n   not free them unless 76 detained Bawm people are\n   released; the ICRC confirmed receiving its letter.\n4. Maldives President Mohamed Muizzu arrived in Dhaka\n   for a three-day state visit, with official talks\n   scheduled for Monday.\n5. Bangladesh Bank signalled a further policy-rate\n   cut, while Dhaka prepared for a January US tariff\n   hearing that could raise duties sharply.\n\n------------------------------------------------------------\nCONTENTS\n------------------------------------------------------------\nA. Bangladesh\n   1. Lockdown Sunday: 129 BGB platoons, Secretariat blasts\n   2. Tarique calls for revolt against fascism\n   3. KNF insists on 76 detainees for three hostages\n   4. Maldives president arrives for state visit\n   5. Central bank signals further policy-rate cut\n   6. Government prepares for US tariff hearing\n   7. Government, opposition weigh reform compromise\n   8. Dengue death toll reaches 550 this year\n   9. Fog and winter rain darken Dhaka; cold may deepen\n\n============================================================\nA. BANGLADESH\n============================================================\n\n[1] Lockdown Sunday: 129 BGB platoons, Secretariat blasts\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Public safety / politics\n\nWhat happened:\n  Bus services across 11 southern and southwestern\n  districts via the Padma Bridge were suspended on\n  Sunday after the banned Awami League called a\n  half-day lockdown. Border Guard Bangladesh deployed\n  129 platoons across Dhaka and eight districts.\n  Separately, two crude bombs exploded inside the\n  Secretariat in the early afternoon; no casualties\n  were reported. Energy Minister Iqbal Hasan Mahmud\n  Tuku said the BNP would not need police help to\n  rein in the Awami League.\n\nWhy it matters:\n  Sunday showed both the scale of the security\n  deployment and its limits, with blasts inside the\n  seat of government a day after five crude-bomb\n  explosions in Dhaka. Sheikh Hasina has said she\n  will return sometime after 16 December and before\n  31 December, keeping tension high.\n\nWatch:\n  Police attribution and arrests for the Secretariat\n  blasts, and any further lockdowns or violence\n  around Victory Day on 16 December.\n\nSource:\n  Business Standard, 13 December 2026;\n  The Business Standard, 13 December 2026, 2:10 PM\n\nLink:\n  https://www.business-standard.com/world-news/bangladesh-minister-says-bnp-can-contain-hasina-s-party-without-police-126121300921_1.html\n  https://www.tbsnews.net/bangladesh/crude-bomb-explodes-near-secretariat-gate-2-1631611\n\n[2] Tarique calls for revolt against fascism\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Politics / government\n\nWhat happened:\n  Prime Minister and BNP Chairman Tarique Rahman told\n  a public programme in Chattogram on Sunday that\n  democracy-loving people should unite against\n  fascism, declaring a revolt against those he blamed\n  for arson, enforced disappearances, killings and\n  looting. He said politics must centre on democracy\n  and improving people's lives, not disappearances,\n  killings or dummy elections. The programme\n  distributed Family Cards and Farmers' Cards and\n  honorariums to religious leaders.\n\nWhy it matters:\n  The speech sets the government's public line as\n  unrest linked to Hasina's announced return grows:\n  mobilisation against the old order, paired with\n  welfare programmes for women, farmers and workers.\n\nWatch:\n  Whether the rhetoric is followed by arrests,\n  dialogue, or a harder security posture this week.\n\nSource:\n  The Daily Star, 13 December 2026, updated 9:19 PM\n\nLink:\n  https://www.thedailystar.net/news/politics/news/today-we-declare-our-revolt-against-fascism-and-stand-favour-democracy-4359991\n\n[3] KNF insists on 76 detainees for three hostages\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Chattogram Hill Tracts hostages\n\nWhat happened:\n  The Kuki-Chin National Front said on Sunday evening\n  that the three people it abducted in Rangamati on\n  3 December are safe and well, but ruled out an\n  unconditional release. It insists 76 detained Bawm\n  community members must be freed in exchange, even\n  if the ICRC mediates. The ICRC confirmed on Sunday\n  that it had received a copy of the KNF letter\n  seeking its mediation. The government said it\n  remains hopeful of a negotiated release.\n\nWhy it matters:\n  The public demand has not moved, so the BGB member\n  and two civilian drivers remain in limbo eleven\n  days after an ambush that killed four security\n  personnel.\n\nWatch:\n  Whether the ICRC agrees to mediate, and whether\n  either side confirms any smaller exchange figure.\n\nSource:\n  bdnews24.com, 13 December 2026\n\nLink:\n  https://bdnews24.com/bangladesh/yd1ozghy42\n\n[4] Maldives president arrives for state visit\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Diplomacy\n\nWhat happened:\n  Maldives President Mohamed Muizzu arrived in Dhaka\n  at about 4pm on Sunday for a three-day state visit\n  at Prime Minister Tarique Rahman's invitation,\n  accompanied by First Lady Sajidha Mohamed and a\n  delegation. Official talks with the prime minister\n  are scheduled for Monday, and a Maldives-Bangladesh\n  Business Forum is planned during the visit.\n\nWhy it matters:\n  It is the first state visit by a foreign head of\n  state or government since the BNP-led government\n  took office in February. Cooperation in trade,\n  investment, tourism, education, human resources\n  and maritime connectivity is on the agenda.\n\nWatch:\n  Agreements or memorandums exchanged after Monday's\n  talks, especially on labour and maritime links.\n\nSource:\n  The Business Standard, 13 December 2026, 8:20 PM;\n  Presidency of the Maldives, 13 December 2026\n\nLink:\n  https://www.tbsnews.net/foreign-policy/muizzu-looks-open-new-chapter-bangladesh-maldives-relations-1632101\n  https://presidency.gov.mv/Press/Article/37896\n\n[5] Central bank signals further policy-rate cut\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Economy / banking\n\nWhat happened:\n  Bangladesh Bank signalled on Sunday that it may cut\n  the policy rate further to bring down borrowing\n  costs and boost business. The rate stands at\n  9.50 percent after a cut from 10 percent in July,\n  while lending rates hover around 14 to 15 percent.\n  The central bank also warned banks against\n  destabilising the foreign-exchange market.\n  Point-to-point inflation eased to 7.97 percent in\n  November, below 8 percent for the first time in\n  52 months.\n\nWhy it matters:\n  Cheaper money could help weak private investment,\n  but only if banks actually lend and the taka stays\n  steady.\n\nWatch:\n  The next monetary-policy decision, lending rates,\n  and any renewed pressure on the dollar.\n\nSource:\n  The Daily Star, 13 December 2026, updated 10:10 PM\n\nLink:\n  https://www.thedailystar.net/business/news/bb-signals-further-policy-rate-cut-boost-business-4360031\n\n[6] Government prepares for US tariff hearing\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Bangladesh-US trade\n\nWhat happened:\n  The government is preparing for a US hearing from\n  25 January on a proposed tariff of up to 18 percent\n  on Bangladeshi goods, Commerce Minister Khandakar\n  Abdul Muktadir said. The proposal includes a\n  10 percent duty imposed in July, so the increase\n  would be no more than eight percentage points, but\n  the overall rate could reach 33.62 percent,\n  compared with 25.62 percent now. Bangladesh must\n  submit written comments and any request to testify\n  by 5 January.\n\nWhy it matters:\n  Garments are at the centre of the US claim of\n  excess manufacturing capacity. A higher duty would\n  squeeze Bangladesh's main export sector and the\n  jobs that depend on it.\n\nWatch:\n  Dhaka's written submission by 5 January and any\n  negotiation before the 25 January hearing.\n\nSource:\n  The Daily Star, 13 December 2026, updated 12:24 PM\n\nLink:\n  https://www.thedailystar.net/business/economy/news/govt-prepares-us-tariff-hearing-jan-25-4359161\n\n[7] Government, opposition weigh reform compromise\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Constitutional reform\n\nWhat happened:\n  A compromise may be taking shape over constitutional\n  reform, bdnews24.com reported, even as the Jamaat-led\n  opposition says it has yet to hear a clear government\n  proposal. At least six ministers and lawmakers have\n  indicated openness to compromise, and the chief whip\n  said opposition views would be considered before a\n  bill reaches parliament. Jamaat wants the July\n  National Charter implemented through a constitution\n  reform council; the BNP favours amendments through\n  the existing parliamentary process.\n\nWhy it matters:\n  This is the core post-uprising settlement question.\n  The sides agree on several aims, including limiting\n  a prime minister to two consecutive terms and\n  protecting judicial independence, but not on the\n  route or the upper house.\n\nWatch:\n  A formal government proposal to the opposition and\n  the special committee's draft, expected this month.\n\nSource:\n  bdnews24.com, 13 December 2026\n\nLink:\n  https://bdnews24.com/politics/kpj1ghpivz\n\n[8] Dengue death toll reaches 550 this year\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Public health\n\nWhat happened:\n  Three more people died of dengue and 614 new\n  patients were hospitalised in the 24 hours to\n  8am on Sunday, taking this year's death toll to\n  550, the Directorate General of Health Services\n  said. Two deaths were in Barishal division and\n  one in Chattogram. A total of 191,011 patients\n  have been hospitalised this year, and 2,643 were\n  still in hospital.\n\nWhy it matters:\n  Mid-December should be the season's tail, yet\n  hundreds are still entering hospital each day,\n  keeping pressure on wards across the country.\n\nWatch:\n  Whether daily admissions fall steadily as colder\n  weather arrives, and any official mosquito-control\n  explanation for December transmission.\n\nSource:\n  The Business Standard, 13 December 2026, 5:50 PM\n\nLink:\n  https://www.tbsnews.net/bangladesh/health/dengue-death-toll-reaches-550-3-more-die-1631891\n\n[9] Fog and winter rain darken Dhaka; cold may deepen\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Weather\n\nWhat happened:\n  Night-like darkness descended on parts of Dhaka\n  early on Sunday afternoon as thick cloud, fog and\n  winter rain cut visibility and forced motorists to\n  switch on headlights. The Meteorological Department\n  blamed a westerly disturbance, forecast moderate to\n  heavy rain across almost all divisions, and said\n  light drizzle may continue on Monday, with cold\n  likely to intensify once the rain subsides. Dense\n  fog also disrupted ferry services for about two\n  hours on Sunday morning.\n\nWhy it matters:\n  Poor visibility and rain disrupted commuting and\n  river transport, and a colder spell around\n  15-16 December would hit people without warm\n  clothing or shelter hardest.\n\nWatch:\n  Monday's rain, fog on roads and rivers, and how\n  far night temperatures fall this week.\n\nSource:\n  The Business Standard, 13 December 2026, 2:50 PM;\n  Dhaka Tribune, 13 December 2026, 8:55 PM\n\nLink:\n  https://www.tbsnews.net/bangladesh/why-night-gloom-descended-dhaka-midday-1631656\n  https://www.dhakatribune.com/bangladesh/dhaka/427473/dhaka-darkens-as-winter-rain-sweeps-country\n\n============================================================\nBOTTOM LINE\n============================================================\n- Security dominates again: a lockdown, 129 BGB\n  platoons, and blasts inside the Secretariat, with\n  Victory Day and Hasina's announced return ahead.\n- Diplomacy and trade move in parallel: Muizzu's\n  state visit on Monday, and a 5 January deadline\n  to answer the proposed US tariff.\n- The KNF hostages, dengue admissions, and colder\n  weather are the human stories to keep watching.\n\n------------------------------------------------------------"
+}

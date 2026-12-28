@@ -1,0 +1,159 @@
+{
+  "section": "cyber",
+  "sectionLabel": "Cyber security",
+  "date": "2026-12-16",
+  "publishedLabel": "Thursday, 17 December 2026",
+  "kind": "full",
+  "tldr": [
+    "Cisco disclosed a CVSS 10.0 ASA/FTD VPN flaw exploited since November; CISA deadline is 19 Dec.",
+    "CISA added 22 exploited flaws to KEV on 16 Dec, including FortiWeb, Veeam, SAP and Next.js.",
+    "Redis confirmed a CI compromise and replaced its package-signing key; 26 database backups were taken.",
+    "CERT-EU warned AI agents are now running intrusions largely on their own, with holiday risk rising."
+  ],
+  "contents": [
+    "Cisco ASA/FTD VPN flaw exploited, CVSS 10.0",
+    "CISA adds 22 exploited flaws to KEV",
+    "Redis confirms CI compromise, rotates key",
+    "CERT-EU: AI-driven attacks are here",
+    "Frontier: 742,000 bookings on attacker server",
+    "Trend Micro and Redsys breaches confirmed",
+    "GitLab patches critical ExifTool flaw",
+    "Omaha offices close after cyberattack",
+    "Czech ministry attack called systemic failure"
+  ],
+  "items": [
+    {
+      "n": 1,
+      "headline": "Cisco ASA/FTD VPN flaw exploited, CVSS 10.0",
+      "priority": "HIGH",
+      "topic": "CVE-2026-131524, firewall RCE",
+      "what": "Cisco disclosed on 16 Dec a heap overflow in the ASA and FTD VPN web server. An unauthenticated attacker can run code as root or crash the device. Cisco knew of active exploitation in November.",
+      "why": "The firewall itself is the target, and SSL VPN or IKEv2 remote access is usually internet-facing. Censys saw about 132,000 ASA/FTD hosts on 16 Dec.",
+      "watchLabel": "Action",
+      "watch": "Upgrade to the December fixed releases, not only the September hardening build, and hunt for compromise. CISA KEV deadline: 19 Dec 2026.",
+      "source": "Censys advisory, 16 Dec 2026; Cisco advisory cisco-sa-asaftd-vpn-rce-r4rHZ4QV",
+      "links": [
+        "https://censys.com/advisory/cve-2026-131524/"
+      ]
+    },
+    {
+      "n": 2,
+      "headline": "CISA adds 22 exploited flaws to KEV",
+      "priority": "HIGH",
+      "topic": "Known Exploited Vulnerabilities",
+      "what": "On 16 Dec CISA added 22 flaws with evidence of active exploitation. Named products include Cisco ASA/FTD, Fortinet FortiWeb CVE-2026-142383, Veeam Service Provider Console, SAP NetWeaver, F5 BIG-IP, Microsoft Windows and older Next.js, Zyxel, Tomcat, Chromium and Apple flaws.",
+      "why": "Several are edge or identity-adjacent systems. The older entries are a prompt to find forgotten, unpatched systems still exposed.",
+      "watchLabel": "Action",
+      "watch": "Check the full list against your asset inventory. Most federal deadlines are 19 Dec; a few are 30 Dec.",
+      "source": "CISA alert, 16 Dec 2026",
+      "links": [
+        "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog"
+      ]
+    },
+    {
+      "n": 3,
+      "headline": "Redis confirms CI compromise, rotates key",
+      "priority": "HIGH",
+      "topic": "Supply chain, GitHub Actions",
+      "what": "Redis confirmed on 16 Dec that an attacker entered a test-results service on 13 Dec, read stored credentials, then used compromised GitHub tokens on 14 Dec to add secret-dumping workflows. Backup data for 26 entry-level databases was taken.",
+      "why": "Workflows reached CI secrets and the package signing key was at risk, a classic supply-chain path from one weak service to trusted releases.",
+      "watchLabel": "Action",
+      "watch": "Redis revoked tokens, disabled Actions across 208 repos and replaced the signing key. Users should pin to pre-14 Dec releases until they verify the new APT/RPM keys from Redis directly.",
+      "source": "Redis statement via Corgea summary, 16 Dec 2026",
+      "links": [
+        "https://corgea.com/research/redis-ci-engineer-accounts-secret-dumping-workflows-december-2026"
+      ]
+    },
+    {
+      "n": 4,
+      "headline": "CERT-EU: AI-driven attacks are here",
+      "priority": "HIGH",
+      "topic": "AI agents, ARTEX",
+      "what": "CERT-EU warned on 16 Dec that attackers use agentic frameworks such as ARTEX, CyberStrikeAI, Cairn, PentAGI and HexStrike to run intrusions largely autonomously, from recon to data theft. It has handled a growing number since October.",
+      "why": "CERT-EU expects attacks on EU entities and their supply chain to increase over the holiday break, when staffing is thin. Krebs reported the same pattern: agents chain misconfigurations, exposed credentials and unpatched flaws at machine speed.",
+      "watchLabel": "Watch",
+      "watch": "Patch edge systems before breaks, remove exposed credentials, and watch partner/supplier portals and other peripheral systems agents probe first.",
+      "source": "CERT-EU, 16 Dec 2026",
+      "links": [
+        "https://cert.europa.eu/blog/close-the-doors-before-the-break"
+      ]
+    },
+    {
+      "n": 5,
+      "headline": "Frontier: 742,000 bookings on attacker server",
+      "priority": "MEDIUM",
+      "topic": "Airline data exposure",
+      "what": "Cybernews reported on 16 Dec that an attacker server found on 15 Sep held over 742,000 Frontier Airlines booking records from 2018 to Sep 2026, some with full payment card details, plus names, contacts, addresses and booking references.",
+      "why": "Card fraud and scams using real travel details are the main risks. Frontier had not confirmed the scope in the reporting checked; 742,000 is records, not necessarily individual passengers.",
+      "watchLabel": "Watch",
+      "watch": "Anyone who paid Frontier by card in that period should watch statements and treat booking-themed messages with suspicion.",
+      "source": "Cybernews, 16 Dec 2026, 13:00 UTC",
+      "links": [
+        "https://cybernews.com/security/frontier-airlines-booking-records-payment-card-exposure/"
+      ]
+    },
+    {
+      "n": 6,
+      "headline": "Trend Micro and Redsys breaches confirmed",
+      "priority": "MEDIUM",
+      "topic": "NemesIIS victim; payment cards",
+      "what": "Trend Micro disclosed on 15 Dec that NemesIIS CVE-2026-142748 was used on one Japan IIS server to steal partner-portal names, emails, usernames and passwords; passwords were reset. Spain processor Redsys confirmed a 30 Nov attack may have exposed about 500,000 cards, including numbers, expiry dates and CVV for manual entry.",
+      "why": "A security vendor was hit through the same IIS wave, and Redsys shows card data at processor scale. Redsys said no linked fraud was found yet.",
+      "watchLabel": "Action",
+      "watch": "Trend Micro partners should change reused portal passwords. IIS owners should confirm both the .NET and IIS fixes are installed and restarted.",
+      "source": "BleepingComputer reporting, 15-16 Dec 2026, summarised 16 Dec 2026",
+      "links": [
+        "https://threatfeed.cloudtrex.eu/article/2026-12-16-daily-brief-2026-12-16"
+      ]
+    },
+    {
+      "n": 7,
+      "headline": "GitLab patches critical ExifTool flaw",
+      "priority": "MEDIUM",
+      "topic": "CVE-2026-151084",
+      "what": "GitLab shipped 19.6.4, 19.5.11 and 19.4.13 for a critical ExifTool flaw. A crafted image could let a signed-in user who can upload images run code on self-managed GitLab. GitLab.com is patched.",
+      "why": "Open-signup instances are most exposed, because a new account may be enough to reach the upload path. No exploitation was reported in checks on 16 Dec.",
+      "watchLabel": "Action",
+      "watch": "Upgrade self-managed GitLab; self-compiled installs also need ExifTool 13.68 or later.",
+      "source": "The Hacker News, 16 Dec 2026",
+      "links": [
+        "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html"
+      ]
+    },
+    {
+      "n": 8,
+      "headline": "Omaha offices close after cyberattack",
+      "priority": "MEDIUM",
+      "topic": "Local government disruption",
+      "what": "Omaha and Douglas County closed health, general assistance and veterans offices on 16 Dec after an attack that began 13 Dec knocked out phones, computers and printers across shared IT systems. Police are booking suspects by hand; 911 works.",
+      "why": "One shared IT provider meant city and county services failed together. Officials gave no restoration date and did not say if data was taken or whether ransomware was involved.",
+      "watchLabel": "Watch",
+      "watch": "Restoration in stages over days or weeks, and any later disclosure on data theft or ransom.",
+      "source": "The Record reporting, 16 Dec 2026",
+      "links": [
+        "https://cyberattacktracker.com/hospital-school-city-cyberattacks/omaha-douglas-county-cyberattack-2026-12-13/"
+      ]
+    },
+    {
+      "n": 9,
+      "headline": "Czech ministry attack called systemic failure",
+      "priority": "MEDIUM",
+      "topic": "Government, long dwell time",
+      "what": "Czech PM Andrej Babis said on 16 Dec the Interior Ministry attack was a systemic failure. Entry was via a police union app account with a password from 2014; an earlier intrusion ran undetected from Oct 2023 to Feb 2025, with only 3 months of logs kept. Most public services are back.",
+      "why": "A forgotten third-party account and short log retention left investigators unable to say what was done for much of the intrusion. Full internal recovery could take months.",
+      "watchLabel": "Watch",
+      "watch": "Attribution, data impact, and whether account and logging reforms follow.",
+      "source": "The Record reporting, 16 Dec 2026",
+      "links": [
+        "https://www.cyberbreachnet.com/news/czech-pm-blames-years-of-security-failures-for-interior-ministry-cyberattack"
+      ]
+    }
+  ],
+  "bottomLine": [
+    "============================================================",
+    "Patch and hunt on Cisco ASA/FTD first, then work the 22-item CISA KEV list before 19 Dec.",
+    "AI agents are exploiting tech debt faster than holiday staffing can respond; close peripheral systems and exposed credentials now.",
+    "Supply-chain trust took another hit at Redis: verify signing keys before trusting new packages."
+  ],
+  "fullText": "============================================================\n[M] NEWS UPDATE\nCyber security\n============================================================\nDhaka: Thursday, 17 December 2026, 8:00 am\nTexas: Wednesday, 16 December 2026, 8:00 pm\n------------------------------------------------------------\nTL;DR\n------------------------------------------------------------\n1. Cisco disclosed a CVSS 10.0 ASA/FTD VPN flaw\n   exploited since November; CISA deadline is 19 Dec.\n2. CISA added 22 exploited flaws to KEV on 16 Dec,\n   including FortiWeb, Veeam, SAP and Next.js.\n3. Redis confirmed a CI compromise and replaced its\n   package-signing key; 26 database backups were taken.\n4. CERT-EU warned AI agents are now running intrusions\n   largely on their own, with holiday risk rising.\n------------------------------------------------------------\nCONTENTS\n------------------------------------------------------------\nA. Cyber security\n   1. Cisco ASA/FTD VPN flaw exploited, CVSS 10.0\n   2. CISA adds 22 exploited flaws to KEV\n   3. Redis confirms CI compromise, rotates key\n   4. CERT-EU: AI-driven attacks are here\n   5. Frontier: 742,000 bookings on attacker server\n   6. Trend Micro and Redsys breaches confirmed\n   7. GitLab patches critical ExifTool flaw\n   8. Omaha offices close after cyberattack\n   9. Czech ministry attack called systemic failure\n============================================================\nA. CYBER SECURITY\n============================================================\n[1] Cisco ASA/FTD VPN flaw exploited, CVSS 10.0\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          CVE-2026-131524, firewall RCE\nWhat happened:\n  Cisco disclosed on 16 Dec a heap overflow in the\n  ASA and FTD VPN web server. An unauthenticated\n  attacker can run code as root or crash the device.\n  Cisco knew of active exploitation in November.\nWhy it matters:\n  The firewall itself is the target, and SSL VPN or\n  IKEv2 remote access is usually internet-facing.\n  Censys saw about 132,000 ASA/FTD hosts on 16 Dec.\nAction:\n  Upgrade to the December fixed releases, not only\n  the September hardening build, and hunt for\n  compromise. CISA KEV deadline: 19 Dec 2026.\nSource:\n  Censys advisory, 16 Dec 2026; Cisco advisory\n  cisco-sa-asaftd-vpn-rce-r4rHZ4QV\nLink:\n  https://censys.com/advisory/cve-2026-131524/\n[2] CISA adds 22 exploited flaws to KEV\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Known Exploited Vulnerabilities\nWhat happened:\n  On 16 Dec CISA added 22 flaws with evidence of\n  active exploitation. Named products include Cisco\n  ASA/FTD, Fortinet FortiWeb CVE-2026-142383, Veeam\n  Service Provider Console, SAP NetWeaver, F5 BIG-IP,\n  Microsoft Windows and older Next.js, Zyxel,\n  Tomcat, Chromium and Apple flaws.\nWhy it matters:\n  Several are edge or identity-adjacent systems.\n  The older entries are a prompt to find forgotten,\n  unpatched systems still exposed.\nAction:\n  Check the full list against your asset inventory.\n  Most federal deadlines are 19 Dec; a few are 30 Dec.\nSource:\n  CISA alert, 16 Dec 2026\nLink:\n  https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog\n[3] Redis confirms CI compromise, rotates key\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Supply chain, GitHub Actions\nWhat happened:\n  Redis confirmed on 16 Dec that an attacker entered\n  a test-results service on 13 Dec, read stored\n  credentials, then used compromised GitHub tokens\n  on 14 Dec to add secret-dumping workflows.\n  Backup data for 26 entry-level databases was taken.\nWhy it matters:\n  Workflows reached CI secrets and the package\n  signing key was at risk, a classic supply-chain\n  path from one weak service to trusted releases.\nAction:\n  Redis revoked tokens, disabled Actions across 208\n  repos and replaced the signing key. Users should\n  pin to pre-14 Dec releases until they verify the\n  new APT/RPM keys from Redis directly.\nSource:\n  Redis statement via Corgea summary, 16 Dec 2026\nLink:\n  https://corgea.com/research/redis-ci-engineer-accounts-secret-dumping-workflows-december-2026\n[4] CERT-EU: AI-driven attacks are here\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          AI agents, ARTEX\nWhat happened:\n  CERT-EU warned on 16 Dec that attackers use\n  agentic frameworks such as ARTEX, CyberStrikeAI,\n  Cairn, PentAGI and HexStrike to run intrusions\n  largely autonomously, from recon to data theft.\n  It has handled a growing number since October.\nWhy it matters:\n  CERT-EU expects attacks on EU entities and their\n  supply chain to increase over the holiday break,\n  when staffing is thin. Krebs reported the same\n  pattern: agents chain misconfigurations, exposed\n  credentials and unpatched flaws at machine speed.\nWatch:\n  Patch edge systems before breaks, remove exposed\n  credentials, and watch partner/supplier portals\n  and other peripheral systems agents probe first.\nSource:\n  CERT-EU, 16 Dec 2026\nLink:\n  https://cert.europa.eu/blog/close-the-doors-before-the-break\n[5] Frontier: 742,000 bookings on attacker server\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Airline data exposure\nWhat happened:\n  Cybernews reported on 16 Dec that an attacker\n  server found on 15 Sep held over 742,000 Frontier\n  Airlines booking records from 2018 to Sep 2026,\n  some with full payment card details, plus names,\n  contacts, addresses and booking references.\nWhy it matters:\n  Card fraud and scams using real travel details are\n  the main risks. Frontier had not confirmed the\n  scope in the reporting checked; 742,000 is\n  records, not necessarily individual passengers.\nWatch:\n  Anyone who paid Frontier by card in that period\n  should watch statements and treat booking-themed\n  messages with suspicion.\nSource:\n  Cybernews, 16 Dec 2026, 13:00 UTC\nLink:\n  https://cybernews.com/security/frontier-airlines-booking-records-payment-card-exposure/\n[6] Trend Micro and Redsys breaches confirmed\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          NemesIIS victim; payment cards\nWhat happened:\n  Trend Micro disclosed on 15 Dec that NemesIIS\n  CVE-2026-142748 was used on one Japan IIS server\n  to steal partner-portal names, emails, usernames\n  and passwords; passwords were reset.\n  Spain processor Redsys confirmed a 30 Nov attack\n  may have exposed about 500,000 cards, including\n  numbers, expiry dates and CVV for manual entry.\nWhy it matters:\n  A security vendor was hit through the same IIS\n  wave, and Redsys shows card data at processor\n  scale. Redsys said no linked fraud was found yet.\nAction:\n  Trend Micro partners should change reused portal\n  passwords. IIS owners should confirm both the\n  .NET and IIS fixes are installed and restarted.\nSource:\n  BleepingComputer reporting, 15-16 Dec 2026,\n  summarised 16 Dec 2026\nLink:\n  https://threatfeed.cloudtrex.eu/article/2026-12-16-daily-brief-2026-12-16\n[7] GitLab patches critical ExifTool flaw\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          CVE-2026-151084\nWhat happened:\n  GitLab shipped 19.6.4, 19.5.11 and 19.4.13 for a\n  critical ExifTool flaw. A crafted image could let\n  a signed-in user who can upload images run code\n  on self-managed GitLab. GitLab.com is patched.\nWhy it matters:\n  Open-signup instances are most exposed, because a\n  new account may be enough to reach the upload path.\n  No exploitation was reported in checks on 16 Dec.\nAction:\n  Upgrade self-managed GitLab; self-compiled installs\n  also need ExifTool 13.68 or later.\nSource:\n  The Hacker News, 16 Dec 2026\nLink:\n  https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html\n[8] Omaha offices close after cyberattack\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Local government disruption\nWhat happened:\n  Omaha and Douglas County closed health, general\n  assistance and veterans offices on 16 Dec after\n  an attack that began 13 Dec knocked out phones,\n  computers and printers across shared IT systems.\n  Police are booking suspects by hand; 911 works.\nWhy it matters:\n  One shared IT provider meant city and county\n  services failed together. Officials gave no\n  restoration date and did not say if data was taken\n  or whether ransomware was involved.\nWatch:\n  Restoration in stages over days or weeks, and any\n  later disclosure on data theft or ransom.\nSource:\n  The Record reporting, 16 Dec 2026\nLink:\n  https://cyberattacktracker.com/hospital-school-city-cyberattacks/omaha-douglas-county-cyberattack-2026-12-13/\n[9] Czech ministry attack called systemic failure\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Government, long dwell time\nWhat happened:\n  Czech PM Andrej Babis said on 16 Dec the Interior\n  Ministry attack was a systemic failure. Entry was\n  via a police union app account with a password\n  from 2014; an earlier intrusion ran undetected\n  from Oct 2023 to Feb 2025, with only 3 months\n  of logs kept. Most public services are back.\nWhy it matters:\n  A forgotten third-party account and short log\n  retention left investigators unable to say what\n  was done for much of the intrusion. Full internal\n  recovery could take months.\nWatch:\n  Attribution, data impact, and whether account and\n  logging reforms follow.\nSource:\n  The Record reporting, 16 Dec 2026\nLink:\n  https://www.cyberbreachnet.com/news/czech-pm-blames-years-of-security-failures-for-interior-ministry-cyberattack\n============================================================\nBOTTOM LINE\n============================================================\n- Patch and hunt on Cisco ASA/FTD first, then work\n  the 22-item CISA KEV list before 19 Dec.\n- AI agents are exploiting tech debt faster than\n  holiday staffing can respond; close peripheral\n  systems and exposed credentials now.\n- Supply-chain trust took another hit at Redis:\n  verify signing keys before trusting new packages.\n------------------------------------------------------------"
+}

@@ -1,0 +1,128 @@
+{
+  "section": "cyber",
+  "sectionLabel": "Cyber security",
+  "date": "2026-12-11",
+  "publishedLabel": "Saturday, 12 December 2026",
+  "kind": "full",
+  "tldr": [
+    "CISA added the exploited Vite flaw CVE-2026-140097 to its KEV catalog on 11 December; federal deadline 14 December.",
+    "The September FBI portal breach affected at least 100,000 people, likely more.",
+    "Ryanair confirmed a third-party breach affecting about 500,000 customers.",
+    "AI-agent attacks feature heavily today: VAPOR PANDA / ARTEX and the AI Hulud worm."
+  ],
+  "contents": [
+    "Vite flaw exploited, added to CISA KEV",
+    "FBI breach scope: at least 100,000 people",
+    "Ryanair third-party breach: 500,000",
+    "VAPOR PANDA runs ARTEX against 290 orgs",
+    "AI Hulud turns agent configs into stealers",
+    "David Jones reports customer data leak",
+    "Arrest over stolen SBI customer data"
+  ],
+  "items": [
+    {
+      "n": 1,
+      "headline": "Vite flaw exploited, added to CISA KEV",
+      "priority": "HIGH",
+      "topic": "Actively exploited vulnerability",
+      "what": "CISA added CVE-2026-140097 (CVSS 9.1) in the Vite dev server to its Known Exploited Vulnerabilities catalog on 11 December. Unit 42 saw attackers use exposed dev servers to run commands and drop the Havoc C2 implant.",
+      "why": "Vite is behind a huge share of modern JavaScript projects. Any network-exposed dev server is a direct entry point.",
+      "watchLabel": "Action",
+      "watch": "Update Vite to 6.4.6, 7.3.8, 8.1.7, 8.2.5 or 8.3.7 (vite-plus 1.5.1), and never expose dev servers to the internet.",
+      "source": "The Hacker News / CISA KEV, 11 Dec 2026",
+      "links": [
+        "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
+      ]
+    },
+    {
+      "n": 2,
+      "headline": "FBI breach scope: at least 100,000 people",
+      "priority": "HIGH",
+      "topic": "Major breach / oversight",
+      "what": "A lawmaker said the September ShinyHunters hack of the FBI recruitment portal compromised personal data of at least 100,000 people, including White House staff, federal judges and congressional staff. The total will likely be higher.",
+      "why": "Security-clearance files could be used for blackmail or targeting. The flaw was reportedly left unpatched for over two months despite a CISA deadline.",
+      "watchLabel": "Action",
+      "watch": "Watch: congressional testimony demand and any FBI disclosure on the separate November NCIC database breach claim.",
+      "source": "TechCrunch, 10 Dec 2026, 1:09 pm PST; The Register, 11 Dec 2026",
+      "links": [
+        "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
+      ]
+    },
+    {
+      "n": 3,
+      "headline": "Ryanair third-party breach: 500,000",
+      "priority": "MEDIUM",
+      "topic": "Third-party data breach",
+      "what": "Ryanair confirmed on 11 December that a breach at third-party payment provider APEXX exposed names, contact details and booking references for about 500,000 customers. Payment data was not affected, and Ryanair's own systems were not hit.",
+      "why": "Names plus booking references are ideal material for convincing phishing and fake flight-change scams.",
+      "watchLabel": "Action",
+      "watch": "Watch: treat unexpected Ryanair emails or calls with suspicion; verify changes only in the official app or website.",
+      "source": "Reuters, 11 Dec 2026",
+      "links": [
+        "https://www.reuters.com/legal/litigation/ryanair-says-third-party-data-breach-affected-about-500000-customers-personal-2026-12-11/"
+      ]
+    },
+    {
+      "n": 4,
+      "headline": "VAPOR PANDA runs ARTEX against 290 orgs",
+      "priority": "HIGH",
+      "topic": "AI / agent security",
+      "what": "CrowdStrike reported a China-nexus actor, VAPOR PANDA, used the ARTEX agentic framework against about 290 organisations in nearly 60 countries. One operator sent about 200 short prompts; agents made at least 357,953 LLM calls across 9,068 sessions, deploying BLOODALCHEMY and other malware.",
+      "why": "Nine days of model use on one host cost an estimated $1,400-$2,800. Agentic intrusion is now cheap and parallel.",
+      "watchLabel": "Action",
+      "watch": "Watch: identity-layer controls, password- spray detection, and limits on risky device-code sign-in flows.",
+      "source": "Cyware daily briefing, 11 Dec 2026, summarising CrowdStrike, 10 Dec 2026",
+      "links": [
+        "https://www.cyware.com/resources/threat-briefings/daily-threat-briefing/cyware-daily-threat-intelligence-december-11-2026"
+      ]
+    },
+    {
+      "n": 5,
+      "headline": "AI Hulud turns agent configs into stealers",
+      "priority": "HIGH",
+      "topic": "AI coding-agent supply chain",
+      "what": "AIR Security disclosed AI Hulud, a Shai-Hulud worm variant using stolen GitHub tokens to plant malicious config files for Claude Code, Gemini CLI, Cursor and VS Code in victims' own repositories. About 385-400+ repositories across some 50 hijacked accounts were hit by 10 December.",
+      "why": "Agent config and hook files are now an attack surface: opening a repo in an agent can trigger credential theft.",
+      "watchLabel": "Action",
+      "watch": "Audit agent config files in repos you open, and rotate GitHub and cloud tokens if anything looks planted.",
+      "source": "AIR Security disclosure, 10 Dec 2026, reported 11 Dec 2026",
+      "links": [
+        "http://vibecoding.inc/articles/shai-hulud-worm-variant-ai-hulud-hits-ai-coding-agent-configs"
+      ]
+    },
+    {
+      "n": 6,
+      "headline": "David Jones reports customer data leak",
+      "priority": "MEDIUM",
+      "topic": "Retail data breach",
+      "what": "Australian retailer David Jones said on 11 December it is investigating unauthorised access to customer data: names, emails, postal addresses, phone numbers, dates of birth and historical purchase details. No credit card details were in the affected system.",
+      "why": "Date of birth plus contact and purchase history supports identity fraud and targeted phishing.",
+      "watchLabel": "Action",
+      "watch": "Watch: affected customers should expect phishing referencing real purchases.",
+      "source": "Reuters via MWC, 11 Dec 2026, 6:15 am CST",
+      "links": [
+        "https://cpanel.mwcradio.com/news/articles/2026/dec/11/australias-david-jones-reports-cyber-incident-affecting-customer-information/1562209/?refer-section=technology"
+      ]
+    },
+    {
+      "n": 7,
+      "headline": "Arrest over stolen SBI customer data",
+      "priority": "MEDIUM",
+      "topic": "Enforcement / data theft",
+      "what": "Maharashtra Cyber announced on 11 December the arrest of a 20-year-old student from Kerala accused of selling stolen State Bank of India customer data on the dark web and Telegram. Police said about 3.75 lakh records concerning nearly 3,500 customers were involved; the theft allegedly occurred 9-15 October.",
+      "why": "Bank customer data sold with an API for buyers shows how stolen records become a service for further fraud.",
+      "watchLabel": "Action",
+      "watch": "Watch: investigation into buyers and the original theft route inside SBI systems.",
+      "source": "The Hindu, 11 Dec 2026",
+      "links": [
+        "https://www.thehindu.com/news/cities/mumbai/kerala-student-held-for-selling-stolen-sbi-customer-data-on-dark-web-3500-customers-affected/article71804121.ece"
+      ]
+    }
+  ],
+  "bottomLine": [
+    "Patch exposed Vite dev servers now; exploitation is confirmed, not theoretical.",
+    "Two of today's biggest stories are about attacker AI agents, not defender AI.",
+    "Watch for phishing built on the Ryanair and David Jones customer data."
+  ],
+  "fullText": "============================================================\n[M] NEWS UPDATE\nCyber security\n============================================================\n\nDhaka: Saturday, 12 December 2026, 8:00 am\nTexas: Friday, 11 December 2026, 8:00 pm\n\n------------------------------------------------------------\nTL;DR\n------------------------------------------------------------\n1. CISA added the exploited Vite flaw\n   CVE-2026-140097 to its KEV catalog on\n   11 December; federal deadline 14 December.\n2. The September FBI portal breach affected\n   at least 100,000 people, likely more.\n3. Ryanair confirmed a third-party breach\n   affecting about 500,000 customers.\n4. AI-agent attacks feature heavily today:\n   VAPOR PANDA / ARTEX and the AI Hulud worm.\n\n------------------------------------------------------------\nCONTENTS\n------------------------------------------------------------\nA. Cyber security\n   1. Vite flaw exploited, added to CISA KEV\n   2. FBI breach scope: at least 100,000 people\n   3. Ryanair third-party breach: 500,000\n   4. VAPOR PANDA runs ARTEX against 290 orgs\n   5. AI Hulud turns agent configs into stealers\n   6. David Jones reports customer data leak\n   7. Arrest over stolen SBI customer data\n\n============================================================\nA. CYBER SECURITY\n============================================================\n\n[1] Vite flaw exploited, added to CISA KEV\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Actively exploited vulnerability\n\nWhat happened:\n  CISA added CVE-2026-140097 (CVSS 9.1) in\n  the Vite dev server to its Known Exploited\n  Vulnerabilities catalog on 11 December.\n  Unit 42 saw attackers use exposed dev\n  servers to run commands and drop the\n  Havoc C2 implant.\n\nWhy it matters:\n  Vite is behind a huge share of modern\n  JavaScript projects. Any network-exposed\n  dev server is a direct entry point.\n\nAction:\n  Update Vite to 6.4.6, 7.3.8, 8.1.7, 8.2.5\n  or 8.3.7 (vite-plus 1.5.1), and never\n  expose dev servers to the internet.\n\nSource:\n  The Hacker News / CISA KEV, 11 Dec 2026\n\nLink:\n  https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html\n\n[2] FBI breach scope: at least 100,000 people\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Major breach / oversight\n\nWhat happened:\n  A lawmaker said the September ShinyHunters\n  hack of the FBI recruitment portal\n  compromised personal data of at least\n  100,000 people, including White House\n  staff, federal judges and congressional\n  staff. The total will likely be higher.\n\nWhy it matters:\n  Security-clearance files could be used\n  for blackmail or targeting. The flaw was\n  reportedly left unpatched for over\n  two months despite a CISA deadline.\n\nAction:\n  Watch: congressional testimony demand\n  and any FBI disclosure on the separate\n  November NCIC database breach claim.\n\nSource:\n  TechCrunch, 10 Dec 2026, 1:09 pm PST;\n  The Register, 11 Dec 2026\n\nLink:\n  https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/\n\n[3] Ryanair third-party breach: 500,000\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Third-party data breach\n\nWhat happened:\n  Ryanair confirmed on 11 December that a\n  breach at third-party payment provider\n  APEXX exposed names, contact details and\n  booking references for about 500,000\n  customers. Payment data was not affected,\n  and Ryanair's own systems were not hit.\n\nWhy it matters:\n  Names plus booking references are ideal\n  material for convincing phishing and\n  fake flight-change scams.\n\nAction:\n  Watch: treat unexpected Ryanair emails\n  or calls with suspicion; verify changes\n  only in the official app or website.\n\nSource:\n  Reuters, 11 Dec 2026\n\nLink:\n  https://www.reuters.com/legal/litigation/ryanair-says-third-party-data-breach-affected-about-500000-customers-personal-2026-12-11/\n\n[4] VAPOR PANDA runs ARTEX against 290 orgs\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          AI / agent security\n\nWhat happened:\n  CrowdStrike reported a China-nexus actor,\n  VAPOR PANDA, used the ARTEX agentic\n  framework against about 290 organisations\n  in nearly 60 countries. One operator sent\n  about 200 short prompts; agents made at\n  least 357,953 LLM calls across 9,068\n  sessions, deploying BLOODALCHEMY and\n  other malware.\n\nWhy it matters:\n  Nine days of model use on one host cost\n  an estimated $1,400-$2,800. Agentic\n  intrusion is now cheap and parallel.\n\nAction:\n  Watch: identity-layer controls, password-\n  spray detection, and limits on risky\n  device-code sign-in flows.\n\nSource:\n  Cyware daily briefing, 11 Dec 2026,\n  summarising CrowdStrike, 10 Dec 2026\n\nLink:\n  https://www.cyware.com/resources/threat-briefings/daily-threat-briefing/cyware-daily-threat-intelligence-december-11-2026\n\n[5] AI Hulud turns agent configs into stealers\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          AI coding-agent supply chain\n\nWhat happened:\n  AIR Security disclosed AI Hulud, a\n  Shai-Hulud worm variant using stolen\n  GitHub tokens to plant malicious config\n  files for Claude Code, Gemini CLI, Cursor\n  and VS Code in victims' own repositories.\n  About 385-400+ repositories across some\n  50 hijacked accounts were hit by\n  10 December.\n\nWhy it matters:\n  Agent config and hook files are now an\n  attack surface: opening a repo in an\n  agent can trigger credential theft.\n\nAction:\n  Audit agent config files in repos you\n  open, and rotate GitHub and cloud tokens\n  if anything looks planted.\n\nSource:\n  AIR Security disclosure, 10 Dec 2026,\n  reported 11 Dec 2026\n\nLink:\n  http://vibecoding.inc/articles/shai-hulud-worm-variant-ai-hulud-hits-ai-coding-agent-configs\n\n[6] David Jones reports customer data leak\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Retail data breach\n\nWhat happened:\n  Australian retailer David Jones said on\n  11 December it is investigating\n  unauthorised access to customer data:\n  names, emails, postal addresses, phone\n  numbers, dates of birth and historical\n  purchase details. No credit card details\n  were in the affected system.\n\nWhy it matters:\n  Date of birth plus contact and purchase\n  history supports identity fraud and\n  targeted phishing.\n\nAction:\n  Watch: affected customers should expect\n  phishing referencing real purchases.\n\nSource:\n  Reuters via MWC, 11 Dec 2026, 6:15 am CST\n\nLink:\n  https://cpanel.mwcradio.com/news/articles/2026/dec/11/australias-david-jones-reports-cyber-incident-affecting-customer-information/1562209/?refer-section=technology\n\n[7] Arrest over stolen SBI customer data\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Enforcement / data theft\n\nWhat happened:\n  Maharashtra Cyber announced on\n  11 December the arrest of a 20-year-old\n  student from Kerala accused of selling\n  stolen State Bank of India customer data\n  on the dark web and Telegram. Police said\n  about 3.75 lakh records concerning nearly\n  3,500 customers were involved; the theft\n  allegedly occurred 9-15 October.\n\nWhy it matters:\n  Bank customer data sold with an API for\n  buyers shows how stolen records become\n  a service for further fraud.\n\nAction:\n  Watch: investigation into buyers and the\n  original theft route inside SBI systems.\n\nSource:\n  The Hindu, 11 Dec 2026\n\nLink:\n  https://www.thehindu.com/news/cities/mumbai/kerala-student-held-for-selling-stolen-sbi-customer-data-on-dark-web-3500-customers-affected/article71804121.ece\n\n============================================================\nBOTTOM LINE\n------------------------------------------------------------\n- Patch exposed Vite dev servers now;\n  exploitation is confirmed, not theoretical.\n- Two of today's biggest stories are about\n  attacker AI agents, not defender AI.\n- Watch for phishing built on the Ryanair\n  and David Jones customer data.\n\n------------------------------------------------------------"
+}

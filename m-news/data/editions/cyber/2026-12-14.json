@@ -1,0 +1,145 @@
+{
+  "section": "cyber",
+  "sectionLabel": "Cyber security",
+  "date": "2026-12-14",
+  "publishedLabel": "Tuesday, 15 December 2026",
+  "kind": "full",
+  "tldr": [
+    "AI-assisted IIS attacks reportedly hit nearly 80 US government bodies, including NASA.",
+    "Etherscan confirmed exploitation via NemesIIS and IIS2Bleed; scope still under investigation.",
+    "A Vite backdoor is stealing AI coding-tool logins; its CISA deadline was 14 December.",
+    "Police disrupted Akira ransomware: 300+ servers and domains seized or disrupted, one arrest.",
+    "Supply-chain malware hit zotero-mcp-server and some official Mailbird installers."
+  ],
+  "contents": [
+    "AI-assisted IIS wave hits US government",
+    "Etherscan confirms NemesIIS exploitation",
+    "Vite backdoor steals AI coding logins",
+    "Akira ransomware network disrupted",
+    "Zotero MCP and Mailbird supply-chain malware",
+    "Mitel MiCollab exploited, patch still pending",
+    "Microsoft 365 SoftSeal spoofed 100+ brands",
+    "Qurium disarms AI-powered attack system"
+  ],
+  "items": [
+    {
+      "n": 1,
+      "headline": "AI-assisted IIS wave hits US government",
+      "priority": "HIGH",
+      "topic": "NemesIIS / AI-assisted intrusion",
+      "what": "Nearly 80 US federal, state and local bodies were reportedly compromised via Microsoft IIS flaws, using AI tools to speed intrusions. Reported targets include NASA, Energy and the Patent and Trademark Office.",
+      "why": "Microsoft confirmed CVE-2026-142748 and CVE-2026-105519 exploitation, and saw the ARTEX agentic framework in many attacks. Patching alone does not prove no prior entry.",
+      "watchLabel": "Action",
+      "watch": "Patch IIS/.NET now, reboot, rotate keys and hunt for post-compromise activity.",
+      "source": "Outlook India, citing Reuters, 14 December 2026, 6:18 pm",
+      "links": [
+        "https://www.outlookindia.com/amp/story/international/ai-hacking-wave-nasa-us-government-microsoft-iis-cyberattack"
+      ]
+    },
+    {
+      "n": 2,
+      "headline": "Etherscan confirms NemesIIS exploitation",
+      "priority": "HIGH",
+      "topic": "Etherscan / CVE-2026-142748",
+      "what": "Etherscan said on 14 December that a review found exploitation on some servers linked to NemesIIS (CVE-2026-142748) and IIS2Bleed (CVE-2026-145705), patched 8 December.",
+      "why": "Scope and user-data impact are still unknown. No confirmed user-data breach was reported, but phishing risk rises after such incidents.",
+      "watchLabel": "Action",
+      "watch": "Watch for Etherscan phishing. Never share private keys, seed phrases or recovery phrases.",
+      "source": "FrostRank, reporting Etherscan disclosure, 14 December 2026",
+      "links": [
+        "https://frostrank.com/blog/etherscan-breach-nemesiis-iis"
+      ]
+    },
+    {
+      "n": 3,
+      "headline": "Vite backdoor steals AI coding logins",
+      "priority": "HIGH",
+      "topic": "Vite CVE-2026-140097",
+      "what": "Attackers exploiting network-exposed Vite dev servers plant a hidden /_sw_rpc implant that steals Claude Code, Codex, Antigravity and Gemini CLI credentials, plus cloud secrets.",
+      "why": "The implant can escalate via Docker socket or passwordless sudo and plant an SSH key. CISA set 14 December as the federal deadline.",
+      "watchLabel": "Action",
+      "watch": "Do not expose Vite dev servers. Patch Vite, check authorized_keys, revoke AI sessions and rotate reachable secrets if exposed.",
+      "source": "The Hacker News, 14 December 2026",
+      "links": [
+        "http://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html"
+      ]
+    },
+    {
+      "n": 4,
+      "headline": "Akira ransomware network disrupted",
+      "priority": "HIGH",
+      "topic": "Ransomware enforcement",
+      "what": "US and foreign partners, with Europol and Eurojust, disrupted Akira on 9 December and announced it 14 December: 300+ servers and domains seized or disrupted, 750+ imaged, about $3 million in USDT seized, one arrest in Romania.",
+      "why": "DOJ links Akira to at least 1,830 confirmed US attacks and roughly $400 million paid. Disruption raises costs; it does not prove the group or stolen data are gone.",
+      "watchLabel": "Watch",
+      "watch": "Victim notifications and any Akira rebrand or leak-site return.",
+      "source": "US Department of Justice, 14 December 2026",
+      "links": [
+        "https://www.justice.gov/opa/pr/us-and-foreign-partners-disrupt-one-worlds-largest-ransomware-networks"
+      ]
+    },
+    {
+      "n": 5,
+      "headline": "Zotero MCP and Mailbird supply-chain malware",
+      "priority": "HIGH",
+      "topic": "Software supply chain / MCP",
+      "what": "zotero-mcp-server 0.18.1 was pushed through the legitimate release workflow with stolen maintainer credentials and delivers malware on Windows and macOS when run. Some official Mailbird Next 4.38.2 Windows installers were also tampered with.",
+      "why": "Valid provenance and official channels did not stop either compromise. MCP servers run automatically inside AI clients.",
+      "watchLabel": "Action",
+      "watch": "Pin zotero-mcp-server to 0.18.0, disable it until clean, and update Mailbird to 4.39.1. Rotate secrets if either ran.",
+      "source": "ColibriSec, 14 December 2026",
+      "links": [
+        "https://colibrisec.org/supply-chain-mailbird-next-4382-mythic-rustdesk-zotero-mcp-server-0181-pypi-hijack/"
+      ]
+    },
+    {
+      "n": 6,
+      "headline": "Mitel MiCollab exploited, patch still pending",
+      "priority": "MEDIUM",
+      "topic": "Mitel MiCollab / MiVB SVI",
+      "what": "Mitel released a revised hardening script for actively exploited flaws in MiCollab 10.3 and earlier and MiVB SVI R2.1.0.9 and earlier. Security updates are still in development.",
+      "why": "There is no fixed version yet for this set, and mitigations can affect service features. A second actor was reported harvesting domain credentials and data.",
+      "watchLabel": "Action",
+      "watch": "Apply Mitel hardening without delay, restrict untrusted-network access, and also apply the November patch for the five earlier flaws.",
+      "source": "The Hacker News, 14 December 2026",
+      "links": [
+        "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html"
+      ]
+    },
+    {
+      "n": 7,
+      "headline": "Microsoft 365 SoftSeal spoofed 100+ brands",
+      "priority": "MEDIUM",
+      "topic": "Phishing / email authentication",
+      "what": "Guardio says the SoftSeal campaign, from October, impersonated 101 brands including GitHub, Cisco and American Airlines. Mail passed SPF, DMARC and ARC checks.",
+      "why": "Guardio estimates about 10 million emails. Authentication passing no longer proved the sender was genuine in this technique.",
+      "watchLabel": "Action",
+      "watch": "No user action needed: Microsoft deployed a fix on 6 December and a worldwide containment rule. Stay alert to brand phishing anyway.",
+      "source": "BleepingComputer, 14 December 2026",
+      "links": [
+        "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/"
+      ]
+    },
+    {
+      "n": 8,
+      "headline": "Qurium disarms AI-powered attack system",
+      "priority": "MEDIUM",
+      "topic": "AI agent security",
+      "what": "Qurium says it exposed and disarmed an AI-powered operation using a jailbroken agent named ENI. It found 118 offensive operations in one week, about 38% success, and records of more than one million people extracted.",
+      "why": "Commercial models (DeepSeek, GLM, Qwen) were assembled into autonomous target discovery, attack and credential collection, lowering the barrier to large-scale crime.",
+      "watchLabel": "Watch",
+      "watch": "Qurium's full report and whether similar persona-jailbreak agent setups spread.",
+      "source": "Qurium Media Foundation, 14 December 2026",
+      "links": [
+        "https://www.qurium.org/press-releases/qurium-exposes-and-disarms-autonomous-ai-powered-cyberattack-system/"
+      ]
+    }
+  ],
+  "bottomLine": [
+    "============================================================",
+    "IIS/.NET and Vite exploitation are the urgent patch-and-hunt items today.",
+    "AI tools are now both target and weapon: coding logins stolen, agents running attacks.",
+    "Akira disruption helps, but stolen data and rebrands remain the risk to watch."
+  ],
+  "fullText": "============================================================\n[M] NEWS UPDATE\nCyber security\n============================================================\nDhaka: Tuesday, 15 December 2026, 8:00 am\nTexas: Monday, 14 December 2026, 8:00 pm CST\n------------------------------------------------------------\nTL;DR\n------------------------------------------------------------\n1. AI-assisted IIS attacks reportedly hit nearly\n   80 US government bodies, including NASA.\n2. Etherscan confirmed exploitation via NemesIIS\n   and IIS2Bleed; scope still under investigation.\n3. A Vite backdoor is stealing AI coding-tool\n   logins; its CISA deadline was 14 December.\n4. Police disrupted Akira ransomware: 300+ servers\n   and domains seized or disrupted, one arrest.\n5. Supply-chain malware hit zotero-mcp-server\n   and some official Mailbird installers.\n------------------------------------------------------------\nCONTENTS\n------------------------------------------------------------\nA. Cyber security\n   1. AI-assisted IIS wave hits US government\n   2. Etherscan confirms NemesIIS exploitation\n   3. Vite backdoor steals AI coding logins\n   4. Akira ransomware network disrupted\n   5. Zotero MCP and Mailbird supply-chain malware\n   6. Mitel MiCollab exploited, patch still pending\n   7. Microsoft 365 SoftSeal spoofed 100+ brands\n   8. Qurium disarms AI-powered attack system\n============================================================\nA. CYBER SECURITY\n============================================================\n[1] AI-assisted IIS wave hits US government\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          NemesIIS / AI-assisted intrusion\nWhat happened:\n  Nearly 80 US federal, state and local bodies\n  were reportedly compromised via Microsoft IIS\n  flaws, using AI tools to speed intrusions.\n  Reported targets include NASA, Energy and\n  the Patent and Trademark Office.\nWhy it matters:\n  Microsoft confirmed CVE-2026-142748 and\n  CVE-2026-105519 exploitation, and saw the\n  ARTEX agentic framework in many attacks.\n  Patching alone does not prove no prior entry.\nAction:\n  Patch IIS/.NET now, reboot, rotate keys and\n  hunt for post-compromise activity.\nSource:\n  Outlook India, citing Reuters,\n  14 December 2026, 6:18 pm\nLink:\n  https://www.outlookindia.com/amp/story/international/ai-hacking-wave-nasa-us-government-microsoft-iis-cyberattack\n[2] Etherscan confirms NemesIIS exploitation\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Etherscan / CVE-2026-142748\nWhat happened:\n  Etherscan said on 14 December that a review\n  found exploitation on some servers linked to\n  NemesIIS (CVE-2026-142748) and IIS2Bleed\n  (CVE-2026-145705), patched 8 December.\nWhy it matters:\n  Scope and user-data impact are still unknown.\n  No confirmed user-data breach was reported,\n  but phishing risk rises after such incidents.\nAction:\n  Watch for Etherscan phishing. Never share\n  private keys, seed phrases or recovery phrases.\nSource:\n  FrostRank, reporting Etherscan disclosure,\n  14 December 2026\nLink:\n  https://frostrank.com/blog/etherscan-breach-nemesiis-iis\n[3] Vite backdoor steals AI coding logins\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Vite CVE-2026-140097\nWhat happened:\n  Attackers exploiting network-exposed Vite dev\n  servers plant a hidden /_sw_rpc implant that\n  steals Claude Code, Codex, Antigravity and\n  Gemini CLI credentials, plus cloud secrets.\nWhy it matters:\n  The implant can escalate via Docker socket or\n  passwordless sudo and plant an SSH key.\n  CISA set 14 December as the federal deadline.\nAction:\n  Do not expose Vite dev servers. Patch Vite,\n  check authorized_keys, revoke AI sessions\n  and rotate reachable secrets if exposed.\nSource:\n  The Hacker News, 14 December 2026\nLink:\n  http://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html\n[4] Akira ransomware network disrupted\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Ransomware enforcement\nWhat happened:\n  US and foreign partners, with Europol and\n  Eurojust, disrupted Akira on 9 December and\n  announced it 14 December: 300+ servers and\n  domains seized or disrupted, 750+ imaged,\n  about $3 million in USDT seized, one arrest\n  in Romania.\nWhy it matters:\n  DOJ links Akira to at least 1,830 confirmed\n  US attacks and roughly $400 million paid.\n  Disruption raises costs; it does not prove\n  the group or stolen data are gone.\nWatch:\n  Victim notifications and any Akira rebrand\n  or leak-site return.\nSource:\n  US Department of Justice, 14 December 2026\nLink:\n  https://www.justice.gov/opa/pr/us-and-foreign-partners-disrupt-one-worlds-largest-ransomware-networks\n[5] Zotero MCP and Mailbird supply-chain malware\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Software supply chain / MCP\nWhat happened:\n  zotero-mcp-server 0.18.1 was pushed through\n  the legitimate release workflow with stolen\n  maintainer credentials and delivers malware\n  on Windows and macOS when run. Some official\n  Mailbird Next 4.38.2 Windows installers were\n  also tampered with.\nWhy it matters:\n  Valid provenance and official channels did\n  not stop either compromise. MCP servers run\n  automatically inside AI clients.\nAction:\n  Pin zotero-mcp-server to 0.18.0, disable it\n  until clean, and update Mailbird to 4.39.1.\n  Rotate secrets if either ran.\nSource:\n  ColibriSec, 14 December 2026\nLink:\n  https://colibrisec.org/supply-chain-mailbird-next-4382-mythic-rustdesk-zotero-mcp-server-0181-pypi-hijack/\n[6] Mitel MiCollab exploited, patch still pending\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Mitel MiCollab / MiVB SVI\nWhat happened:\n  Mitel released a revised hardening script for\n  actively exploited flaws in MiCollab 10.3 and\n  earlier and MiVB SVI R2.1.0.9 and earlier.\n  Security updates are still in development.\nWhy it matters:\n  There is no fixed version yet for this set,\n  and mitigations can affect service features.\n  A second actor was reported harvesting\n  domain credentials and data.\nAction:\n  Apply Mitel hardening without delay, restrict\n  untrusted-network access, and also apply the\n  November patch for the five earlier flaws.\nSource:\n  The Hacker News, 14 December 2026\nLink:\n  https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html\n[7] Microsoft 365 SoftSeal spoofed 100+ brands\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Phishing / email authentication\nWhat happened:\n  Guardio says the SoftSeal campaign, from\n  October, impersonated 101 brands including\n  GitHub, Cisco and American Airlines. Mail\n  passed SPF, DMARC and ARC checks.\nWhy it matters:\n  Guardio estimates about 10 million emails.\n  Authentication passing no longer proved the\n  sender was genuine in this technique.\nAction:\n  No user action needed: Microsoft deployed a\n  fix on 6 December and a worldwide containment\n  rule. Stay alert to brand phishing anyway.\nSource:\n  BleepingComputer, 14 December 2026\nLink:\n  https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/\n[8] Qurium disarms AI-powered attack system\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          AI agent security\nWhat happened:\n  Qurium says it exposed and disarmed an\n  AI-powered operation using a jailbroken agent\n  named ENI. It found 118 offensive operations\n  in one week, about 38% success, and records\n  of more than one million people extracted.\nWhy it matters:\n  Commercial models (DeepSeek, GLM, Qwen)\n  were assembled into autonomous target\n  discovery, attack and credential collection,\n  lowering the barrier to large-scale crime.\nWatch:\n  Qurium's full report and whether similar\n  persona-jailbreak agent setups spread.\nSource:\n  Qurium Media Foundation, 14 December 2026\nLink:\n  https://www.qurium.org/press-releases/qurium-exposes-and-disarms-autonomous-ai-powered-cyberattack-system/\n============================================================\nBOTTOM LINE\n============================================================\n- IIS/.NET and Vite exploitation are the urgent\n  patch-and-hunt items today.\n- AI tools are now both target and weapon:\n  coding logins stolen, agents running attacks.\n- Akira disruption helps, but stolen data and\n  rebrands remain the risk to watch.\n------------------------------------------------------------"
+}

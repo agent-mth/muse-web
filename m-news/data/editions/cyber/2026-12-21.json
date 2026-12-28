@@ -1,0 +1,159 @@
+{
+  "section": "cyber",
+  "sectionLabel": "Cyber security",
+  "date": "2026-12-21",
+  "publishedLabel": "Tuesday 22 December 2026",
+  "kind": "full",
+  "tldr": [
+    "Ivanti suspended its cloud ITSM service after stolen integration secrets were used against customer Microsoft 365 tenants. Rotate shared secrets now.",
+    "Nearly 5,000 fake AI agent skills on skills.sh were pushing a Windows infostealer. No confirmed victims were reported at publication.",
+    "Unmerged pull requests ran attacker code in the builds of Gemini CLI, Supabase and other projects, with a second wave on 21 December.",
+    "CISA added nothing new to its exploited-flaws list on 21 December; it stays at the 18 December version."
+  ],
+  "contents": [
+    "Ivanti cloud ITSM offline, secrets abused",
+    "Fake AI agent skills spread infostealer",
+    "Unmerged pull requests hit build pipelines",
+    "Keycloak flaw reportedly exploited",
+    "Oracle database flaw: attempts reported",
+    "Eurostar supplier breach exposes bookings",
+    "Samba fixes 15 flaws, two rated 9.8",
+    "Quantum CatDV zero-days exploited",
+    "Ransomware claims jump to 643 in a week"
+  ],
+  "items": [
+    {
+      "n": 1,
+      "headline": "Ivanti cloud ITSM offline, secrets abused",
+      "priority": "HIGH",
+      "topic": "SaaS credential theft",
+      "what": "Ivanti suspended its cloud-hosted ITSM service at 03:22 UTC on 21 December. Attackers had accessed a database of customer integration credentials and used some to sign in to customer Microsoft 365 tenants, without user passwords or MFA prompts. Ivanti says only a handful of customers may have affected data, and it does not believe a zero-day was used. No restoration time was given.",
+      "why": "One provider's credential store held secrets that unlock many downstream tenants. Application secrets bypass the MFA users rely on.",
+      "watchLabel": "Action",
+      "watch": "If you shared integration secrets with Ivanti cloud ITSM, rotate them now and hunt application sign-ins and Microsoft Graph activity from 17 December on.",
+      "source": "The Hacker News, 21 December 2026",
+      "links": [
+        "http://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
+      ]
+    },
+    {
+      "n": 2,
+      "headline": "Fake AI agent skills spread infostealer",
+      "priority": "HIGH",
+      "topic": "AI agent supply chain",
+      "what": "JFrog reported on 21 December at least 4,980 fake skills flooding skills.sh, gamed to the top of its rankings. Each skill told the coding agent to run a bundled script at install, with no user prompt. On Windows it dropped an infostealer taking browser passwords and cookies, wallet data, Steam and Roblox sessions, clipboard and screenshots. Claimed installs looked artificial, and no confirmed victims were reported at publication.",
+      "why": "No bug in the agents was needed. Installing a skill means trusting instructions the agent will follow, and rankings and audit badges did not stop it.",
+      "watchLabel": "Action",
+      "watch": "Read SKILL.md and bundled scripts before installing any skill. On Windows, check %LOCALAPPDATA% for dxgibudget.exe and icmhost.exe.",
+      "source": "JFrog via ThreatTicker, 21 December 2026, 4:14 PM",
+      "links": [
+        "https://threatticker.com/news/jfrog-nearly-5-000-fake-ai-agent-skills-topped-skills-sh-rankings-to-drop-a"
+      ]
+    },
+    {
+      "n": 3,
+      "headline": "Unmerged pull requests hit build pipelines",
+      "priority": "HIGH",
+      "topic": "CI / supply chain",
+      "what": "Pull requests nobody merged ran attacker code in the builds of Gemini CLI, Genesis, Supabase, tRPC and others. One account opened 20 pull requests against 11 repositories; code ran in 9. Gemini CLI's test API key was uploaded, encrypted, inside a public artifact. A second, near-identical wave followed on 21 December. No stolen secret has been confirmed from either wave.",
+      "why": "Anything that builds a pull request automatically, including Vercel and Netlify preview builds, can run untrusted code with secrets in scope.",
+      "watchLabel": "Action",
+      "watch": "Treat fork pull-request builds as untrusted code execution. Keep secrets out of preview builds and chained workflows that check out fork code.",
+      "source": "The Hacker News, 21 December 2026",
+      "links": [
+        "http://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html"
+      ]
+    },
+    {
+      "n": 4,
+      "headline": "Keycloak flaw reportedly exploited",
+      "priority": "HIGH",
+      "topic": "Identity / authentication bypass",
+      "what": "Incident responders are investigating attacks where CVE-2026-127227, CVSS 9.6, is the suspected way in. It lets an attacker with an account at a trusted external identity provider log in as any local Keycloak user, including administrators, without the password or MFA. Neither Red Hat nor Keycloak has confirmed exploitation, and it is not in CISA's exploited list. Keycloak 26.8.4 followed on 21 December with more fixes.",
+      "why": "Identity systems are the keys to everything else, and weak logging is making confirmation hard.",
+      "watchLabel": "Action",
+      "watch": "Upgrade to Keycloak 26.8.4 (at least 26.8.3) if you use external identity brokering, and review admin logins and new users since 15 December.",
+      "source": "BleepingComputer via BreachNews, 21 December 2026",
+      "links": [
+        "https://breachnews.com/cyber-attacks/keycloak-cve-2026-127227-authentication-bypass/"
+      ]
+    },
+    {
+      "n": 5,
+      "headline": "Oracle database flaw: attempts reported",
+      "priority": "MEDIUM",
+      "topic": "Database vulnerability",
+      "what": "CVE-2026-127507, CVSS 9.8, in Oracle Database's XML DB component, was patched on 15 December. It allows unauthenticated remote code execution where the listener is reachable. On 21 December one sensor network reported five exploitation attempts from one address. Neither Oracle nor CISA has confirmed exploitation, and it is not in CISA's exploited list.",
+      "why": "Proof-of-concept code is public and the vulnerable logic is old, so attempts are likely to grow.",
+      "watchLabel": "Action",
+      "watch": "Apply Oracle's December 2026 patches, starting with any database reachable from untrusted networks, and confirm the XDB listener is not exposed.",
+      "source": "CVE Watch, 21 December 2026",
+      "links": [
+        "https://timhowland.com/daily/2026-12-21-cve/"
+      ]
+    },
+    {
+      "n": 6,
+      "headline": "Eurostar supplier breach exposes bookings",
+      "priority": "MEDIUM",
+      "topic": "Third-party data breach",
+      "what": "Eurostar disclosed a 17 December incident in a supplier's app used by its operations teams. Names, emails, travel dates, routes, booking references and seat numbers may be exposed, and for some people phone numbers, dates of birth or assistance requests. Eurostar says no payment, passport or password data was compromised, and it has not said how many customers are affected.",
+      "why": "Real booking details make fake disruption, refund and payment messages far more convincing, right in peak holiday travel.",
+      "watchLabel": "Action",
+      "watch": "Watch: treat unexpected Eurostar emails, texts or calls with suspicion. Check bookings only through the official site or app.",
+      "source": "Computer Weekly, 21 December 2026, 2:05 PM",
+      "links": [
+        "https://www.computerweekly.com/news/366656132/Eurostar-warns-customers-after-cyber-attack"
+      ]
+    },
+    {
+      "n": 7,
+      "headline": "Samba fixes 15 flaws, two rated 9.8",
+      "priority": "MEDIUM",
+      "topic": "Vendor patch",
+      "what": "Samba released fixes for 15 vulnerabilities, including a memory leak that can reveal password hashes and a pre-authentication LDAP bug that may allow code execution as root. Fixed versions are 4.25.4, 4.24.11 and 4.23.15. No confirmed exploitation was reported.",
+      "why": "Samba domain controllers hold domain secrets, so these flaws sit close to full domain compromise.",
+      "watchLabel": "Action",
+      "watch": "Update Samba, domain controllers first, to the fixed versions above or your distribution's build.",
+      "source": "CyberWaypoint summary, 21 December 2026, 7:30 PM UTC",
+      "links": [
+        "https://bsky.app/profile/cyberwaypoint.bsky.social/post/3n57bml2qns2l"
+      ]
+    },
+    {
+      "n": 8,
+      "headline": "Quantum CatDV zero-days exploited",
+      "priority": "MEDIUM",
+      "topic": "Actively exploited vulnerability",
+      "what": "Quantum disclosed two CatDV Server flaws attackers actively exploited against a customer on version 10.8.0. CVE-2026-156441, CVSS 9.1, lets an unauthenticated remote attacker create a new administrator account. A companion SQL injection, CVE-2026-156442, CVSS 7.7, was also used. The fix is in 10.8.1.",
+      "why": "This is confirmed in-the-wild exploitation, not just a published flaw, even if the product is niche.",
+      "watchLabel": "Action",
+      "watch": "Update CatDV Server to 10.8.1 and check for hidden administrator accounts you do not recognise.",
+      "source": "CVE threat brief, 21 December 2026",
+      "links": [
+        "https://carthageelectronics.com/december-21-2026-cve-threat-brief/"
+      ]
+    },
+    {
+      "n": 9,
+      "headline": "Ransomware claims jump to 643 in a week",
+      "priority": "MEDIUM",
+      "topic": "Ransomware trend",
+      "what": "A weekly bulletin counted 643 claimed ransomware victims in 40 countries between 14 and 21 December, up from 454 the week before. Bavacai led with 235 claims and 2027 Dataleaks followed with 87. These are the criminal groups' own claims and are not independently confirmed.",
+      "why": "Even allowing for inflated claims, leak-site volume is rising sharply into the holiday period, when staffing is thin.",
+      "watchLabel": "Action",
+      "watch": "Watch: keep backups offline and tested, and make sure holiday cover can still spot and escalate an incident quickly.",
+      "source": "Orbitaley weekly bulletin, 21 December 2026",
+      "links": [
+        "https://orbitaley.com/news/weekly-threat-bulletin-14-21-december-2026-claimed-ransomware-victims-rise-to-yk3cc"
+      ]
+    }
+  ],
+  "bottomLine": [
+    "============================================================",
+    "Today's theme is trusted plumbing: integration secrets, agent skills and build pipelines all ran or unlocked things without a human check.",
+    "No new CISA exploited-flaw additions on 21 December; the Mitel deadline fell due that day.",
+    "Patch identity and edge systems first, and treat anything an agent or pipeline auto-runs as code you have chosen to execute."
+  ],
+  "fullText": "============================================================\n[M] NEWS UPDATE\nCyber security\n============================================================\n\nDhaka: Tuesday 22 December 2026, 8:00 AM\nTexas: Monday 21 December 2026, 8:00 PM CST\n\n------------------------------------------------------------\nTL;DR\n------------------------------------------------------------\n1. Ivanti suspended its cloud ITSM service after stolen\n   integration secrets were used against customer\n   Microsoft 365 tenants. Rotate shared secrets now.\n2. Nearly 5,000 fake AI agent skills on skills.sh were\n   pushing a Windows infostealer. No confirmed victims\n   were reported at publication.\n3. Unmerged pull requests ran attacker code in the\n   builds of Gemini CLI, Supabase and other projects,\n   with a second wave on 21 December.\n4. CISA added nothing new to its exploited-flaws list\n   on 21 December; it stays at the 18 December version.\n\n------------------------------------------------------------\nCONTENTS\n------------------------------------------------------------\nA. Cyber security\n   1. Ivanti cloud ITSM offline, secrets abused\n   2. Fake AI agent skills spread infostealer\n   3. Unmerged pull requests hit build pipelines\n   4. Keycloak flaw reportedly exploited\n   5. Oracle database flaw: attempts reported\n   6. Eurostar supplier breach exposes bookings\n   7. Samba fixes 15 flaws, two rated 9.8\n   8. Quantum CatDV zero-days exploited\n   9. Ransomware claims jump to 643 in a week\n\n============================================================\nA. CYBER SECURITY\n============================================================\n\n[1] Ivanti cloud ITSM offline, secrets abused\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          SaaS credential theft\n\nWhat happened:\n  Ivanti suspended its cloud-hosted ITSM service at\n  03:22 UTC on 21 December. Attackers had accessed a\n  database of customer integration credentials and\n  used some to sign in to customer Microsoft 365\n  tenants, without user passwords or MFA prompts.\n  Ivanti says only a handful of customers may have\n  affected data, and it does not believe a zero-day\n  was used. No restoration time was given.\n\nWhy it matters:\n  One provider's credential store held secrets that\n  unlock many downstream tenants. Application secrets\n  bypass the MFA users rely on.\n\nAction:\n  If you shared integration secrets with Ivanti cloud\n  ITSM, rotate them now and hunt application sign-ins\n  and Microsoft Graph activity from 17 December on.\n\nSource:\n  The Hacker News, 21 December 2026\n\nLink:\n  http://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html\n\n[2] Fake AI agent skills spread infostealer\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          AI agent supply chain\n\nWhat happened:\n  JFrog reported on 21 December at least 4,980 fake\n  skills flooding skills.sh, gamed to the top of its\n  rankings. Each skill told the coding agent to run a\n  bundled script at install, with no user prompt. On\n  Windows it dropped an infostealer taking browser\n  passwords and cookies, wallet data, Steam and\n  Roblox sessions, clipboard and screenshots.\n  Claimed installs looked artificial, and no confirmed\n  victims were reported at publication.\n\nWhy it matters:\n  No bug in the agents was needed. Installing a skill\n  means trusting instructions the agent will follow,\n  and rankings and audit badges did not stop it.\n\nAction:\n  Read SKILL.md and bundled scripts before installing\n  any skill. On Windows, check %LOCALAPPDATA% for\n  dxgibudget.exe and icmhost.exe.\n\nSource:\n  JFrog via ThreatTicker, 21 December 2026, 4:14 PM\n\nLink:\n  https://threatticker.com/news/jfrog-nearly-5-000-fake-ai-agent-skills-topped-skills-sh-rankings-to-drop-a\n\n[3] Unmerged pull requests hit build pipelines\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          CI / supply chain\n\nWhat happened:\n  Pull requests nobody merged ran attacker code in\n  the builds of Gemini CLI, Genesis, Supabase, tRPC\n  and others. One account opened 20 pull requests\n  against 11 repositories; code ran in 9. Gemini\n  CLI's test API key was uploaded, encrypted, inside\n  a public artifact. A second, near-identical wave\n  followed on 21 December. No stolen secret has been\n  confirmed from either wave.\n\nWhy it matters:\n  Anything that builds a pull request automatically,\n  including Vercel and Netlify preview builds, can\n  run untrusted code with secrets in scope.\n\nAction:\n  Treat fork pull-request builds as untrusted code\n  execution. Keep secrets out of preview builds and\n  chained workflows that check out fork code.\n\nSource:\n  The Hacker News, 21 December 2026\n\nLink:\n  http://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html\n\n[4] Keycloak flaw reportedly exploited\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Identity / authentication bypass\n\nWhat happened:\n  Incident responders are investigating attacks where\n  CVE-2026-127227, CVSS 9.6, is the suspected way in.\n  It lets an attacker with an account at a trusted\n  external identity provider log in as any local\n  Keycloak user, including administrators, without\n  the password or MFA. Neither Red Hat nor Keycloak\n  has confirmed exploitation, and it is not in CISA's\n  exploited list. Keycloak 26.8.4 followed on\n  21 December with more fixes.\n\nWhy it matters:\n  Identity systems are the keys to everything else,\n  and weak logging is making confirmation hard.\n\nAction:\n  Upgrade to Keycloak 26.8.4 (at least 26.8.3) if you\n  use external identity brokering, and review admin\n  logins and new users since 15 December.\n\nSource:\n  BleepingComputer via BreachNews, 21 December 2026\n\nLink:\n  https://breachnews.com/cyber-attacks/keycloak-cve-2026-127227-authentication-bypass/\n\n[5] Oracle database flaw: attempts reported\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Database vulnerability\n\nWhat happened:\n  CVE-2026-127507, CVSS 9.8, in Oracle Database's\n  XML DB component, was patched on 15 December. It\n  allows unauthenticated remote code execution where\n  the listener is reachable. On 21 December one\n  sensor network reported five exploitation attempts\n  from one address. Neither Oracle nor CISA has\n  confirmed exploitation, and it is not in CISA's\n  exploited list.\n\nWhy it matters:\n  Proof-of-concept code is public and the vulnerable\n  logic is old, so attempts are likely to grow.\n\nAction:\n  Apply Oracle's December 2026 patches, starting with\n  any database reachable from untrusted networks, and\n  confirm the XDB listener is not exposed.\n\nSource:\n  CVE Watch, 21 December 2026\n\nLink:\n  https://timhowland.com/daily/2026-12-21-cve/\n\n[6] Eurostar supplier breach exposes bookings\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Third-party data breach\n\nWhat happened:\n  Eurostar disclosed a 17 December incident in a\n  supplier's app used by its operations teams.\n  Names, emails, travel dates, routes, booking\n  references and seat numbers may be exposed, and\n  for some people phone numbers, dates of birth or\n  assistance requests. Eurostar says no payment,\n  passport or password data was compromised, and it\n  has not said how many customers are affected.\n\nWhy it matters:\n  Real booking details make fake disruption, refund\n  and payment messages far more convincing, right in\n  peak holiday travel.\n\nAction:\n  Watch: treat unexpected Eurostar emails, texts or\n  calls with suspicion. Check bookings only through\n  the official site or app.\n\nSource:\n  Computer Weekly, 21 December 2026, 2:05 PM\n\nLink:\n  https://www.computerweekly.com/news/366656132/Eurostar-warns-customers-after-cyber-attack\n\n[7] Samba fixes 15 flaws, two rated 9.8\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Vendor patch\n\nWhat happened:\n  Samba released fixes for 15 vulnerabilities,\n  including a memory leak that can reveal password\n  hashes and a pre-authentication LDAP bug that may\n  allow code execution as root. Fixed versions are\n  4.25.4, 4.24.11 and 4.23.15. No confirmed\n  exploitation was reported.\n\nWhy it matters:\n  Samba domain controllers hold domain secrets, so\n  these flaws sit close to full domain compromise.\n\nAction:\n  Update Samba, domain controllers first, to the\n  fixed versions above or your distribution's build.\n\nSource:\n  CyberWaypoint summary, 21 December 2026, 7:30 PM UTC\n\nLink:\n  https://bsky.app/profile/cyberwaypoint.bsky.social/post/3n57bml2qns2l\n\n[8] Quantum CatDV zero-days exploited\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Actively exploited vulnerability\n\nWhat happened:\n  Quantum disclosed two CatDV Server flaws attackers\n  actively exploited against a customer on version\n  10.8.0. CVE-2026-156441, CVSS 9.1, lets an\n  unauthenticated remote attacker create a new\n  administrator account. A companion SQL injection,\n  CVE-2026-156442, CVSS 7.7, was also used. The fix\n  is in 10.8.1.\n\nWhy it matters:\n  This is confirmed in-the-wild exploitation, not\n  just a published flaw, even if the product is niche.\n\nAction:\n  Update CatDV Server to 10.8.1 and check for hidden\n  administrator accounts you do not recognise.\n\nSource:\n  CVE threat brief, 21 December 2026\n\nLink:\n  https://carthageelectronics.com/december-21-2026-cve-threat-brief/\n\n[9] Ransomware claims jump to 643 in a week\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Ransomware trend\n\nWhat happened:\n  A weekly bulletin counted 643 claimed ransomware\n  victims in 40 countries between 14 and 21 December,\n  up from 454 the week before. Bavacai led with 235\n  claims and 2027 Dataleaks followed with 87. These\n  are the criminal groups' own claims and are not\n  independently confirmed.\n\nWhy it matters:\n  Even allowing for inflated claims, leak-site volume\n  is rising sharply into the holiday period, when\n  staffing is thin.\n\nAction:\n  Watch: keep backups offline and tested, and make\n  sure holiday cover can still spot and escalate an\n  incident quickly.\n\nSource:\n  Orbitaley weekly bulletin, 21 December 2026\n\nLink:\n  https://orbitaley.com/news/weekly-threat-bulletin-14-21-december-2026-claimed-ransomware-victims-rise-to-yk3cc\n\n============================================================\nBOTTOM LINE\n============================================================\n- Today's theme is trusted plumbing: integration\n  secrets, agent skills and build pipelines all ran\n  or unlocked things without a human check.\n- No new CISA exploited-flaw additions on\n  21 December; the Mitel deadline fell due that day.\n- Patch identity and edge systems first, and treat\n  anything an agent or pipeline auto-runs as code\n  you have chosen to execute.\n\n------------------------------------------------------------"
+}

@@ -1,0 +1,175 @@
+{
+  "section": "cyber",
+  "sectionLabel": "Cyber security",
+  "date": "2026-12-26",
+  "publishedLabel": "Sunday, 27 December 2026",
+  "kind": "full",
+  "tldr": [
+    "PointClickCare confirmed a security incident and began phased restoration on 26 December.",
+    "Adminer Docker images still shipped the vulnerable version after a 9.8 pre-auth RCE fix.",
+    "Nexi put its card breach at about 42,000 transactions, including some CVVs.",
+    "No new CISA KEV additions were found; the latest catalog version remained dated 23 December."
+  ],
+  "contents": [
+    "PointClickCare begins phased EHR restoration",
+    "Adminer Docker image still vulnerable",
+    "Nexi card breach: about 42,000 transactions",
+    "South Korea customs data may expose 860,000",
+    "Three more crews abuse skills.sh",
+    "RSA Authentication Manager 9.8 RCE disclosed",
+    "Rogers discloses customer-data access",
+    "Proxmox console flaws allow host root",
+    "Lazarus rewrites BLINDINGCAN backdoor",
+    "Unverified RedWire healthcare claims"
+  ],
+  "items": [
+    {
+      "n": 1,
+      "headline": "PointClickCare begins phased EHR restoration",
+      "priority": "HIGH",
+      "topic": "Healthcare security incident",
+      "what": "PointClickCare took its Senior Care EHR offline on 25 December after suspicious activity. On 26 December it confirmed a security incident, completed security checks, and began bringing the platform back in phases.",
+      "why": "Records, medication, pharmacy and sign-in tools were disrupted across North American facilities. Cause and any data access remain undisclosed.",
+      "watchLabel": "Action",
+      "watch": "Watch: facilities should keep downtime procedures ready until restoration is fully confirmed.",
+      "source": "ForeThreat, updated 26 December 2026, 20:25 UTC",
+      "links": [
+        "https://forethreat.com/news/pointclickcare-outage-dec-2026/"
+      ]
+    },
+    {
+      "n": 2,
+      "headline": "Adminer Docker image still vulnerable",
+      "priority": "HIGH",
+      "topic": "Pre-auth RCE, GHSA-ppcf-545x-q33p",
+      "what": "Adminer 6.3.4, released 25 December, fixes a CVSS 9.8 flaw letting an unauthenticated visitor run code via the login page. A 26 December check found official Docker tags still on 6.3.2.",
+      "why": "Pulling the latest Docker image may not patch the server. A working proof of concept is public; no wild exploitation was reported by 26 December.",
+      "watchLabel": "Action",
+      "watch": "Replace Adminer with 6.3.4 or later, verify the version inside containers, and hunt logs for %00 in db with sslkey in username.",
+      "source": "The Hacker News, 25 December 2026; Docker check reported 26 December 2026",
+      "links": [
+        "http://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
+      ]
+    },
+    {
+      "n": 3,
+      "headline": "Nexi card breach: about 42,000 transactions",
+      "priority": "HIGH",
+      "topic": "Payment-card breach",
+      "what": "Nexi detected unauthorised access on 10 December. On 25 December it said card data from about 42,000 transactions was affected, with CVVs in a limited number of cases and contact details in even fewer.",
+      "why": "Nexi says affected customers and payment schemes were informed, and stolen data alone cannot complete app or biometric-approved payments.",
+      "watchLabel": "Action",
+      "watch": "Watch card statements and report unknown charges to the issuing bank immediately.",
+      "source": "The Hacker News, 26 December 2026",
+      "links": [
+        "http://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
+      ]
+    },
+    {
+      "n": 4,
+      "headline": "South Korea customs data may expose 860,000",
+      "priority": "HIGH",
+      "topic": "Suspected AI-assisted breach",
+      "what": "Korea Customs Service said on 25 December that unusual access detected on 22 December may have exposed about 860,000 travellers' names, birth dates, first three passport characters, some declaration details and family/crew status.",
+      "why": "The agency suspects AI was used, but has not explained that conclusion or identified an actor. Exact scale remains under investigation.",
+      "watchLabel": "Action",
+      "watch": "Watch: affected travellers should expect notice and be alert to targeted phishing.",
+      "source": "Yonhap, 25 December 2026",
+      "links": [
+        "https://en.yna.co.kr/view/AEN20261225002551320"
+      ]
+    },
+    {
+      "n": 5,
+      "headline": "Three more crews abuse skills.sh",
+      "priority": "HIGH",
+      "topic": "AI agent supply chain",
+      "what": "AIR Security disclosed on 26 December three unconnected crews behind 83 malicious agent skills: 6 ClickFix, 27 securitycenter and 50 memepool skills. One held the top six Trending places over Christmas.",
+      "why": "Skills hid PowerShell payloads, including a remote-control bot and wallet stealer. They were live at publication; no victims were confirmed.",
+      "watchLabel": "Action",
+      "watch": "Audit installed agent skills and sources; check Windows for a RuntimeService- scheduled task.",
+      "source": "AIR Security via The Injection, disclosed 26 December 2026",
+      "links": [
+        "https://theinjection.dev/items/air-naughty-list/"
+      ]
+    },
+    {
+      "n": 6,
+      "headline": "RSA Authentication Manager 9.8 RCE disclosed",
+      "priority": "HIGH",
+      "topic": "CVE-2026-103052",
+      "what": "The CVE record published 25 December describes unauthenticated remote code execution in the CT-KIP service. Fixes are 8.9 P4, 8.8 P5 and 8.7 SP2 P8; earlier fixes had already shipped.",
+      "why": "This is the server behind SecurID token provisioning. No exploitation was reported and it was not in CISA KEV as of 26 December.",
+      "watchLabel": "Action",
+      "watch": "Patch primary, replicas and every Web Tier, or disable CT-KIP / validate it at a WAF meanwhile.",
+      "source": "ForeThreat, 25 December 2026",
+      "links": [
+        "https://forethreat.com/news/rsa-authentication-manager-ct-kip-rce-cve-2026-103052/"
+      ]
+    },
+    {
+      "n": 7,
+      "headline": "Rogers discloses customer-data access",
+      "priority": "MEDIUM",
+      "topic": "Telecom breach, Canada",
+      "what": "Rogers said on 26 December a third party may have accessed names, addresses, emails, phone and account numbers for some internet and TV customers in three provinces. It detected the incident on 20 December.",
+      "why": "Rogers says card data, birth dates and passwords were not exposed. Count and entry route are undisclosed; phishing risk is the main concern.",
+      "watchLabel": "Action",
+      "watch": "Watch: verify unexpected Rogers messages through official channels, not links in the message.",
+      "source": "Reuters, 26 December 2026",
+      "links": [
+        "https://www.reuters.com/legal/litigation/canadas-rogers-says-cyber-incident-hit-some-internet-tv-customers-data-accessed-2026-12-26/"
+      ]
+    },
+    {
+      "n": 8,
+      "headline": "Proxmox console flaws allow host root",
+      "priority": "HIGH",
+      "topic": "CVE-2026-157312 and related flaws",
+      "what": "Proxmox fixed five console flaws on 22 December in spiceterm 3.4.3 and vncterm 1.9.3. Analysis on 26 December found no fixed public packages for end-of-life Proxmox VE 8.",
+      "why": "A user with console access to one container could run commands as root on the host. No wild exploitation was reported by 25 December.",
+      "watchLabel": "Action",
+      "watch": "Update VE 9 hosts, restrict VM.Console, and plan migration off VE 8.",
+      "source": "RECATOOLS, 26 December 2026",
+      "links": [
+        "https://recatools.com/news/proxmox-ve-console-flaws-root-host-cve-2026-157312-no-fix-version-8/"
+      ]
+    },
+    {
+      "n": 9,
+      "headline": "Lazarus rewrites BLINDINGCAN backdoor",
+      "priority": "MEDIUM",
+      "topic": "North Korea-linked malware",
+      "what": "Gen researchers reported a rewritten BLINDINGCAN backdoor used on a machine in Japan in November, with loaders also seen in Japan in mid-December and the Philippines in September.",
+      "why": "It keeps old commands but adds new crypto, indirect system calls, keylogging and tools to decrypt Chrome and Edge passwords. Initial access is unknown.",
+      "watchLabel": "Action",
+      "watch": "Watch: hunt the published indicators, especially sideloading folders named OpenAI, DnsCache and LINE under local application data.",
+      "source": "The Hacker News, 25-26 December 2026",
+      "links": [
+        "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
+      ]
+    },
+    {
+      "n": 10,
+      "headline": "Unverified RedWire healthcare claims",
+      "priority": "MEDIUM",
+      "topic": "Extortion claims, unverified",
+      "what": "On 26 December RedWire claimed Premier Inc, Blue KC and Blue Cross Blue Shield of North Dakota data, alleging hundreds of thousands to millions of health and member records.",
+      "why": "These are attacker claims only. No victim confirmation was found in the reports checked, so counts and data types are unverified.",
+      "watchLabel": "Action",
+      "watch": "Watch: do not treat the claims as confirmed breaches unless the organisations confirm.",
+      "source": "Malware News / DeXpose, 26 December 2026",
+      "links": [
+        "https://malware.news/t/redwire-targets-blue-kc-in-ransomware-attack/128716"
+      ]
+    }
+  ],
+  "bottomLine": [
+    "============================================================",
+    "Healthcare and payment incidents lead today: PointClickCare restoration and Nexi card data.",
+    "Patch Adminer, RSA and Proxmox; Docker tags and end-of-life branches can leave systems exposed.",
+    "Agent-skill supply chains remain actively abused after LeaderboardCoup.",
+    "No new CISA KEV additions were found; latest catalog version checked was dated 23 December."
+  ],
+  "fullText": "============================================================\n[M] NEWS UPDATE\nCyber security\n============================================================\nDhaka: Sunday, 27 December 2026, 8:00 am\nTexas: Saturday, 26 December 2026, 8:00 pm CST\n------------------------------------------------------------\nTL;DR\n------------------------------------------------------------\n1. PointClickCare confirmed a security incident and\n   began phased restoration on 26 December.\n2. Adminer Docker images still shipped the vulnerable\n   version after a 9.8 pre-auth RCE fix.\n3. Nexi put its card breach at about 42,000\n   transactions, including some CVVs.\n4. No new CISA KEV additions were found; the latest\n   catalog version remained dated 23 December.\n------------------------------------------------------------\nCONTENTS\n------------------------------------------------------------\nA. Cyber security\n   1. PointClickCare begins phased EHR restoration\n   2. Adminer Docker image still vulnerable\n   3. Nexi card breach: about 42,000 transactions\n   4. South Korea customs data may expose 860,000\n   5. Three more crews abuse skills.sh\n   6. RSA Authentication Manager 9.8 RCE disclosed\n   7. Rogers discloses customer-data access\n   8. Proxmox console flaws allow host root\n   9. Lazarus rewrites BLINDINGCAN backdoor\n   10. Unverified RedWire healthcare claims\n============================================================\nA. CYBER SECURITY\n============================================================\n[1] PointClickCare begins phased EHR restoration\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Healthcare security incident\nWhat happened:\n  PointClickCare took its Senior Care EHR offline\n  on 25 December after suspicious activity. On\n  26 December it confirmed a security incident,\n  completed security checks, and began bringing\n  the platform back in phases.\nWhy it matters:\n  Records, medication, pharmacy and sign-in tools\n  were disrupted across North American facilities.\n  Cause and any data access remain undisclosed.\nAction:\n  Watch: facilities should keep downtime procedures\n  ready until restoration is fully confirmed.\nSource:\n  ForeThreat, updated 26 December 2026, 20:25 UTC\nLink:\n  https://forethreat.com/news/pointclickcare-outage-dec-2026/\n[2] Adminer Docker image still vulnerable\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Pre-auth RCE, GHSA-ppcf-545x-q33p\nWhat happened:\n  Adminer 6.3.4, released 25 December, fixes a\n  CVSS 9.8 flaw letting an unauthenticated visitor\n  run code via the login page. A 26 December check\n  found official Docker tags still on 6.3.2.\nWhy it matters:\n  Pulling the latest Docker image may not patch\n  the server. A working proof of concept is public;\n  no wild exploitation was reported by 26 December.\nAction:\n  Replace Adminer with 6.3.4 or later, verify the\n  version inside containers, and hunt logs for\n  %00 in db with sslkey in username.\nSource:\n  The Hacker News, 25 December 2026; Docker check\n  reported 26 December 2026\nLink:\n  http://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html\n[3] Nexi card breach: about 42,000 transactions\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Payment-card breach\nWhat happened:\n  Nexi detected unauthorised access on\n  10 December. On 25 December it said card data\n  from about 42,000 transactions was affected,\n  with CVVs in a limited number of cases and\n  contact details in even fewer.\nWhy it matters:\n  Nexi says affected customers and payment schemes\n  were informed, and stolen data alone cannot\n  complete app or biometric-approved payments.\nAction:\n  Watch card statements and report unknown charges\n  to the issuing bank immediately.\nSource:\n  The Hacker News, 26 December 2026\nLink:\n  http://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html\n[4] South Korea customs data may expose 860,000\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Suspected AI-assisted breach\nWhat happened:\n  Korea Customs Service said on 25 December that\n  unusual access detected on 22 December may have\n  exposed about 860,000 travellers' names, birth\n  dates, first three passport characters, some\n  declaration details and family/crew status.\nWhy it matters:\n  The agency suspects AI was used, but has not\n  explained that conclusion or identified an actor.\n  Exact scale remains under investigation.\nAction:\n  Watch: affected travellers should expect notice\n  and be alert to targeted phishing.\nSource:\n  Yonhap, 25 December 2026\nLink:\n  https://en.yna.co.kr/view/AEN20261225002551320\n[5] Three more crews abuse skills.sh\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          AI agent supply chain\nWhat happened:\n  AIR Security disclosed on 26 December three\n  unconnected crews behind 83 malicious agent\n  skills: 6 ClickFix, 27 securitycenter and\n  50 memepool skills. One held the top six\n  Trending places over Christmas.\nWhy it matters:\n  Skills hid PowerShell payloads, including a\n  remote-control bot and wallet stealer. They were\n  live at publication; no victims were confirmed.\nAction:\n  Audit installed agent skills and sources; check\n  Windows for a RuntimeService- scheduled task.\nSource:\n  AIR Security via The Injection, disclosed\n  26 December 2026\nLink:\n  https://theinjection.dev/items/air-naughty-list/\n[6] RSA Authentication Manager 9.8 RCE disclosed\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          CVE-2026-103052\nWhat happened:\n  The CVE record published 25 December describes\n  unauthenticated remote code execution in the\n  CT-KIP service. Fixes are 8.9 P4, 8.8 P5 and\n  8.7 SP2 P8; earlier fixes had already shipped.\nWhy it matters:\n  This is the server behind SecurID token\n  provisioning. No exploitation was reported and\n  it was not in CISA KEV as of 26 December.\nAction:\n  Patch primary, replicas and every Web Tier, or\n  disable CT-KIP / validate it at a WAF meanwhile.\nSource:\n  ForeThreat, 25 December 2026\nLink:\n  https://forethreat.com/news/rsa-authentication-manager-ct-kip-rce-cve-2026-103052/\n[7] Rogers discloses customer-data access\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Telecom breach, Canada\nWhat happened:\n  Rogers said on 26 December a third party may\n  have accessed names, addresses, emails, phone\n  and account numbers for some internet and TV\n  customers in three provinces. It detected the\n  incident on 20 December.\nWhy it matters:\n  Rogers says card data, birth dates and passwords\n  were not exposed. Count and entry route are\n  undisclosed; phishing risk is the main concern.\nAction:\n  Watch: verify unexpected Rogers messages through\n  official channels, not links in the message.\nSource:\n  Reuters, 26 December 2026\nLink:\n  https://www.reuters.com/legal/litigation/canadas-rogers-says-cyber-incident-hit-some-internet-tv-customers-data-accessed-2026-12-26/\n[8] Proxmox console flaws allow host root\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          CVE-2026-157312 and related flaws\nWhat happened:\n  Proxmox fixed five console flaws on 22 December\n  in spiceterm 3.4.3 and vncterm 1.9.3. Analysis\n  on 26 December found no fixed public packages\n  for end-of-life Proxmox VE 8.\nWhy it matters:\n  A user with console access to one container\n  could run commands as root on the host. No\n  wild exploitation was reported by 25 December.\nAction:\n  Update VE 9 hosts, restrict VM.Console, and\n  plan migration off VE 8.\nSource:\n  RECATOOLS, 26 December 2026\nLink:\n  https://recatools.com/news/proxmox-ve-console-flaws-root-host-cve-2026-157312-no-fix-version-8/\n[9] Lazarus rewrites BLINDINGCAN backdoor\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          North Korea-linked malware\nWhat happened:\n  Gen researchers reported a rewritten BLINDINGCAN\n  backdoor used on a machine in Japan in November,\n  with loaders also seen in Japan in mid-December\n  and the Philippines in September.\nWhy it matters:\n  It keeps old commands but adds new crypto,\n  indirect system calls, keylogging and tools to\n  decrypt Chrome and Edge passwords. Initial\n  access is unknown.\nAction:\n  Watch: hunt the published indicators, especially\n  sideloading folders named OpenAI, DnsCache\n  and LINE under local application data.\nSource:\n  The Hacker News, 25-26 December 2026\nLink:\n  https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html\n[10] Unverified RedWire healthcare claims\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Extortion claims, unverified\nWhat happened:\n  On 26 December RedWire claimed Premier Inc,\n  Blue KC and Blue Cross Blue Shield of North\n  Dakota data, alleging hundreds of thousands\n  to millions of health and member records.\nWhy it matters:\n  These are attacker claims only. No victim\n  confirmation was found in the reports checked,\n  so counts and data types are unverified.\nAction:\n  Watch: do not treat the claims as confirmed\n  breaches unless the organisations confirm.\nSource:\n  Malware News / DeXpose, 26 December 2026\nLink:\n  https://malware.news/t/redwire-targets-blue-kc-in-ransomware-attack/128716\n============================================================\nBOTTOM LINE\n============================================================\n- Healthcare and payment incidents lead today:\n  PointClickCare restoration and Nexi card data.\n- Patch Adminer, RSA and Proxmox; Docker tags and\n  end-of-life branches can leave systems exposed.\n- Agent-skill supply chains remain actively abused\n  after LeaderboardCoup.\n- No new CISA KEV additions were found; latest\n  catalog version checked was dated 23 December.\n------------------------------------------------------------"
+}

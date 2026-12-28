@@ -1,0 +1,152 @@
+{
+  "section": "bangladesh",
+  "sectionLabel": "Bangladesh",
+  "date": "2026-12-21",
+  "publishedLabel": "Tuesday, 22 December 2026",
+  "kind": "full",
+  "tldr": [
+    "Govt takes tougher line on AL unrest; army officers with BGB get magistrate powers.",
+    "Over two dozen banks curb digital services over cyberattack fears; BB says do not restart until security is assured.",
+    "KNF hostages still held after 18 days; five union polls in hill districts postponed.",
+    "Measles toll reaches 1,480; dengue toll 562. Cold eases, with fog still likely."
+  ],
+  "contents": [
+    "Tougher crackdown, Gopalganj blockade",
+    "Banks curb digital services on cyber fears",
+    "KNF hostages: no breakthrough in 18 days",
+    "Dhaka, Delhi work on PM India visit setting",
+    "Dhaka monorail: three priority routes",
+    "BB governor pushes district lending floor",
+    "Measles, dengue tolls rise; Vitamin A drive",
+    "Cold eases, fog remains"
+  ],
+  "items": [
+    {
+      "n": 1,
+      "headline": "Tougher crackdown, Gopalganj blockade",
+      "priority": "HIGH",
+      "topic": "Politics / public safety",
+      "what": "Govt and ruling BNP are stepping up action after Saturday clashes killed at least nine in Gopalganj and Madaripur, police said. Army officers of captain rank and above serving with BGB got executive magistrate powers from Sunday until 19 June 2027. 135 BGB platoons are deployed in 11 districts, three more on standby. Crude and petrol bombs were reported Sunday night in Hazaribagh, Mohammadpur and Adabor in Dhaka, with no injuries reported. Dhaka police arrested 451 people in citywide operations, PTI said. On Monday, Gopalganj road links to Dhaka and at least 15 districts were cut on day two of the AL five-day blockade. Late Monday, BGB said it cleared felled trees and sandbags and restored traffic on key Gopalganj routes.",
+      "why": "This is a shift from restraint to firmer enforcement before Sheikh Hasina's pledged return by 31 December. Five districts are in focus: Faridpur, Shariatpur, Madaripur, Gopalganj and Khulna. Speaker Hafiz Uddin Ahmad also alleged a neighbouring country is trying to trigger civil war; that claim was reported as his allegation, not proof.",
+      "watchLabel": "Watch",
+      "watch": "Blockade to 24 December, night raids planned, and whether cleared highways stay open.",
+      "source": "The Daily Star, 21 December 2026, 10:20; ThePrint / PTI, 21 December 2026; The Business Standard, 21-22 December 2026",
+      "links": [
+        "https://www.thedailystar.net/news/politics/news/5-districts-focus-govt-bnp-take-tougher-line-4365831",
+        "https://theprint.in/world/bangladesh-hardens-crackdown-on-hasinas-awami-league-tightens-security-as-unrest-spreads/3132495/",
+        "https://www.tbsnews.net/bangladesh/gopalganj-remains-cut-15-districts-al-lockdown-enters-second-day-1639351",
+        "https://www.tbsnews.net/bangladesh/bgb-clears-road-blockades-restores-traffic-gopalganj-adjoining-areas-1639586"
+      ]
+    },
+    {
+      "n": 2,
+      "headline": "Banks curb digital services on cyber fears",
+      "priority": "HIGH",
+      "topic": "Cybersecurity / banking",
+      "what": "At least 25 banks suspended or restricted digital services, most citing cyber threats, The Daily Star reported Monday. Bangladesh Bank told banks not to restart digital banking until security is 100 percent assured. bKash suspended bank-linked services at banks' request; BRAC Bank resumed digital and agent banking Monday afternoon. Three BDBL customers alleged about Tk 13 lakh was taken without authorisation. Finance Minister Amir Khosru Mahmud Chowdhury said services would run off and on as a precaution and called an urgent meeting for Tuesday.",
+      "why": "BGD e-GOV CIRT confirmed multi-stage intrusions into state institutions on 9 December, largely via unpatched software and weak or compromised passwords. It also warned of the Caspian Raven campaign targeting Microsoft 365 accounts. The Daily Star said no link has been established between state-server attacks and bank thefts, and CIRT found no successful Caspian Raven break-in. Counts of affected banks vary by time of reporting: 17 earlier, 25 later.",
+      "watchLabel": "Watch",
+      "watch": "Tuesday finance meeting, which services return, and any BB list of hacked accounts or losses.",
+      "source": "The Daily Star, 21 December 2026, 11:16 and 16:20; bdnews24, 21 December 2026",
+      "links": [
+        "https://www.thedailystar.net/business/news/customers-lose-digital-access-25-banks-curb-services-precaution-4365911",
+        "https://www.thedailystar.net/news/technology/news/cyberattacks-banks-and-govt-servers-whats-happened-so-far-whats-next-4366116",
+        "https://bdnews24.com/economy/ozzgeg8ag6"
+      ]
+    },
+    {
+      "n": 3,
+      "headline": "KNF hostages: no breakthrough in 18 days",
+      "priority": "HIGH",
+      "topic": "Hill Tracts / security",
+      "what": "Eighteen days after KNF abducted three people near the Bandarban-Rangamati border, there is still no tangible progress on release. KNF is refusing release unless all 76 prisoners held over alleged KNF ties are freed, a govt source said. Three detainees were earlier freed on bail under special arrangements. Joint forces are sweeping suspected areas. A man was detained in Rangamati on Monday over suspected KNF links.",
+      "why": "Tourism remains barred in Ruma, Rowangchhari and Thanchi. Election Commission postponed polls in four Thanchi union parishads and Barathali union in Rangamati's Belaichhari on security grounds.",
+      "watchLabel": "Watch",
+      "watch": "Any renewed talks, ICRC role, or rescue move. Ignore viral rescue claims unless confirmed.",
+      "source": "The Observer / TOB News, 21 December 2026, 7:19pm, updated 11:37pm",
+      "links": [
+        "https://tob.news/18-days-in-knf-captivity-no-end-in-sight-to-tri-border-hostage-crisis/"
+      ]
+    },
+    {
+      "n": 4,
+      "headline": "Dhaka, Delhi work on PM India visit setting",
+      "priority": "MEDIUM",
+      "topic": "Diplomacy / Ganges water",
+      "what": "State Minister for Foreign Affairs Shama Obaed Islam said Dhaka and Delhi are making efforts to create a conducive environment for PM Tarique Rahman's visit to New Delhi. On Ganges water, she said no agreement yet does not mean there will be no agreement.",
+      "why": "The 30-year Ganges Water Sharing Treaty expired 12 December without renewal or a replacement. A PM visit could be the route to restart talks, but no date was announced.",
+      "watchLabel": "Watch",
+      "watch": "A visit date, and any formal water talks.",
+      "source": "The Daily Star, 21 December 2026, 16:22",
+      "links": [
+        "https://www.thedailystar.net/news/bangladesh/diplomacy/news/dhaka-delhi-working-create-conducive-environment-pm-tariques-india-visit-shama-obaed-4366171"
+      ]
+    },
+    {
+      "n": 5,
+      "headline": "Dhaka monorail: three priority routes",
+      "priority": "MEDIUM",
+      "topic": "Transport / Dhaka",
+      "what": "Govt plans monorail on 18 Dhaka routes. PM Tarique Rahman directed officials to prioritise three first-phase routes: Kamalapur-Madartek via Sabujbagh and Basabo (MR-9); Farmgate-Atibazar via Mohammadpur (MR-18); Agargaon-Vakurta (MR-6). A 232km elevated Dhaka-Chattogram expressway, estimated at Tk 71,000 crore, was also discussed.",
+      "why": "It could serve underserved areas, but reports gave no monorail cost, start date or finish date. This is sequencing, not construction yet.",
+      "watchLabel": "Watch",
+      "watch": "Project proposals, financing and land plans.",
+      "source": "The Business Standard, 21 December 2026; The Daily Star, 21 December 2026",
+      "links": [
+        "https://www.tbsnews.net/bangladesh/govt-plans-monorail-18-routes-prioritises-3-first-phase-1639111",
+        "https://www.thedailystar.net/news/transport/news/govt-plans-monorail-three-priority-routes-dhaka-4366126"
+      ]
+    },
+    {
+      "n": 6,
+      "headline": "BB governor pushes district lending floor",
+      "priority": "MEDIUM",
+      "topic": "Economy / banking",
+      "what": "Bangladesh Bank Governor Md Mostaqur Rahman asked banks to raise per-capita loans in every district to at least Tk 30,000 by end-2027. Currently 54 of 64 districts are below that level. He wants lending split 45 percent corporate, 35 percent CMSME and 20 percent retail by end of next year.",
+      "why": "Outstanding bank loans were Tk 18.13 lakh crore in September 2026. The push aims to spread credit beyond Dhaka, but weak banks and high bad loans may limit how fast it moves.",
+      "watchLabel": "Watch",
+      "watch": "Whether banks publish district targets and whether SME and retail lending actually rises.",
+      "source": "The Daily Star, 21 December 2026, 07:36",
+      "links": [
+        "https://www.thedailystar.net/business/economy/news/raise-capita-loans-tk-30000-nationwide-4365591"
+      ]
+    },
+    {
+      "n": 7,
+      "headline": "Measles, dengue tolls rise; Vitamin A drive",
+      "priority": "MEDIUM",
+      "topic": "Health",
+      "what": "Six more children died with measles-like symptoms in 24 hours to Monday 8am, taking confirmed plus suspected measles deaths since 15 March to 1,480. Confirmed deaths remain 107. Another 921 suspected cases were reported. One person died of dengue and 398 were hospitalised in 24 hours to Monday 8am; dengue toll this year is now 562. Govt will run Vitamin A Plus campaign on 29 December for 22,706,314 children aged six to 59 months, 8am-4pm at about 120,000 centres plus 500 mobile centres.",
+      "why": "Both outbreaks continue deep into winter. Vitamin A drive targets over 90 percent coverage, with four follow-up days for children missed on 29 December.",
+      "watchLabel": "Watch",
+      "watch": "Daily DGHS bulletins and campaign turnout.",
+      "source": "bdnews24, 21 December 2026, 5:11pm; The Daily Star, 21 December 2026; Dhaka Tribune, 21 December 2026",
+      "links": [
+        "https://bdnews24.com/health/a9xiv5qx6k",
+        "https://www.thedailystar.net/news/healthcare/disease/news/one-die-dengue-398-hospitalised-24-hours-4366281",
+        "https://www.dhakatribune.com/bangladesh/health/428149/vitamin-a-plus-campaign-on-dec-29-targets-22.7"
+      ]
+    },
+    {
+      "n": 8,
+      "headline": "Cold eases, fog remains",
+      "priority": "LOW",
+      "topic": "Weather",
+      "what": "Cold eased further and no district is now under a cold wave, BMD said Monday, though two districts were below 10C. Lowest was 8.5C in Tetulia in 24 hours to Monday 6am. Weather may stay dry with partly cloudy skies. Moderate to dense fog may form over river basins late night to morning, with light to moderate fog elsewhere.",
+      "why": "Less cold stress, but fog can still slow roads, ferries and early flights.",
+      "watchLabel": "Watch",
+      "watch": "Morning fog and any new cold-wave notice.",
+      "source": "bdnews24, 21 December 2026, 11:47am",
+      "links": [
+        "https://bdnews24.com/bangladesh/6d7e6nrgnk"
+      ]
+    }
+  ],
+  "bottomLine": [
+    "============================================================",
+    "Security is the main story: tougher powers, blockade disruption, and Hasina return window.",
+    "Banking cyber disruption is now nationwide; Tuesday meeting and safe restarts matter most.",
+    "KNF, measles and dengue remain unresolved."
+  ],
+  "fullText": "============================================================\n[M] NEWS UPDATE\nBangladesh\n============================================================\n\nDhaka: Tuesday, 22 December 2026, 8:00am\nTexas: Monday, 21 December 2026, 8:00pm\n\n------------------------------------------------------------\nTL;DR\n------------------------------------------------------------\n1. Govt takes tougher line on AL unrest; army\n   officers with BGB get magistrate powers.\n2. Over two dozen banks curb digital services\n   over cyberattack fears; BB says do not\n   restart until security is assured.\n3. KNF hostages still held after 18 days;\n   five union polls in hill districts postponed.\n4. Measles toll reaches 1,480; dengue toll 562.\n   Cold eases, with fog still likely.\n\n------------------------------------------------------------\nCONTENTS\n------------------------------------------------------------\nA. Bangladesh\n   1. Tougher crackdown, Gopalganj blockade\n   2. Banks curb digital services on cyber fears\n   3. KNF hostages: no breakthrough in 18 days\n   4. Dhaka, Delhi work on PM India visit setting\n   5. Dhaka monorail: three priority routes\n   6. BB governor pushes district lending floor\n   7. Measles, dengue tolls rise; Vitamin A drive\n   8. Cold eases, fog remains\n\n============================================================\nA. BANGLADESH\n============================================================\n\n[1] Tougher crackdown, Gopalganj blockade\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Politics / public safety\n\nWhat happened:\n  Govt and ruling BNP are stepping up action\n  after Saturday clashes killed at least nine\n  in Gopalganj and Madaripur, police said.\n  Army officers of captain rank and above\n  serving with BGB got executive magistrate\n  powers from Sunday until 19 June 2027.\n  135 BGB platoons are deployed in 11 districts,\n  three more on standby. Crude and petrol bombs\n  were reported Sunday night in Hazaribagh,\n  Mohammadpur and Adabor in Dhaka, with no\n  injuries reported. Dhaka police arrested\n  451 people in citywide operations, PTI said.\n  On Monday, Gopalganj road links to Dhaka and\n  at least 15 districts were cut on day two of\n  the AL five-day blockade. Late Monday, BGB\n  said it cleared felled trees and sandbags\n  and restored traffic on key Gopalganj routes.\n\nWhy it matters:\n  This is a shift from restraint to firmer\n  enforcement before Sheikh Hasina's pledged\n  return by 31 December. Five districts are\n  in focus: Faridpur, Shariatpur, Madaripur,\n  Gopalganj and Khulna. Speaker Hafiz Uddin\n  Ahmad also alleged a neighbouring country\n  is trying to trigger civil war; that claim\n  was reported as his allegation, not proof.\n\nWatch:\n  Blockade to 24 December, night raids planned,\n  and whether cleared highways stay open.\n\nSource:\n  The Daily Star, 21 December 2026, 10:20;\n  ThePrint / PTI, 21 December 2026;\n  The Business Standard, 21-22 December 2026\n\nLink:\n  https://www.thedailystar.net/news/politics/news/5-districts-focus-govt-bnp-take-tougher-line-4365831\n  https://theprint.in/world/bangladesh-hardens-crackdown-on-hasinas-awami-league-tightens-security-as-unrest-spreads/3132495/\n  https://www.tbsnews.net/bangladesh/gopalganj-remains-cut-15-districts-al-lockdown-enters-second-day-1639351\n  https://www.tbsnews.net/bangladesh/bgb-clears-road-blockades-restores-traffic-gopalganj-adjoining-areas-1639586\n\n[2] Banks curb digital services on cyber fears\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Cybersecurity / banking\n\nWhat happened:\n  At least 25 banks suspended or restricted\n  digital services, most citing cyber threats,\n  The Daily Star reported Monday. Bangladesh\n  Bank told banks not to restart digital\n  banking until security is 100 percent assured.\n  bKash suspended bank-linked services at\n  banks' request; BRAC Bank resumed digital\n  and agent banking Monday afternoon.\n  Three BDBL customers alleged about Tk 13 lakh\n  was taken without authorisation. Finance\n  Minister Amir Khosru Mahmud Chowdhury said\n  services would run off and on as a precaution\n  and called an urgent meeting for Tuesday.\n\nWhy it matters:\n  BGD e-GOV CIRT confirmed multi-stage intrusions\n  into state institutions on 9 December, largely\n  via unpatched software and weak or compromised\n  passwords. It also warned of the Caspian Raven\n  campaign targeting Microsoft 365 accounts.\n  The Daily Star said no link has been established\n  between state-server attacks and bank thefts,\n  and CIRT found no successful Caspian Raven\n  break-in. Counts of affected banks vary by\n  time of reporting: 17 earlier, 25 later.\n\nWatch:\n  Tuesday finance meeting, which services return,\n  and any BB list of hacked accounts or losses.\n\nSource:\n  The Daily Star, 21 December 2026, 11:16\n  and 16:20; bdnews24, 21 December 2026\n\nLink:\n  https://www.thedailystar.net/business/news/customers-lose-digital-access-25-banks-curb-services-precaution-4365911\n  https://www.thedailystar.net/news/technology/news/cyberattacks-banks-and-govt-servers-whats-happened-so-far-whats-next-4366116\n  https://bdnews24.com/economy/ozzgeg8ag6\n\n[3] KNF hostages: no breakthrough in 18 days\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Hill Tracts / security\n\nWhat happened:\n  Eighteen days after KNF abducted three people\n  near the Bandarban-Rangamati border, there\n  is still no tangible progress on release.\n  KNF is refusing release unless all 76 prisoners\n  held over alleged KNF ties are freed, a govt\n  source said. Three detainees were earlier\n  freed on bail under special arrangements.\n  Joint forces are sweeping suspected areas.\n  A man was detained in Rangamati on Monday\n  over suspected KNF links.\n\nWhy it matters:\n  Tourism remains barred in Ruma, Rowangchhari\n  and Thanchi. Election Commission postponed\n  polls in four Thanchi union parishads and\n  Barathali union in Rangamati's Belaichhari\n  on security grounds.\n\nWatch:\n  Any renewed talks, ICRC role, or rescue move.\n  Ignore viral rescue claims unless confirmed.\n\nSource:\n  The Observer / TOB News, 21 December 2026,\n  7:19pm, updated 11:37pm\n\nLink:\n  https://tob.news/18-days-in-knf-captivity-no-end-in-sight-to-tri-border-hostage-crisis/\n\n[4] Dhaka, Delhi work on PM India visit setting\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Diplomacy / Ganges water\n\nWhat happened:\n  State Minister for Foreign Affairs Shama\n  Obaed Islam said Dhaka and Delhi are making\n  efforts to create a conducive environment\n  for PM Tarique Rahman's visit to New Delhi.\n  On Ganges water, she said no agreement yet\n  does not mean there will be no agreement.\n\nWhy it matters:\n  The 30-year Ganges Water Sharing Treaty\n  expired 12 December without renewal or a\n  replacement. A PM visit could be the route\n  to restart talks, but no date was announced.\n\nWatch:\n  A visit date, and any formal water talks.\n\nSource:\n  The Daily Star, 21 December 2026, 16:22\n\nLink:\n  https://www.thedailystar.net/news/bangladesh/diplomacy/news/dhaka-delhi-working-create-conducive-environment-pm-tariques-india-visit-shama-obaed-4366171\n\n[5] Dhaka monorail: three priority routes\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Transport / Dhaka\n\nWhat happened:\n  Govt plans monorail on 18 Dhaka routes.\n  PM Tarique Rahman directed officials to\n  prioritise three first-phase routes:\n  Kamalapur-Madartek via Sabujbagh and Basabo\n  (MR-9); Farmgate-Atibazar via Mohammadpur\n  (MR-18); Agargaon-Vakurta (MR-6).\n  A 232km elevated Dhaka-Chattogram expressway,\n  estimated at Tk 71,000 crore, was also discussed.\n\nWhy it matters:\n  It could serve underserved areas, but reports\n  gave no monorail cost, start date or finish\n  date. This is sequencing, not construction yet.\n\nWatch:\n  Project proposals, financing and land plans.\n\nSource:\n  The Business Standard, 21 December 2026;\n  The Daily Star, 21 December 2026\n\nLink:\n  https://www.tbsnews.net/bangladesh/govt-plans-monorail-18-routes-prioritises-3-first-phase-1639111\n  https://www.thedailystar.net/news/transport/news/govt-plans-monorail-three-priority-routes-dhaka-4366126\n\n[6] BB governor pushes district lending floor\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Economy / banking\n\nWhat happened:\n  Bangladesh Bank Governor Md Mostaqur Rahman\n  asked banks to raise per-capita loans in\n  every district to at least Tk 30,000 by\n  end-2027. Currently 54 of 64 districts are\n  below that level. He wants lending split\n  45 percent corporate, 35 percent CMSME and\n  20 percent retail by end of next year.\n\nWhy it matters:\n  Outstanding bank loans were Tk 18.13 lakh\n  crore in September 2026. The push aims to\n  spread credit beyond Dhaka, but weak banks\n  and high bad loans may limit how fast it moves.\n\nWatch:\n  Whether banks publish district targets and\n  whether SME and retail lending actually rises.\n\nSource:\n  The Daily Star, 21 December 2026, 07:36\n\nLink:\n  https://www.thedailystar.net/business/economy/news/raise-capita-loans-tk-30000-nationwide-4365591\n\n[7] Measles, dengue tolls rise; Vitamin A drive\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Health\n\nWhat happened:\n  Six more children died with measles-like\n  symptoms in 24 hours to Monday 8am, taking\n  confirmed plus suspected measles deaths\n  since 15 March to 1,480. Confirmed deaths\n  remain 107. Another 921 suspected cases\n  were reported.\n  One person died of dengue and 398 were\n  hospitalised in 24 hours to Monday 8am;\n  dengue toll this year is now 562.\n  Govt will run Vitamin A Plus campaign on\n  29 December for 22,706,314 children aged\n  six to 59 months, 8am-4pm at about 120,000\n  centres plus 500 mobile centres.\n\nWhy it matters:\n  Both outbreaks continue deep into winter.\n  Vitamin A drive targets over 90 percent\n  coverage, with four follow-up days for\n  children missed on 29 December.\n\nWatch:\n  Daily DGHS bulletins and campaign turnout.\n\nSource:\n  bdnews24, 21 December 2026, 5:11pm;\n  The Daily Star, 21 December 2026;\n  Dhaka Tribune, 21 December 2026\n\nLink:\n  https://bdnews24.com/health/a9xiv5qx6k\n  https://www.thedailystar.net/news/healthcare/disease/news/one-die-dengue-398-hospitalised-24-hours-4366281\n  https://www.dhakatribune.com/bangladesh/health/428149/vitamin-a-plus-campaign-on-dec-29-targets-22.7\n\n[8] Cold eases, fog remains\n------------------------------------------------------------\nPriority:       LOW\nTopic:          Weather\n\nWhat happened:\n  Cold eased further and no district is now\n  under a cold wave, BMD said Monday, though\n  two districts were below 10C. Lowest was\n  8.5C in Tetulia in 24 hours to Monday 6am.\n  Weather may stay dry with partly cloudy\n  skies. Moderate to dense fog may form over\n  river basins late night to morning, with\n  light to moderate fog elsewhere.\n\nWhy it matters:\n  Less cold stress, but fog can still slow\n  roads, ferries and early flights.\n\nWatch:\n  Morning fog and any new cold-wave notice.\n\nSource:\n  bdnews24, 21 December 2026, 11:47am\n\nLink:\n  https://bdnews24.com/bangladesh/6d7e6nrgnk\n\n============================================================\nBOTTOM LINE\n============================================================\n- Security is the main story: tougher powers,\n  blockade disruption, and Hasina return window.\n- Banking cyber disruption is now nationwide;\n  Tuesday meeting and safe restarts matter most.\n- KNF, measles and dengue remain unresolved.\n\n------------------------------------------------------------"
+}

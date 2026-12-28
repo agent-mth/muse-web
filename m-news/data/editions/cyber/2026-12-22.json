@@ -1,0 +1,158 @@
+{
+  "section": "cyber",
+  "sectionLabel": "Cyber security",
+  "date": "2026-12-22",
+  "publishedLabel": "Wednesday, 23 December 2026",
+  "kind": "full",
+  "tldr": [
+    "CISA added exploited ServiceNow AI Platform and Apple iOS flaws to KEV, both due 25 December.",
+    "A hijacked CI account shipped a credential stealer in pymilvus 3.0.6; Vercel removed 9,100 bad AI skills.",
+    "W3C reset all passwords after a validator breach; Yazio breach scope put at 26.5 million users."
+  ],
+  "contents": [
+    "CISA KEV: ServiceNow and Apple, due 25 Dec",
+    "pymilvus 3.0.6 shipped credential stealer",
+    "Vercel removes 9,100 malicious AI skills",
+    "W3C breached via HTML validator flaw",
+    "Yazio breach: 26.5 million users",
+    "Coinbase drops AU10TIX after ID breach",
+    "Rhysida claims 1,176 GB credit-union theft",
+    "AdvancedMD begins phased restoration",
+    "ShinyHunters indictment unsealed in US"
+  ],
+  "items": [
+    {
+      "n": 1,
+      "headline": "CISA KEV: ServiceNow and Apple, due 25 Dec",
+      "priority": "HIGH",
+      "topic": "Actively exploited vulnerabilities",
+      "what": "On 22 Dec CISA added ServiceNow AI Platform CVE-2026-138442 (unauthenticated sandbox escape, code execution) and Apple CVE-2026-145459 (MobileBackup flaw, code execution) to KEV. Federal deadline for both: 25 December 2026.",
+      "why": "KEV listing means known exploitation. ServiceNow flaw needs no login; Apple said its flaw may have been used against specific targeted individuals.",
+      "watchLabel": "Action",
+      "watch": "Update iPhone/iPad to iOS/iPadOS 27.3.1. Patch self-hosted ServiceNow per advisory KB3241765 and check for compromise.",
+      "source": "CISA alert via OpenText, 22 December 2026",
+      "links": [
+        "https://community.opentextcybersecurity.com/vulnerability-vault-228/alert-cisa-adds-two-known-exploited-vulnerabilities-to-catalog-release-date-december-22-2026-366546"
+      ]
+    },
+    {
+      "n": 2,
+      "headline": "pymilvus 3.0.6 shipped credential stealer",
+      "priority": "HIGH",
+      "topic": "Supply-chain attack, AI developers",
+      "what": "On 22 Dec a hijacked CI robot account pushed credential-stealing code to milvus-io/pymilvus and released version 3.0.6 to PyPI. It was live about 30 minutes; reports say bugs blocked exfiltration before removal. Safe version: 3.0.5.",
+      "why": "The stealer targeted cloud, source-control, environment and AI developer credentials through the project's own trusted publishing workflow.",
+      "watchLabel": "Action",
+      "watch": "Remove pymilvus 3.0.6 / 3.1.0rc122 if installed, pin 3.0.5, and rotate exposed secrets anyway.",
+      "source": "Carthage Electronics threat brief, 22 Dec 2026",
+      "links": [
+        "https://carthageelectronics.com/december-22-2026-cve-threat-brief/"
+      ]
+    },
+    {
+      "n": 3,
+      "headline": "Vercel removes 9,100 malicious AI skills",
+      "priority": "HIGH",
+      "topic": "AI agent supply chain (update)",
+      "what": "Update to yesterday's LeaderboardCoup item: Vercel removed and blocked 9,100 malicious skills from skills.sh, up from at least 4,980 first reported. They delivered a Windows infostealer targeting browser data, crypto wallets, and Steam/Roblox sessions.",
+      "why": "Fake popularity rankings pushed agent skills that instruct coding agents to run malware.",
+      "watchLabel": "Action",
+      "watch": "Inspect installed skills and shell history for untrusted install URLs or script commands; treat unscanned skills as untrusted.",
+      "source": "GhostTerminal citing BleepingComputer/JFrog, 22 December 2026",
+      "links": [
+        "https://www.ghostterminal.com/crypto-market-news/security-update-2026-12-22/"
+      ]
+    },
+    {
+      "n": 4,
+      "headline": "W3C breached via HTML validator flaw",
+      "priority": "HIGH",
+      "topic": "Breach, exploited 9.8 flaw",
+      "what": "W3C disclosed 21 Dec that an attacker used a critical Nu HTML Checker flaw (GHSA-h42g-x9f9-rgvr, CVSS 9.8, no CVE) on 19-20 Dec, spent 32 hours inside, and copied hashed account passwords, member records, some staff/board mailboxes, documents and source code. Fix 26.12.22 shipped 22 Dec; validators remain offline.",
+      "why": "Anyone self-hosting the checker as a web service had unauthenticated remote code execution.",
+      "watchLabel": "Action",
+      "watch": "Upgrade self-hosted Nu HTML Checker to 26.12.22 and hunt for compromise. W3C account holders: set a new password and change any reuse.",
+      "source": "The Hacker News, 22 December 2026",
+      "links": [
+        "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
+      ]
+    },
+    {
+      "n": 5,
+      "headline": "Yazio breach: 26.5 million users",
+      "priority": "MEDIUM",
+      "topic": "Data breach, health app",
+      "what": "Calorie app Yazio's November breach, via stolen technical credentials into an analytics system (15-16 Nov, found 18 Nov), affected about 26.5 million users, per a German regulator and a Texas filing. Data may include names, emails, birth dates, weight/height/dietary goals, meal photos, and invoice details. No passwords or full card/bank numbers. A 25,000 euro demand was refused.",
+      "why": "Health and billing details make phishing far more convincing, even without passwords.",
+      "watchLabel": "Action",
+      "watch": "Watch for Yazio-impersonating mail citing real billing details; verify through the app itself.",
+      "source": "SecurityWeek, 22 December 2026, 16:33 UTC",
+      "links": [
+        "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/"
+      ]
+    },
+    {
+      "n": 6,
+      "headline": "Coinbase drops AU10TIX after ID breach",
+      "priority": "MEDIUM",
+      "topic": "Third-party identity breach",
+      "what": "Coinbase notified customers 18 Dec that ID verification vendor AU10TIX was breached (access found 25 Nov; filing dates 19 Oct and 25 Nov). Records held names, government ID numbers, birth dates, and links to ID images and selfies. Texas filing lists 17,382 Texans; no total published. Coinbase ended the relationship. No SSNs, passwords, or bank data found accessed.",
+      "why": "ID numbers plus selfie/ID image links are strong identity-fraud and phishing material.",
+      "watchLabel": "Action",
+      "watch": "Watch: hang up on callers claiming to be Coinbase; affected users get free IDX monitoring until 18 March 2027 enrolment deadline.",
+      "source": "SecurityReview, 21 December 2026",
+      "links": [
+        "https://securityreview.com/news/coinbase-drops-au10tix-after-breach-exposes-customer-id-numbers-and-links-to"
+      ]
+    },
+    {
+      "n": 7,
+      "headline": "Rhysida claims 1,176 GB credit-union theft",
+      "priority": "MEDIUM",
+      "topic": "Ransomware claim, unverified",
+      "what": "Rhysida claims it stole 1,176 GB (73,476 files, 2010-2026) from First Community Credit Union, North Dakota, including SSNs for 54,076 people and over 35,000 debit card records, and says the credit union rejected its demand 19 Dec. Reported 22 Dec; not confirmed by the credit union and not independently verified.",
+      "why": "If true, members face long-running fraud and identity-theft risk. Treat figures as claims.",
+      "watchLabel": "Action",
+      "watch": "Watch for a statement from the credit union; members should monitor accounts and cards.",
+      "source": "Cyware Daily Threat Intelligence, 22 Dec 2026",
+      "links": [
+        "https://www.cyware.com/resources/threat-briefings/daily-threat-briefing/cyware-daily-threat-intelligence-december-22-2026"
+      ]
+    },
+    {
+      "n": 8,
+      "headline": "AdvancedMD begins phased restoration",
+      "priority": "MEDIUM",
+      "topic": "Healthcare outage update",
+      "what": "AdvancedMD, offline since 17 Dec after finding unauthorized activity, began phased restoration on 22 Dec afternoon (US time) with limited Practice Manager/EHR functions; most components were still in major outage that evening. It still does not believe patient PHI/PII was involved; investigation continues.",
+      "why": "Thousands of US practices lost records, scheduling, prescribing and billing for days.",
+      "watchLabel": "Action",
+      "watch": "Watch: users will need new passwords when access returns; full restore time still unstated.",
+      "source": "ForeThreat status updates, 22 December 2026",
+      "links": [
+        "https://forethreat.com/news/advancedmd-security-outage-dec-2026/"
+      ]
+    },
+    {
+      "n": 9,
+      "headline": "ShinyHunters indictment unsealed in US",
+      "priority": "MEDIUM",
+      "topic": "Enforcement",
+      "what": "The US Justice Department unsealed an indictment (filed Dec 2025, unsealed 21 Dec) naming two French nationals as ShinyHunters members who also ran BreachForums, charged with conspiracy and wire fraud, one also with aggravated identity theft. Both were arrested in France in 2025 and remain in custody there. Dutch prosecutors separately allege a murder-for-hire plot against a Google researcher; denied.",
+      "why": "ShinyHunters is tied to data theft and extortion against many companies; charges are allegations.",
+      "watchLabel": "Action",
+      "watch": "Watch for extradition and further arrests.",
+      "source": "The Hacker News law-enforcement index, 22 December 2026",
+      "links": [
+        "https://thehackernews.com/search/label/law%20enforcement"
+      ]
+    }
+  ],
+  "bottomLine": [
+    "============================================================",
+    "Patch first: Apple 27.3.1 and ServiceNow, both exploited and due 25 December for agencies.",
+    "Supply chain is the theme: pymilvus, fake AI skills, and a validator flaw all abused trust.",
+    "Watch AdvancedMD restoration, any FCCU confirmation, and fallout from W3C/Yazio data."
+  ],
+  "fullText": "============================================================\n[M] NEWS UPDATE\nCyber security\n============================================================\n\nDhaka: Wednesday, 23 December 2026, 8:00am\nTexas: Tuesday, 22 December 2026, 8:00pm\n\n------------------------------------------------------------\nTL;DR\n------------------------------------------------------------\n1. CISA added exploited ServiceNow AI Platform and\n   Apple iOS flaws to KEV, both due 25 December.\n2. A hijacked CI account shipped a credential stealer\n   in pymilvus 3.0.6; Vercel removed 9,100 bad AI skills.\n3. W3C reset all passwords after a validator breach;\n   Yazio breach scope put at 26.5 million users.\n\n------------------------------------------------------------\nCONTENTS\n------------------------------------------------------------\nA. Cyber security\n   1. CISA KEV: ServiceNow and Apple, due 25 Dec\n   2. pymilvus 3.0.6 shipped credential stealer\n   3. Vercel removes 9,100 malicious AI skills\n   4. W3C breached via HTML validator flaw\n   5. Yazio breach: 26.5 million users\n   6. Coinbase drops AU10TIX after ID breach\n   7. Rhysida claims 1,176 GB credit-union theft\n   8. AdvancedMD begins phased restoration\n   9. ShinyHunters indictment unsealed in US\n\n============================================================\nA. CYBER SECURITY\n============================================================\n\n[1] CISA KEV: ServiceNow and Apple, due 25 Dec\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Actively exploited vulnerabilities\n\nWhat happened:\n  On 22 Dec CISA added ServiceNow AI Platform\n  CVE-2026-138442 (unauthenticated sandbox escape,\n  code execution) and Apple CVE-2026-145459\n  (MobileBackup flaw, code execution) to KEV.\n  Federal deadline for both: 25 December 2026.\n\nWhy it matters:\n  KEV listing means known exploitation. ServiceNow\n  flaw needs no login; Apple said its flaw may have\n  been used against specific targeted individuals.\n\nAction:\n  Update iPhone/iPad to iOS/iPadOS 27.3.1. Patch\n  self-hosted ServiceNow per advisory KB3241765\n  and check for compromise.\n\nSource:\n  CISA alert via OpenText, 22 December 2026\n\nLink:\n  https://community.opentextcybersecurity.com/vulnerability-vault-228/alert-cisa-adds-two-known-exploited-vulnerabilities-to-catalog-release-date-december-22-2026-366546\n\n[2] pymilvus 3.0.6 shipped credential stealer\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Supply-chain attack, AI developers\n\nWhat happened:\n  On 22 Dec a hijacked CI robot account pushed\n  credential-stealing code to milvus-io/pymilvus\n  and released version 3.0.6 to PyPI. It was live\n  about 30 minutes; reports say bugs blocked\n  exfiltration before removal. Safe version: 3.0.5.\n\nWhy it matters:\n  The stealer targeted cloud, source-control,\n  environment and AI developer credentials through\n  the project's own trusted publishing workflow.\n\nAction:\n  Remove pymilvus 3.0.6 / 3.1.0rc122 if installed,\n  pin 3.0.5, and rotate exposed secrets anyway.\n\nSource:\n  Carthage Electronics threat brief, 22 Dec 2026\n\nLink:\n  https://carthageelectronics.com/december-22-2026-cve-threat-brief/\n\n[3] Vercel removes 9,100 malicious AI skills\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          AI agent supply chain (update)\n\nWhat happened:\n  Update to yesterday's LeaderboardCoup item:\n  Vercel removed and blocked 9,100 malicious\n  skills from skills.sh, up from at least 4,980\n  first reported. They delivered a Windows\n  infostealer targeting browser data, crypto\n  wallets, and Steam/Roblox sessions.\n\nWhy it matters:\n  Fake popularity rankings pushed agent skills\n  that instruct coding agents to run malware.\n\nAction:\n  Inspect installed skills and shell history for\n  untrusted install URLs or script commands;\n  treat unscanned skills as untrusted.\n\nSource:\n  GhostTerminal citing BleepingComputer/JFrog,\n  22 December 2026\n\nLink:\n  https://www.ghostterminal.com/crypto-market-news/security-update-2026-12-22/\n\n[4] W3C breached via HTML validator flaw\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Breach, exploited 9.8 flaw\n\nWhat happened:\n  W3C disclosed 21 Dec that an attacker used a\n  critical Nu HTML Checker flaw (GHSA-h42g-x9f9-rgvr,\n  CVSS 9.8, no CVE) on 19-20 Dec, spent 32 hours\n  inside, and copied hashed account passwords,\n  member records, some staff/board mailboxes,\n  documents and source code. Fix 26.12.22 shipped\n  22 Dec; validators remain offline.\n\nWhy it matters:\n  Anyone self-hosting the checker as a web service\n  had unauthenticated remote code execution.\n\nAction:\n  Upgrade self-hosted Nu HTML Checker to 26.12.22\n  and hunt for compromise. W3C account holders:\n  set a new password and change any reuse.\n\nSource:\n  The Hacker News, 22 December 2026\n\nLink:\n  https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html\n\n[5] Yazio breach: 26.5 million users\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Data breach, health app\n\nWhat happened:\n  Calorie app Yazio's November breach, via stolen\n  technical credentials into an analytics system\n  (15-16 Nov, found 18 Nov), affected about\n  26.5 million users, per a German regulator and\n  a Texas filing. Data may include names, emails,\n  birth dates, weight/height/dietary goals, meal\n  photos, and invoice details. No passwords or\n  full card/bank numbers. A 25,000 euro demand\n  was refused.\n\nWhy it matters:\n  Health and billing details make phishing far\n  more convincing, even without passwords.\n\nAction:\n  Watch for Yazio-impersonating mail citing real\n  billing details; verify through the app itself.\n\nSource:\n  SecurityWeek, 22 December 2026, 16:33 UTC\n\nLink:\n  https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/\n\n[6] Coinbase drops AU10TIX after ID breach\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Third-party identity breach\n\nWhat happened:\n  Coinbase notified customers 18 Dec that ID\n  verification vendor AU10TIX was breached\n  (access found 25 Nov; filing dates 19 Oct and\n  25 Nov). Records held names, government ID\n  numbers, birth dates, and links to ID images\n  and selfies. Texas filing lists 17,382 Texans;\n  no total published. Coinbase ended the\n  relationship. No SSNs, passwords, or bank data\n  found accessed.\n\nWhy it matters:\n  ID numbers plus selfie/ID image links are\n  strong identity-fraud and phishing material.\n\nAction:\n  Watch: hang up on callers claiming to be\n  Coinbase; affected users get free IDX monitoring\n  until 18 March 2027 enrolment deadline.\n\nSource:\n  SecurityReview, 21 December 2026\n\nLink:\n  https://securityreview.com/news/coinbase-drops-au10tix-after-breach-exposes-customer-id-numbers-and-links-to\n\n[7] Rhysida claims 1,176 GB credit-union theft\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Ransomware claim, unverified\n\nWhat happened:\n  Rhysida claims it stole 1,176 GB (73,476 files,\n  2010-2026) from First Community Credit Union,\n  North Dakota, including SSNs for 54,076 people\n  and over 35,000 debit card records, and says\n  the credit union rejected its demand 19 Dec.\n  Reported 22 Dec; not confirmed by the credit\n  union and not independently verified.\n\nWhy it matters:\n  If true, members face long-running fraud and\n  identity-theft risk. Treat figures as claims.\n\nAction:\n  Watch for a statement from the credit union;\n  members should monitor accounts and cards.\n\nSource:\n  Cyware Daily Threat Intelligence, 22 Dec 2026\n\nLink:\n  https://www.cyware.com/resources/threat-briefings/daily-threat-briefing/cyware-daily-threat-intelligence-december-22-2026\n\n[8] AdvancedMD begins phased restoration\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Healthcare outage update\n\nWhat happened:\n  AdvancedMD, offline since 17 Dec after finding\n  unauthorized activity, began phased restoration\n  on 22 Dec afternoon (US time) with limited\n  Practice Manager/EHR functions; most components\n  were still in major outage that evening. It\n  still does not believe patient PHI/PII was\n  involved; investigation continues.\n\nWhy it matters:\n  Thousands of US practices lost records,\n  scheduling, prescribing and billing for days.\n\nAction:\n  Watch: users will need new passwords when\n  access returns; full restore time still unstated.\n\nSource:\n  ForeThreat status updates, 22 December 2026\n\nLink:\n  https://forethreat.com/news/advancedmd-security-outage-dec-2026/\n\n[9] ShinyHunters indictment unsealed in US\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Enforcement\n\nWhat happened:\n  The US Justice Department unsealed an indictment\n  (filed Dec 2025, unsealed 21 Dec) naming two\n  French nationals as ShinyHunters members who\n  also ran BreachForums, charged with conspiracy\n  and wire fraud, one also with aggravated\n  identity theft. Both were arrested in France\n  in 2025 and remain in custody there. Dutch\n  prosecutors separately allege a murder-for-hire\n  plot against a Google researcher; denied.\n\nWhy it matters:\n  ShinyHunters is tied to data theft and extortion\n  against many companies; charges are allegations.\n\nAction:\n  Watch for extradition and further arrests.\n\nSource:\n  The Hacker News law-enforcement index,\n  22 December 2026\n\nLink:\n  https://thehackernews.com/search/label/law%20enforcement\n\n============================================================\nBOTTOM LINE\n============================================================\n- Patch first: Apple 27.3.1 and ServiceNow,\n  both exploited and due 25 December for agencies.\n- Supply chain is the theme: pymilvus, fake AI\n  skills, and a validator flaw all abused trust.\n- Watch AdvancedMD restoration, any FCCU\n  confirmation, and fallout from W3C/Yazio data.\n\n------------------------------------------------------------"
+}

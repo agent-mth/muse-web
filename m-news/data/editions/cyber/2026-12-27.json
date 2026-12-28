@@ -1,0 +1,190 @@
+{
+  "section": "cyber",
+  "sectionLabel": "Cyber security",
+  "date": "2026-12-27",
+  "publishedLabel": "Monday, 28 December 2026",
+  "kind": "full",
+  "tldr": [
+    "Blackboard confirmed unauthorized access through single sign-on and began restoring its LMS on 27 Dec, after a worldwide outage from 26 Dec.",
+    "Springer Nature says Nature, SpringerLink and publishing systems stay suspended; phased restoration is expected starting next week.",
+    "Vodafone UK, Yonsei University and Bunnings disclosed or widened breach warnings on 27 Dec.",
+    "No new CISA KEV additions were found; sources still cite the 23 Dec catalog as the latest."
+  ],
+  "contents": [
+    "Blackboard unauthorized access; restore begins",
+    "Springer Nature still offline after incident",
+    "Vodafone UK breach: bank details, under 25,000",
+    "Yonsei breach exposes ID and bank numbers",
+    "Orlando Health says ARTEX attack contained",
+    "Bunnings warns all online shoppers",
+    "xmlseclibs empty-key signature forgery fixed",
+    "authentik login bypasses get CVE records",
+    "PromptLayer closes after AI keys stolen",
+    "SkillRoulette stealer topped skills.sh",
+    "Unverified ransomware claims on 27 Dec"
+  ],
+  "items": [
+    {
+      "n": 1,
+      "headline": "Blackboard unauthorized access; restore begins",
+      "priority": "HIGH",
+      "topic": "Education platform breach",
+      "what": "Blackboard took its LMS offline worldwide on 26 Dec. On 27 Dec it confirmed unauthorized access to a limited number of customer environments through a single sign-on configuration issue. Restoration began that evening, expected over 24 to 36 hours.",
+      "why": "Data at a limited number of institutions may have been affected. Blackboard has not named them, given a count, or said what data was involved. Some customers must change their configuration before service returns.",
+      "watchLabel": "Action",
+      "watch": "Blackboard admins: follow the vendor config instructions before restoration. Users: treat unexpected reset or login links with caution.",
+      "source": "Blackboard status updates, 26-27 Dec 2026, via DAL-X summary, 27 Dec 2026",
+      "links": [
+        "https://www.dal-x.com/cybersecurity/incidents/blackboard-lms-offline-security-incident-december-2026/"
+      ]
+    },
+    {
+      "n": 2,
+      "headline": "Springer Nature still offline after incident",
+      "priority": "HIGH",
+      "topic": "Publishing platform outage",
+      "what": "Springer Nature said on 27 Dec it found evidence of a cybersecurity incident on 24 Dec and proactively shut down multiple systems. Websites and publishing systems remain suspended, including Nature, SpringerLink and manuscript submission.",
+      "why": "Research access and submissions are disrupted worldwide. The company says there is no evidence research records were impacted. Cause and attacker have not been disclosed.",
+      "watchLabel": "Action",
+      "watch": "Watch: phased restoration is expected to start in the coming week, after investigations are complete. No firm return date was given.",
+      "source": "Springer Nature notice, 27 Dec 2026, 21:20 CET, via TradingView / EQS",
+      "links": [
+        "https://www.tradingview.com/news/eqs:7600e5fb1094b:0-notice-of-cybersecurity-incident-at-springer-nature/"
+      ]
+    },
+    {
+      "n": 3,
+      "headline": "Vodafone UK breach: bank details, under 25,000",
+      "priority": "HIGH",
+      "topic": "Telecom data breach",
+      "what": "Vodafone confirmed on 27 Dec that an intruder accessed limited information for fewer than 25,000 UK customers. It found unauthorized access on 22 Dec and took affected systems offline. Affected customers were emailed.",
+      "why": "Data may include contact details, bank account numbers and sort codes, partial payment card details, and account or recent purchase data. Vodafone says PINs, banking logins and passwords were not accessed.",
+      "watchLabel": "Action",
+      "watch": "Affected UK customers: check bank statements and direct debits from 22 Dec, and beware phishing quoting real account details.",
+      "source": "BleepingComputer, 27 Dec 2026, 11:40am EST, reporting Vodafone statement",
+      "links": [
+        "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"
+      ]
+    },
+    {
+      "n": 4,
+      "headline": "Yonsei breach exposes ID and bank numbers",
+      "priority": "HIGH",
+      "topic": "University data breach",
+      "what": "Yonsei University said on 27 Dec an outsider accessed its homepage and Yonsei Portal on 24 Dec and leaked personal data. It isolated servers, blocked the attacker route, and asked Seoul police to investigate.",
+      "why": "Exposed data varied and included national ID numbers, bank account numbers, military service records, names, birth dates, contact details, and academic or employment records. The number affected was not disclosed.",
+      "watchLabel": "Action",
+      "watch": "Affected members were notified and could check their exposure from 28 Dec, 9:00am Korea time. Watch for impersonation texts, calls and mail.",
+      "source": "Moneycontrol, 27 Dec 2026, reporting Yonsei University statement",
+      "links": [
+        "https://www.moneycontrol.com/news/business/south-korea-s-yonsei-university-data-breach-exposes-bank-account-numbers-military-records-14111809.html"
+      ]
+    },
+    {
+      "n": 5,
+      "headline": "Orlando Health says ARTEX attack contained",
+      "priority": "HIGH",
+      "topic": "AI-assisted hospital attack",
+      "what": "Orlando Health said on 26 Dec it believes an ARTEX AI-powered cyberattack is contained. It took select IT systems offline on 20 Dec; staff used paper records. This was not in the previous daily summary.",
+      "why": "The system runs 28 hospitals. Core clinical systems still awaited outside security clearance. How attackers entered and whether patient or employee data was taken remain undisclosed.",
+      "watchLabel": "Action",
+      "watch": "Watch: restoration planning follows consultant attestation. No full recovery date was given.",
+      "source": "SecurityAffairs, 27 Dec 2026, reporting Orlando Health updates of 24-26 Dec",
+      "links": [
+        "https://securityaffairs.com/206556/ai/orlando-health-confirms-artex-ai-cyberattack-behind-hospital-it-outage.html"
+      ]
+    },
+    {
+      "n": 6,
+      "headline": "Bunnings warns all online shoppers",
+      "priority": "MEDIUM",
+      "topic": "Retail breach scope",
+      "what": "Bunnings emailed all Australia and New Zealand online shoppers on 26-27 Dec. It said it had contacted customers identified as affected, but could not confirm whether others were.",
+      "why": "The first incident involved about 70,000 customer and supplier records. A second access hit e-commerce order platforms. Data may include addresses, order details and Flybuys numbers. No evidence was found for passwords, birth dates or card details.",
+      "watchLabel": "Action",
+      "watch": "Bunnings online shoppers: watch for phishing using real order details. Verify messages through Bunnings directly, not message links.",
+      "source": "ABC News reporting, 27 Dec 2026, via ForeThreat summary",
+      "links": [
+        "https://forethreat.com/news/bunnings-data-breach-dec-2026/"
+      ]
+    },
+    {
+      "n": 7,
+      "headline": "xmlseclibs empty-key signature forgery fixed",
+      "priority": "HIGH",
+      "topic": "SAML / XML signature flaw",
+      "what": "CVE-2026-160417, published 26 Dec, is an xmlseclibs flaw accepting an empty HMAC key, or an unset key before 4.0.0, when verifying XML signatures. Fixes are 3.2.1 and 5.0.3.",
+      "why": "If an app verifies with an empty or unset key, forged XML such as a SAML assertion can pass as signed. Apps always loading a non-empty key are not affected. No exploitation was reported, and it was not in CISA KEV.",
+      "watchLabel": "Action",
+      "watch": "Upgrade xmlseclibs to 3.2.1 on older lines or 5.0.3 on 4.x and 5.x. Audit key loading so a verification key can never be empty.",
+      "source": "Ostorlab, checked 27 Dec 2026; CVE and advisory published 26 Dec 2026",
+      "links": [
+        "https://blog.ostorlab.co/xmlseclibs-signature-forgery-empty-hmac-cve-2026-160417.html"
+      ]
+    },
+    {
+      "n": 8,
+      "headline": "authentik login bypasses get CVE records",
+      "priority": "MEDIUM",
+      "topic": "Single sign-on patching",
+      "what": "CVE records published 26 Dec cover authentik CVE-2026-160086, an nginx forward-auth bypass rated 9.1, and CVE-2026-160087, a federated JWT account takeover rated 8.7.",
+      "why": "Fixes were already released on 25 Nov in 2026.5.9 and 2026.8.7, so scanner-only teams may have missed them. No exploitation was reported, and neither flaw was in CISA KEV.",
+      "watchLabel": "Action",
+      "watch": "Upgrade authentik to 2026.5.9, 2026.8.7 or later. Until then, do not use the nginx forward-auth integration.",
+      "source": "ForeThreat, 26 Dec 2026, reporting authentik advisories and CVE records",
+      "links": [
+        "https://forethreat.com/news/authentik-cve-2026-160086-nginx-forward-auth-bypass-dec-2026/"
+      ]
+    },
+    {
+      "n": 9,
+      "headline": "PromptLayer closes after AI keys stolen",
+      "priority": "HIGH",
+      "topic": "AI provider key theft",
+      "what": "PromptLayer said an attacker entered production systems on 18-19 Dec and stole customer API keys for third-party AI providers. Its report and permanent closure were announced 22 Dec. This was not in earlier daily summaries.",
+      "why": "OpenAI and Anthropic keys were confirmed decrypted; all stored provider credentials are treated as compromised. Queries returned 50,000 user, workspace and organization records in one recovered database copy.",
+      "watchLabel": "Action",
+      "watch": "Anyone who stored keys in PromptLayer: revoke and replace every key directly with each AI provider, and check usage and billing.",
+      "source": "ForeThreat, reporting PromptLayer security incident report dated 22 Dec 2026",
+      "links": [
+        "https://forethreat.com/news/promptlayer-breach-customer-ai-provider-api-keys-shutdown-dec-2026/"
+      ]
+    },
+    {
+      "n": 10,
+      "headline": "SkillRoulette stealer topped skills.sh",
+      "priority": "HIGH",
+      "topic": "Malicious AI agent skill",
+      "what": "AIR Security reported on 25 Dec that the top trending skills.sh skill on 22 Dec delivered MopsStealer, despite passing three platform audits. This was not in earlier summaries.",
+      "why": "The Windows stealer targeted Claude Code, Codex and Gemini CLI credential files, plus browser secrets, and left a persistent loader. Audit badges and rankings did not stop it.",
+      "watchLabel": "Action",
+      "watch": "If such a skill ran on Windows, isolate and rebuild the machine, then rotate agent and other credentials from a clean device.",
+      "source": "AIR Security SkillRoulette report, 25 Dec 2026, via The Injection summary",
+      "links": [
+        "https://theinjection.dev/items/air-skillroulette/"
+      ]
+    },
+    {
+      "n": 11,
+      "headline": "Unverified ransomware claims on 27 Dec",
+      "priority": "LOW",
+      "topic": "Extortion claims, unconfirmed",
+      "what": "Ransomware groups claimed on 27 Dec to hold 95 GB from Dentons Sirote, 63 GB from Nordstrom, and 150 GB of LyondellBasell HR files with a US$5 million demand.",
+      "why": "These are attacker claims from leak-site reporting. The organizations had not confirmed them in the sources checked, so treat the amounts and contents as unverified.",
+      "watchLabel": "Action",
+      "watch": "Watch: wait for company or regulator confirmation before treating these as breaches.",
+      "source": "Data Breach Watch and QPulse summaries, discovered / reported 27 Dec 2026",
+      "links": [
+        "https://databreach.watch/breaches/2026/december"
+      ]
+    }
+  ],
+  "bottomLine": [
+    "============================================================",
+    "Identity and access failures drove the day: Blackboard single sign-on, xmlseclibs keys, authentik bypasses and stolen AI keys.",
+    "Blackboard and Springer Nature restoration timing, and any data counts, are the main facts still missing.",
+    "Watch: PaperCut fixes were previously said to be due 28 Dec; keep internet-facing PaperCut servers blocked until patched.",
+    "No new CISA KEV additions were found in sources checked for 27 Dec."
+  ],
+  "fullText": "============================================================\n[M] NEWS UPDATE\nCyber security\n============================================================\nDhaka: Monday, 28 December 2026, 8:00am\nTexas: Sunday, 27 December 2026, 8:00pm\n------------------------------------------------------------\nTL;DR\n------------------------------------------------------------\n1. Blackboard confirmed unauthorized access through\n   single sign-on and began restoring its LMS on\n   27 Dec, after a worldwide outage from 26 Dec.\n2. Springer Nature says Nature, SpringerLink and\n   publishing systems stay suspended; phased\n   restoration is expected starting next week.\n3. Vodafone UK, Yonsei University and Bunnings\n   disclosed or widened breach warnings on 27 Dec.\n4. No new CISA KEV additions were found; sources\n   still cite the 23 Dec catalog as the latest.\n------------------------------------------------------------\nCONTENTS\n------------------------------------------------------------\nA. Cyber security\n   1. Blackboard unauthorized access; restore begins\n   2. Springer Nature still offline after incident\n   3. Vodafone UK breach: bank details, under 25,000\n   4. Yonsei breach exposes ID and bank numbers\n   5. Orlando Health says ARTEX attack contained\n   6. Bunnings warns all online shoppers\n   7. xmlseclibs empty-key signature forgery fixed\n   8. authentik login bypasses get CVE records\n   9. PromptLayer closes after AI keys stolen\n   10. SkillRoulette stealer topped skills.sh\n   11. Unverified ransomware claims on 27 Dec\n============================================================\nA. CYBER SECURITY\n============================================================\n[1] Blackboard unauthorized access; restore begins\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Education platform breach\nWhat happened:\n  Blackboard took its LMS offline worldwide on\n  26 Dec. On 27 Dec it confirmed unauthorized\n  access to a limited number of customer\n  environments through a single sign-on\n  configuration issue. Restoration began that\n  evening, expected over 24 to 36 hours.\nWhy it matters:\n  Data at a limited number of institutions may\n  have been affected. Blackboard has not named\n  them, given a count, or said what data was\n  involved. Some customers must change their\n  configuration before service returns.\nAction:\n  Blackboard admins: follow the vendor config\n  instructions before restoration. Users: treat\n  unexpected reset or login links with caution.\nSource:\n  Blackboard status updates, 26-27 Dec 2026,\n  via DAL-X summary, 27 Dec 2026\nLink:\n  https://www.dal-x.com/cybersecurity/incidents/blackboard-lms-offline-security-incident-december-2026/\n[2] Springer Nature still offline after incident\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Publishing platform outage\nWhat happened:\n  Springer Nature said on 27 Dec it found\n  evidence of a cybersecurity incident on\n  24 Dec and proactively shut down multiple\n  systems. Websites and publishing systems\n  remain suspended, including Nature,\n  SpringerLink and manuscript submission.\nWhy it matters:\n  Research access and submissions are disrupted\n  worldwide. The company says there is no\n  evidence research records were impacted.\n  Cause and attacker have not been disclosed.\nAction:\n  Watch: phased restoration is expected to\n  start in the coming week, after investigations\n  are complete. No firm return date was given.\nSource:\n  Springer Nature notice, 27 Dec 2026,\n  21:20 CET, via TradingView / EQS\nLink:\n  https://www.tradingview.com/news/eqs:7600e5fb1094b:0-notice-of-cybersecurity-incident-at-springer-nature/\n[3] Vodafone UK breach: bank details, under 25,000\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Telecom data breach\nWhat happened:\n  Vodafone confirmed on 27 Dec that an intruder\n  accessed limited information for fewer than\n  25,000 UK customers. It found unauthorized\n  access on 22 Dec and took affected systems\n  offline. Affected customers were emailed.\nWhy it matters:\n  Data may include contact details, bank account\n  numbers and sort codes, partial payment card\n  details, and account or recent purchase data.\n  Vodafone says PINs, banking logins and\n  passwords were not accessed.\nAction:\n  Affected UK customers: check bank statements\n  and direct debits from 22 Dec, and beware\n  phishing quoting real account details.\nSource:\n  BleepingComputer, 27 Dec 2026,\n  11:40am EST, reporting Vodafone statement\nLink:\n  https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/\n[4] Yonsei breach exposes ID and bank numbers\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          University data breach\nWhat happened:\n  Yonsei University said on 27 Dec an outsider\n  accessed its homepage and Yonsei Portal on\n  24 Dec and leaked personal data. It isolated\n  servers, blocked the attacker route, and asked\n  Seoul police to investigate.\nWhy it matters:\n  Exposed data varied and included national ID\n  numbers, bank account numbers, military\n  service records, names, birth dates, contact\n  details, and academic or employment records.\n  The number affected was not disclosed.\nAction:\n  Affected members were notified and could check\n  their exposure from 28 Dec, 9:00am Korea time.\n  Watch for impersonation texts, calls and mail.\nSource:\n  Moneycontrol, 27 Dec 2026, reporting\n  Yonsei University statement\nLink:\n  https://www.moneycontrol.com/news/business/south-korea-s-yonsei-university-data-breach-exposes-bank-account-numbers-military-records-14111809.html\n[5] Orlando Health says ARTEX attack contained\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          AI-assisted hospital attack\nWhat happened:\n  Orlando Health said on 26 Dec it believes an\n  ARTEX AI-powered cyberattack is contained.\n  It took select IT systems offline on 20 Dec;\n  staff used paper records. This was not in\n  the previous daily summary.\nWhy it matters:\n  The system runs 28 hospitals. Core clinical\n  systems still awaited outside security\n  clearance. How attackers entered and whether\n  patient or employee data was taken remain\n  undisclosed.\nAction:\n  Watch: restoration planning follows consultant\n  attestation. No full recovery date was given.\nSource:\n  SecurityAffairs, 27 Dec 2026, reporting\n  Orlando Health updates of 24-26 Dec\nLink:\n  https://securityaffairs.com/206556/ai/orlando-health-confirms-artex-ai-cyberattack-behind-hospital-it-outage.html\n[6] Bunnings warns all online shoppers\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Retail breach scope\nWhat happened:\n  Bunnings emailed all Australia and New Zealand\n  online shoppers on 26-27 Dec. It said it had\n  contacted customers identified as affected,\n  but could not confirm whether others were.\nWhy it matters:\n  The first incident involved about 70,000\n  customer and supplier records. A second access\n  hit e-commerce order platforms. Data may\n  include addresses, order details and Flybuys\n  numbers. No evidence was found for passwords,\n  birth dates or card details.\nAction:\n  Bunnings online shoppers: watch for phishing\n  using real order details. Verify messages\n  through Bunnings directly, not message links.\nSource:\n  ABC News reporting, 27 Dec 2026,\n  via ForeThreat summary\nLink:\n  https://forethreat.com/news/bunnings-data-breach-dec-2026/\n[7] xmlseclibs empty-key signature forgery fixed\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          SAML / XML signature flaw\nWhat happened:\n  CVE-2026-160417, published 26 Dec, is an\n  xmlseclibs flaw accepting an empty HMAC key,\n  or an unset key before 4.0.0, when verifying\n  XML signatures. Fixes are 3.2.1 and 5.0.3.\nWhy it matters:\n  If an app verifies with an empty or unset key,\n  forged XML such as a SAML assertion can pass\n  as signed. Apps always loading a non-empty\n  key are not affected. No exploitation was\n  reported, and it was not in CISA KEV.\nAction:\n  Upgrade xmlseclibs to 3.2.1 on older lines or\n  5.0.3 on 4.x and 5.x. Audit key loading so a\n  verification key can never be empty.\nSource:\n  Ostorlab, checked 27 Dec 2026;\n  CVE and advisory published 26 Dec 2026\nLink:\n  https://blog.ostorlab.co/xmlseclibs-signature-forgery-empty-hmac-cve-2026-160417.html\n[8] authentik login bypasses get CVE records\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Single sign-on patching\nWhat happened:\n  CVE records published 26 Dec cover authentik\n  CVE-2026-160086, an nginx forward-auth bypass\n  rated 9.1, and CVE-2026-160087, a federated\n  JWT account takeover rated 8.7.\nWhy it matters:\n  Fixes were already released on 25 Nov in\n  2026.5.9 and 2026.8.7, so scanner-only teams\n  may have missed them. No exploitation was\n  reported, and neither flaw was in CISA KEV.\nAction:\n  Upgrade authentik to 2026.5.9, 2026.8.7 or\n  later. Until then, do not use the nginx\n  forward-auth integration.\nSource:\n  ForeThreat, 26 Dec 2026, reporting\n  authentik advisories and CVE records\nLink:\n  https://forethreat.com/news/authentik-cve-2026-160086-nginx-forward-auth-bypass-dec-2026/\n[9] PromptLayer closes after AI keys stolen\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          AI provider key theft\nWhat happened:\n  PromptLayer said an attacker entered production\n  systems on 18-19 Dec and stole customer API\n  keys for third-party AI providers. Its report\n  and permanent closure were announced 22 Dec.\n  This was not in earlier daily summaries.\nWhy it matters:\n  OpenAI and Anthropic keys were confirmed\n  decrypted; all stored provider credentials are\n  treated as compromised. Queries returned\n  50,000 user, workspace and organization\n  records in one recovered database copy.\nAction:\n  Anyone who stored keys in PromptLayer: revoke\n  and replace every key directly with each AI\n  provider, and check usage and billing.\nSource:\n  ForeThreat, reporting PromptLayer security\n  incident report dated 22 Dec 2026\nLink:\n  https://forethreat.com/news/promptlayer-breach-customer-ai-provider-api-keys-shutdown-dec-2026/\n[10] SkillRoulette stealer topped skills.sh\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Malicious AI agent skill\nWhat happened:\n  AIR Security reported on 25 Dec that the top\n  trending skills.sh skill on 22 Dec delivered\n  MopsStealer, despite passing three platform\n  audits. This was not in earlier summaries.\nWhy it matters:\n  The Windows stealer targeted Claude Code,\n  Codex and Gemini CLI credential files, plus\n  browser secrets, and left a persistent loader.\n  Audit badges and rankings did not stop it.\nAction:\n  If such a skill ran on Windows, isolate and\n  rebuild the machine, then rotate agent and\n  other credentials from a clean device.\nSource:\n  AIR Security SkillRoulette report,\n  25 Dec 2026, via The Injection summary\nLink:\n  https://theinjection.dev/items/air-skillroulette/\n[11] Unverified ransomware claims on 27 Dec\n------------------------------------------------------------\nPriority:       LOW\nTopic:          Extortion claims, unconfirmed\nWhat happened:\n  Ransomware groups claimed on 27 Dec to hold\n  95 GB from Dentons Sirote, 63 GB from\n  Nordstrom, and 150 GB of LyondellBasell HR\n  files with a US$5 million demand.\nWhy it matters:\n  These are attacker claims from leak-site\n  reporting. The organizations had not confirmed\n  them in the sources checked, so treat the\n  amounts and contents as unverified.\nAction:\n  Watch: wait for company or regulator\n  confirmation before treating these as breaches.\nSource:\n  Data Breach Watch and QPulse summaries,\n  discovered / reported 27 Dec 2026\nLink:\n  https://databreach.watch/breaches/2026/december\n============================================================\nBOTTOM LINE\n============================================================\n- Identity and access failures drove the day:\n  Blackboard single sign-on, xmlseclibs keys,\n  authentik bypasses and stolen AI keys.\n- Blackboard and Springer Nature restoration\n  timing, and any data counts, are the main\n  facts still missing.\n- Watch: PaperCut fixes were previously said\n  to be due 28 Dec; keep internet-facing\n  PaperCut servers blocked until patched.\n- No new CISA KEV additions were found in\n  sources checked for 27 Dec.\n------------------------------------------------------------"
+}

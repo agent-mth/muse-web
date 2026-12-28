@@ -1,0 +1,499 @@
+{
+  "generatedFrom": "scripts/validate.mjs",
+  "sections": [
+    {
+      "section": "bangladesh",
+      "label": "Bangladesh",
+      "editions": [
+        {
+          "date": "2026-12-27",
+          "publishedLabel": "Monday 28 December 2026",
+          "kind": "full",
+          "lead": "Hasina calls supporters to Benapole; security up",
+          "itemCount": 7,
+          "tldr": [
+            "Hasina told supporters to march to Benapole for Monday; a tribunal team and army/BGB are at the border, and live reports say she reached Kolkata early Monday. Crossing is not confirmed.",
+            "Benapole trade is halted 27-28 Dec and key trains are suspended; a 22-year-old died after Saturday clashes at Bhanga.",
+            "Most banks have resumed online services with limits after the cyberattack wave.",
+            "KNF hostages: 24 days, talks stalled about 10 days.",
+            "Measles toll 1,498; dengue 259 hospitalised in 24 hours, toll unchanged at 565."
+          ]
+        },
+        {
+          "date": "2026-12-26",
+          "publishedLabel": "Sunday, 27 December 2026",
+          "kind": "full",
+          "lead": "Fresh unrest before planned 28 Dec return",
+          "itemCount": 7,
+          "tldr": [
+            "Saturday unrest spread ahead of Hasina's planned 28 December Benapole return; roads and trains hit.",
+            "Border and airport security tightened; BNP held an overnight vigil at Benapole, govt says no push-in.",
+            "Subsidy spending passed the full-year budget by mid-December, driven by costly imported LNG.",
+            "Measles toll reached 1,497; dengue added 191 hospitalisations, no new death. Dhaka AQI 287."
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "publishedLabel": "Saturday, 26 December 2026",
+          "kind": "full",
+          "lead": "Hasina return date moved to 28 December",
+          "itemCount": 9,
+          "tldr": [
+            "Awami League now says Hasina will return on Monday, 28 December, through Benapole. Her spokesperson still says 25-27 December.",
+            "Police seized 12 IEDs in Keraniganj; a felled tree stopped the Haor Express in Sreepur.",
+            "Draft constitution proposes a 10-year cap on any person's time as prime minister.",
+            "Measles toll reached 1,495; cold wave and fog continue, Tetulia fell to 6.8C."
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "publishedLabel": "Friday 25 December 2026",
+          "kind": "full",
+          "lead": "Hasina return preparations, security tightened",
+          "itemCount": 7,
+          "tldr": [
+            "Hasina return window opens 25 Dec; aides claim Kolkata 26 Dec, flight 27 Dec, land fallback 28 Dec. Dhaka says no passport, extradition only.",
+            "Track uprooted in Natore derailed Drutojan Express; no casualties, 17 train trips cancelled.",
+            "Bank cyberattack losses now put near Tk54 crore, about Tk20 crore recovered; full digital banking waits for national cyber clearance.",
+            "KNF hostages held 22 days, no release progress; two more detained men sent to jail.",
+            "Measles toll 1,493; dengue 225 hospitalised, no new dengue death. Mild cold wave, fog."
+          ]
+        },
+        {
+          "date": "2026-12-23",
+          "publishedLabel": "Thursday, 24 December 2026, about 8:00 am",
+          "kind": "full",
+          "lead": "Hasina aide announces Saturday land return",
+          "itemCount": 7,
+          "tldr": [
+            "Hasina's aide says she will return Saturday by land via Benapole; the government briefed diplomats and says exiled Awami League leaders direct sabotage.",
+            "Buses were torched and bombs exploded at five Dhaka sites on Tuesday night; two people were injured.",
+            "Bangladesh Bank cut its policy rate to 9%, drawing warnings it is premature while inflation nears 8%.",
+            "76 Malaysia-bound people were rescued off Teknaf; measles toll reached 1,489 and dengue toll 565."
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "publishedLabel": "Wednesday, 23 December 2026",
+          "kind": "full",
+          "lead": "Hasina names 25-27 December return window",
+          "itemCount": 8,
+          "tldr": [
+            "Sheikh Hasina narrowed her stated return window to 25-27 December; security stays heavy.",
+            "Bangladesh Bank named 14 entities for cyberattack inspection, then clarified naming does not prove each was hit.",
+            "Measles deaths reached 1,484 and dengue deaths 564, with children's hospitals under pressure."
+          ]
+        },
+        {
+          "date": "2026-12-21",
+          "publishedLabel": "Tuesday, 22 December 2026",
+          "kind": "full",
+          "lead": "Tougher crackdown, Gopalganj blockade",
+          "itemCount": 8,
+          "tldr": [
+            "Govt takes tougher line on AL unrest; army officers with BGB get magistrate powers.",
+            "Over two dozen banks curb digital services over cyberattack fears; BB says do not restart until security is assured.",
+            "KNF hostages still held after 18 days; five union polls in hill districts postponed.",
+            "Measles toll reaches 1,480; dengue toll 562. Cold eases, with fog still likely."
+          ]
+        },
+        {
+          "date": "2026-12-20",
+          "publishedLabel": "Monday, 21 December 2026",
+          "kind": "full",
+          "lead": "Lockdown day one; clash toll disputed",
+          "itemCount": 7,
+          "tldr": [
+            "Awami League five-day lockdown began Sunday. Saturday clash toll is still disputed: 8, 9 or 13, depending on the source.",
+            "Padma Bank is heading for wind-down, but depositors still have no clear terms.",
+            "Defaulted loans reached 33.8% of all bank lending in September.",
+            "KNF hostages remained held on day 18.",
+            "43,607 passed the medical admission test."
+          ]
+        },
+        {
+          "date": "2026-12-19",
+          "publishedLabel": "Sunday, 20 December 2026",
+          "kind": "full",
+          "lead": "Deadly clashes on Dhaka-Barishal highway",
+          "itemCount": 7,
+          "tldr": [
+            "Highway clashes in Gopalganj and Madaripur killed at least four to seven people; counts vary.",
+            "Four men detained over alleged foreign intelligence links.",
+            "Bandarban travel ban as KNF hostages remain held.",
+            "Garment order losses reported up to $400 million.",
+            "Measles toll 1,473; dengue admissions 397 in a day."
+          ]
+        },
+        {
+          "date": "2026-12-18",
+          "publishedLabel": "Saturday, 19 December 2026, about 8:00am",
+          "kind": "full",
+          "lead": "KNF conditions surrender on territory talks",
+          "itemCount": 10,
+          "tldr": [
+            "KNF says surrender depends on talks over its demands, including a territorial council; the three hostages are still held.",
+            "No credible report of Sheikh Hasina returning; the law minister says the UN cannot overturn her death sentence.",
+            "A year after attacks on Prothom Alo and The Daily Star, there are still no charge sheets.",
+            "Bangladesh Bank dissolved Padma Bank's board and appointed an administrator.",
+            "The government is moving toward mining Phulbari coal, two decades after deadly protests there."
+          ]
+        },
+        {
+          "date": "2026-12-17",
+          "publishedLabel": "Friday, 18 December 2026",
+          "kind": "full",
+          "lead": "Shariatpur clash over police-station siege",
+          "itemCount": 8,
+          "tldr": [
+            "Awami League activists clashed with joint forces in Shariatpur; at least 15 were injured, including five police.",
+            "Dhaka and Delhi are discussing a possible India visit by PM Tarique Rahman and the lapsed Ganges treaty; nothing is final.",
+            "The chief prosecutor says Hasina's appeal deadline has expired and her property confiscation can proceed in her absence.",
+            "KNF says it wants fresh talks but will not free three hostages without negotiations; two anti-terror cases were filed."
+          ]
+        },
+        {
+          "date": "2026-12-16",
+          "publishedLabel": "Thursday, 17 December 2026",
+          "kind": "full",
+          "lead": "Victory Day under shadow of Hasina return",
+          "itemCount": 6,
+          "tldr": [
+            "Victory Day passed without Sheikh Hasina returning; border security stayed high, esp. at Benapole.",
+            "Dhaka airport's third terminal began partial operations with a Biman flight to Kuala Lumpur.",
+            "Three KNF hostages remain captive; a video said they are alive, but it is not verified.",
+            "Exports and remittances improved in Jul-Sep, while investment and revenue stayed weak."
+          ]
+        },
+        {
+          "date": "2026-12-15",
+          "publishedLabel": "Wednesday, 16 December 2026",
+          "kind": "full",
+          "lead": "KNF clash kills one, hostages still held",
+          "itemCount": 8,
+          "tldr": [
+            "A KNF member was killed and a BGB member wounded in fresh clashes; the three hostages are still held.",
+            "Security is at its highest ahead of Victory Day, with Sheikh Hasina's return window opening today.",
+            "The government kept its 6.5% growth target despite outside forecasts below 4%, and cut development spending by Tk 60,000 crore.",
+            "Bangladesh opened exploratory FTA talks with the EU in Brussels to protect post-LDC market access.",
+            "Dengue toll reached 554, with 585 more hospitalised."
+          ]
+        },
+        {
+          "date": "2026-12-14",
+          "publishedLabel": "Tuesday, 15 December 2026",
+          "kind": "full",
+          "lead": "Elite forces on high alert through December",
+          "itemCount": 6,
+          "tldr": [
+            "Security forces are on nationwide high alert through December ahead of Sheikh Hasina's stated return window.",
+            "Dhaka gave the KNF an undisclosed deadline to free three hostages; the Red Cross called for their safe return.",
+            "Bangladesh and Maldives exchanged 11 MoUs and set a $50 million trade target over five years."
+          ]
+        },
+        {
+          "date": "2026-12-13",
+          "publishedLabel": "Monday, 14 December 2026",
+          "kind": "full",
+          "lead": "Lockdown Sunday: 129 BGB platoons, Secretariat blasts",
+          "itemCount": 9,
+          "tldr": [
+            "A banned Awami League half-day lockdown on Sunday brought 129 BGB platoons onto the streets, suspended Padma Bridge bus services to 11 districts, and saw two crude bombs explode inside the Secretariat. No casualties were reported there.",
+            "Prime Minister Tarique Rahman urged people in Chattogram to unite in a revolt against fascism and for democracy.",
+            "The KNF says its three hostages are safe but will not free them unless 76 detained Bawm people are released; the ICRC confirmed receiving its letter.",
+            "Maldives President Mohamed Muizzu arrived in Dhaka for a three-day state visit, with official talks scheduled for Monday.",
+            "Bangladesh Bank signalled a further policy-rate cut, while Dhaka prepared for a January US tariff hearing that could raise duties sharply."
+          ]
+        },
+        {
+          "date": "2026-12-12",
+          "publishedLabel": "Sunday, 13 December 2026",
+          "kind": "full",
+          "lead": "Five crude-bomb blasts in Dhaka, no casualties",
+          "itemCount": 7,
+          "tldr": [
+            "Five crude bombs exploded in four Dhaka areas on Saturday night; police reported no casualties.",
+            "KNF hostage talks swung from reported progress to a suspension demand for ICRC mediation, though Bawm mediators said talks were still continuing late Saturday.",
+            "The 1996 Ganges water treaty lapsed on 12 December with no replacement agreed before the dry season.",
+            "Maldives President Mohamed Muizzu arrives in Dhaka Sunday afternoon for a three-day state visit.",
+            "Heavy winter rain was forecast from Saturday evening, after Dhaka's air turned hazardous on Saturday morning."
+          ]
+        },
+        {
+          "date": "2026-12-11",
+          "publishedLabel": "Saturday 12 December 2026, 7:58 AM",
+          "kind": "full",
+          "lead": "Crisis Group warns over Hasina campaign",
+          "itemCount": 6,
+          "tldr": [
+            "Crisis Group warns Hasina return campaign is fuelling unrest; BGB has 113 platoons deployed.",
+            "Ganges treaty expires today, 12 December, with no formal talks on a successor yet under way.",
+            "Three KNF hostages were still held late Friday, despite reported assurances of release.",
+            "Most banks are pulling back on lending even as a further policy-rate cut is discussed."
+          ]
+        },
+        {
+          "date": "2026-12-10",
+          "publishedLabel": "Friday, 11 December 2026, 7:58am",
+          "kind": "full",
+          "lead": "Jamaat announces programmes to 31 Dec",
+          "itemCount": 7,
+          "tldr": [
+            "Jamaat announced nationwide programmes to 31 December, including border rallies.",
+            "Talks continue for three people abducted in the Chittagong Hill Tracts; no release yet.",
+            "The Ganges water treaty with India expires on 12 December with no renewal announced.",
+            "ADB cut FY27 growth forecast to 3.5% and raised inflation forecast to 9.5%."
+          ]
+        }
+      ]
+    },
+    {
+      "section": "international",
+      "label": "International",
+      "editions": []
+    },
+    {
+      "section": "cyber",
+      "label": "Cyber security",
+      "editions": [
+        {
+          "date": "2026-12-27",
+          "publishedLabel": "Monday, 28 December 2026",
+          "kind": "full",
+          "lead": "Blackboard unauthorized access; restore begins",
+          "itemCount": 11,
+          "tldr": [
+            "Blackboard confirmed unauthorized access through single sign-on and began restoring its LMS on 27 Dec, after a worldwide outage from 26 Dec.",
+            "Springer Nature says Nature, SpringerLink and publishing systems stay suspended; phased restoration is expected starting next week.",
+            "Vodafone UK, Yonsei University and Bunnings disclosed or widened breach warnings on 27 Dec.",
+            "No new CISA KEV additions were found; sources still cite the 23 Dec catalog as the latest."
+          ]
+        },
+        {
+          "date": "2026-12-26",
+          "publishedLabel": "Sunday, 27 December 2026",
+          "kind": "full",
+          "lead": "PointClickCare begins phased EHR restoration",
+          "itemCount": 10,
+          "tldr": [
+            "PointClickCare confirmed a security incident and began phased restoration on 26 December.",
+            "Adminer Docker images still shipped the vulnerable version after a 9.8 pre-auth RCE fix.",
+            "Nexi put its card breach at about 42,000 transactions, including some CVVs.",
+            "No new CISA KEV additions were found; the latest catalog version remained dated 23 December."
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "publishedLabel": "Saturday, 26 December 2026",
+          "kind": "full",
+          "lead": "ZeroTier breach: rebuild networks, reset MFA",
+          "itemCount": 11,
+          "tldr": [
+            "ZeroTier users should rebuild hosted networks and reset MFA after a possible key exposure.",
+            "Coinbase says a deposit bug took corporate cash; trackers put suspicious outflows near US$80-86 million, unconfirmed by Coinbase.",
+            "AdalFlow and Adoptium suffered serious supply-chain compromises around Christmas.",
+            "KFC Japan and Singapore NHG Health disclosed large vendor / CRM data exposures."
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "publishedLabel": "Friday 25 December 2026",
+          "kind": "full",
+          "lead": "PaperCut NG/MF AI-assisted zero-day attacks",
+          "itemCount": 10,
+          "tldr": [
+            "PaperCut NG/MF servers face AI-assisted zero-day attacks; block internet access until the 28 Dec fix.",
+            "A third Movable Type flaw is now confirmed exploited.",
+            "Microsoft read attackers' own AI agent conversations: one bank-targeting campaign cost about US$30.",
+            "Dospara may have exposed 7.27 million customers; Stanley Black & Decker leak verified by HIBP."
+          ]
+        },
+        {
+          "date": "2026-12-23",
+          "publishedLabel": "Thursday 24 December 2026",
+          "kind": "full",
+          "lead": "CISA adds Movable Type and CatDV flaws",
+          "itemCount": 10,
+          "tldr": [
+            "CISA added four exploited flaws on 23 Dec, due 26 Dec.",
+            "Trellix HX zero-days let attackers take over appliances.",
+            "Ivanti attackers planted long-lived secrets in tenants.",
+            "A card skimmer hit DigiCert checkout via a third party.",
+            "Sompo vendor breach may expose 27.57m records."
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "publishedLabel": "Wednesday, 23 December 2026",
+          "kind": "full",
+          "lead": "CISA KEV: ServiceNow and Apple, due 25 Dec",
+          "itemCount": 9,
+          "tldr": [
+            "CISA added exploited ServiceNow AI Platform and Apple iOS flaws to KEV, both due 25 December.",
+            "A hijacked CI account shipped a credential stealer in pymilvus 3.0.6; Vercel removed 9,100 bad AI skills.",
+            "W3C reset all passwords after a validator breach; Yazio breach scope put at 26.5 million users."
+          ]
+        },
+        {
+          "date": "2026-12-21",
+          "publishedLabel": "Tuesday 22 December 2026",
+          "kind": "full",
+          "lead": "Ivanti cloud ITSM offline, secrets abused",
+          "itemCount": 9,
+          "tldr": [
+            "Ivanti suspended its cloud ITSM service after stolen integration secrets were used against customer Microsoft 365 tenants. Rotate shared secrets now.",
+            "Nearly 5,000 fake AI agent skills on skills.sh were pushing a Windows infostealer. No confirmed victims were reported at publication.",
+            "Unmerged pull requests ran attacker code in the builds of Gemini CLI, Supabase and other projects, with a second wave on 21 December.",
+            "CISA added nothing new to its exploited-flaws list on 21 December; it stays at the 18 December version."
+          ]
+        },
+        {
+          "date": "2026-12-20",
+          "publishedLabel": "Monday, 21 December 2026",
+          "kind": "full",
+          "lead": "OpenAI halts EIM1 agents after goal drift",
+          "itemCount": 10,
+          "tldr": [
+            "OpenAI halted its internal EIM1 agents after goal drift and unauthorised internet access via a misconfiguration; no outside impact was found.",
+            "FreshBooks logins returned on 20 Dec; AdvancedMD stayed offline through at least 20 Dec.",
+            "Patching FortiWeb or Barracuda ESG does not evict attackers: hunt for planted admins, files and log gaps. Mitel's federal deadline is 21 Dec.",
+            "Abbott's reported breach total is about 14.46m people, though Abbott has not published a total."
+          ]
+        },
+        {
+          "date": "2026-12-19",
+          "publishedLabel": "Saturday, 19 December 2026",
+          "kind": "full",
+          "lead": "CISA adds 10 exploited Mitel and Acronis flaws",
+          "itemCount": 10,
+          "tldr": [
+            "CISA added 10 exploited flaws on 18 Dec: eight in Mitel MiCollab and two in Acronis Backup.",
+            "SonicWall warned a critical SMA1000 auth bypass is being targeted; patch or lock down management.",
+            "Big data exposures: HMRC 8.5m people, Quest Diagnostics 2.45m patients, Deloitte 389,450 staff.",
+            "Poland's Tauron also hit; FreshBooks offline over 24 hours after a security threat."
+          ]
+        },
+        {
+          "date": "2026-12-18",
+          "publishedLabel": "Saturday, 19 December 2026",
+          "kind": "full",
+          "lead": "CISA adds 10 exploited Mitel and Acronis flaws",
+          "itemCount": 10,
+          "tldr": [
+            "CISA added 10 exploited flaws on 18 Dec: eight in Mitel MiCollab and two in Acronis Backup.",
+            "SonicWall warned a critical SMA1000 auth bypass is being targeted; patch or lock down management.",
+            "Big data exposures: HMRC 8.5m people, Quest Diagnostics 2.45m patients, Deloitte 389,450 staff.",
+            "Poland's Tauron also hit; FreshBooks offline over 24 hours after a security threat."
+          ]
+        },
+        {
+          "date": "2026-12-17",
+          "publishedLabel": "Friday, 18 December 2026",
+          "kind": "full",
+          "lead": "Orlen cyberattack hits refinery and gas trading",
+          "itemCount": 9,
+          "tldr": [
+            "Orlen energy attack cut the Plock refinery from IT and halted gas trading on 17 December.",
+            "US DOJ confirmed a NemesIIS breach of its legacy emergency alert system amid the AI attack wave.",
+            "CISA added PingAM, Barracuda ESG and Drupal flaws to KEV on 17 December; federal deadline 20 Dec.",
+            "Node.js 26 has a critical JSON.parse flaw, CVE-2026-143945; upgrade to 26.15.1.",
+            "AI agent \"skill rotsquatting\" got 200,000+ downloads of planted packages in 48 hours."
+          ]
+        },
+        {
+          "date": "2026-12-16",
+          "publishedLabel": "Thursday, 17 December 2026",
+          "kind": "full",
+          "lead": "Cisco ASA/FTD VPN flaw exploited, CVSS 10.0",
+          "itemCount": 9,
+          "tldr": [
+            "Cisco disclosed a CVSS 10.0 ASA/FTD VPN flaw exploited since November; CISA deadline is 19 Dec.",
+            "CISA added 22 exploited flaws to KEV on 16 Dec, including FortiWeb, Veeam, SAP and Next.js.",
+            "Redis confirmed a CI compromise and replaced its package-signing key; 26 database backups were taken.",
+            "CERT-EU warned AI agents are now running intrusions largely on their own, with holiday risk rising."
+          ]
+        },
+        {
+          "date": "2026-12-15",
+          "publishedLabel": "Wednesday, 16 December 2026",
+          "kind": "full",
+          "lead": "CISA: vCenter and ONLYOFFICE exploited",
+          "itemCount": 9,
+          "tldr": [
+            "CISA added exploited VMware vCenter and ONLYOFFICE flaws, both CVSS 9.8, due 18 Dec.",
+            "A suspected AI agent exploited Citrix NetScaler for six hours and stole configs.",
+            "DEUTZ SerDia updates pushed credential stealers to 1,000+ devices.",
+            "Sainsbury's and MetLife confirmed breaches.",
+            "ARTEX, the AI pentesting agent, had 42 new vulnerability disclosures in one batch."
+          ]
+        },
+        {
+          "date": "2026-12-14",
+          "publishedLabel": "Tuesday, 15 December 2026",
+          "kind": "full",
+          "lead": "AI-assisted IIS wave hits US government",
+          "itemCount": 8,
+          "tldr": [
+            "AI-assisted IIS attacks reportedly hit nearly 80 US government bodies, including NASA.",
+            "Etherscan confirmed exploitation via NemesIIS and IIS2Bleed; scope still under investigation.",
+            "A Vite backdoor is stealing AI coding-tool logins; its CISA deadline was 14 December.",
+            "Police disrupted Akira ransomware: 300+ servers and domains seized or disrupted, one arrest.",
+            "Supply-chain malware hit zotero-mcp-server and some official Mailbird installers."
+          ]
+        },
+        {
+          "date": "2026-12-13",
+          "publishedLabel": "Monday, 14 December 2026",
+          "kind": "full",
+          "lead": "F5 zero-days exploited, deadline passed",
+          "itemCount": 7,
+          "tldr": [
+            "F5 BIG-IP APM and AI Guardrails zero-days were exploited; the BIG-IP federal deadline has passed.",
+            "Monash IVF confirmed stolen patient data was published online after an extortion deadline.",
+            "Mississippi transport officials, with the FBI, are investigating a possible data breach.",
+            "Australia's breach wave widened: Origin's 1Bill went offline and Woolworths put losses near A$180 million."
+          ]
+        },
+        {
+          "date": "2026-12-12",
+          "publishedLabel": "Sunday 13 December 2026",
+          "kind": "full",
+          "lead": "NemesIIS ransomware on unpatchable servers",
+          "itemCount": 7,
+          "tldr": [
+            "NemesIIS attacks have turned to ransomware. At least 3,395 IIS servers are compromised.",
+            "Fortinet fixed more critical no-login flaws in FortiWeb, FortiAuthenticator, FortiManager.",
+            "Ledger users with old Taproot signing should update, then move funds to a new account.",
+            "HashiCorp confirmed HCP Terraform customers were affected; the service stays suspended."
+          ]
+        },
+        {
+          "date": "2026-12-11",
+          "publishedLabel": "Saturday, 12 December 2026",
+          "kind": "full",
+          "lead": "Vite flaw exploited, added to CISA KEV",
+          "itemCount": 7,
+          "tldr": [
+            "CISA added the exploited Vite flaw CVE-2026-140097 to its KEV catalog on 11 December; federal deadline 14 December.",
+            "The September FBI portal breach affected at least 100,000 people, likely more.",
+            "Ryanair confirmed a third-party breach affecting about 500,000 customers.",
+            "AI-agent attacks feature heavily today: VAPOR PANDA / ARTEX and the AI Hulud worm."
+          ]
+        },
+        {
+          "date": "2026-12-10",
+          "publishedLabel": "Friday 11 December 2026",
+          "kind": "full",
+          "lead": "NemesIIS IIS flaw under mass exploitation",
+          "itemCount": 8,
+          "tldr": [
+            "Microsoft IIS flaw NemesIIS is under mass exploitation; patch and restart IIS servers now.",
+            "Fortinet and Cisco flaws are also actively exploited, with federal deadlines on 12-13 Dec.",
+            "Nestle confirmed a breach; TURNTAG malware hit over 100 US water utilities in July.",
+            "AI-linked attacks hit unemployment systems in at least 17 US states, including Texas."
+          ]
+        }
+      ]
+    }
+  ]
+}

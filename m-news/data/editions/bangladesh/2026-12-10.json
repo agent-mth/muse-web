@@ -1,0 +1,130 @@
+{
+  "section": "bangladesh",
+  "sectionLabel": "Bangladesh",
+  "date": "2026-12-10",
+  "publishedLabel": "Friday, 11 December 2026, 7:58am",
+  "kind": "full",
+  "tldr": [
+    "Jamaat announced nationwide programmes to 31 December, including border rallies.",
+    "Talks continue for three people abducted in the Chittagong Hill Tracts; no release yet.",
+    "The Ganges water treaty with India expires on 12 December with no renewal announced.",
+    "ADB cut FY27 growth forecast to 3.5% and raised inflation forecast to 9.5%."
+  ],
+  "contents": [
+    "Jamaat announces programmes to 31 Dec",
+    "Government warns talks on CHT hostages will not drag on",
+    "Ganges treaty expires 12 December",
+    "ADB lowers growth, raises inflation",
+    "Bangladesh Bank offers dollars for private import payments",
+    "Bangladesh-US defence dialogue ends",
+    "Cyclone Kani far from coast"
+  ],
+  "items": [
+    {
+      "n": 1,
+      "headline": "Jamaat announces programmes to 31 Dec",
+      "priority": "HIGH",
+      "topic": "Politics / border",
+      "what": "Jamaat-e-Islami announced nationwide programmes from 11 to 31 December. Rallies are planned at six India border points, and activists will be active at borders from 13 to 31 December.",
+      "why": "The party says it wants to stop alleged illegal entry by Awami League leaders. Protests also cover CHT violence and implementation of the referendum mandate.",
+      "watchLabel": "Watch",
+      "watch": "Rallies in Dhaka and 12 metropolitan cities on 11 December, and any border incidents from 13 December.",
+      "source": "The Business Standard, 10 December 2026; The Daily Star, 10 December 2026, 18:25",
+      "links": [
+        "https://www.tbsnews.net/bangladesh/politics/jamaat-announces-nationwide-progs-11-23-dec-protest-rallies-six-border-points",
+        "https://www.thedailystar.net/news/politics/news/jamaat-deploy-activists-along-border-prevent-al-leaders-return-taher-4357641"
+      ]
+    },
+    {
+      "n": 2,
+      "headline": "Government warns talks on CHT hostages",
+      "priority": "HIGH",
+      "topic": "Public safety / CHT",
+      "what": "Home Minister Salahuddin Ahmed said on 10 December that dialogue for a BGB member and two civilians abducted in the CHT would not continue indefinitely. A negotiating committee met on 9 December, with talks due to continue on 10 December.",
+      "why": "Four security personnel were killed in the 3 December ambush. The minister said the issue concerns sovereignty and territorial integrity.",
+      "watchLabel": "Watch",
+      "watch": "Any release, deadline, or security operation in Bandarban and Rangamati.",
+      "source": "The Business Standard, 10 December 2026",
+      "links": [
+        "https://www.tbsnews.net/bangladesh/govt-wont-allow-prolonged-negotiations-release-3-hostages-held-knf-salahuddin-1629131"
+      ]
+    },
+    {
+      "n": 3,
+      "headline": "Ganges treaty expires 12 December",
+      "priority": "HIGH",
+      "topic": "Diplomacy / water",
+      "what": "The 30-year Ganges Water Sharing Treaty with India expires on 12 December. Bangladesh proposed a new agreement with a guarantee clause modelled on 1977, instead of a simple renewal.",
+      "why": "Without a new or interim arrangement, dry-season sharing at Farakka from January would have no binding framework. This affects the south-western region.",
+      "watchLabel": "Watch",
+      "watch": "Any announcement from Dhaka or Delhi before or just after 12 December.",
+      "source": "The Daily Star, 9 December 2026; Prothom Alo, 9 December 2026, 13:09",
+      "links": [
+        "https://www.thedailystar.net/news/news/dhaka-seeks-new-ganges-treaty-1977-style-guarantee-clause-4356411",
+        "https://en.prothomalo.com/amp/story/bangladesh/qsyt3v5a9o"
+      ]
+    },
+    {
+      "n": 4,
+      "headline": "ADB lowers growth, raises inflation",
+      "priority": "HIGH",
+      "topic": "Economy",
+      "what": "The Asian Development Bank cut its FY2026-27 GDP growth forecast for Bangladesh to 3.5%, from 4.0%. It raised inflation forecast to 9.5%, from 9.0%.",
+      "why": "ADB cited weak private investment, energy constraints, labour unrest and slower export growth. Remittances and exports still support consumption.",
+      "watchLabel": "Watch",
+      "watch": "Inflation, energy supply, bank lending and whether reforms lift investment.",
+      "source": "New Age, 10 December 2026; The Financial Express, 10 December 2026",
+      "links": [
+        "https://www.newagebd.net/post/economy/326213/adb-cuts-bangladeshs-growth-forecast-to-35-per-cent",
+        "https://today.thefinancialexpress.com.bd/print/adb-too-lowers-gdp-growth-ups-inflation-1796839749"
+      ]
+    },
+    {
+      "n": 5,
+      "headline": "Bangladesh Bank offers dollars for",
+      "priority": "MEDIUM",
+      "topic": "Economy / foreign exchange",
+      "what": "Bangladesh Bank relaxed its dollar-sale policy so banks struggling to settle private import letters of credit can buy dollars from reserves. The change took effect immediately on 10 December.",
+      "why": "The move aims to ease pressure and volatility in the foreign-exchange market amid tight dollar supply.",
+      "watchLabel": "Watch",
+      "watch": "The taka rate for remittances and import payments in coming days.",
+      "source": "The Financial Express, 10 December 2026",
+      "links": [
+        "https://thefinancialexpress.com.bd/economy/bb-offers-dollar-to-banks-to-settle-pvt-import-lcs"
+      ]
+    },
+    {
+      "n": 6,
+      "headline": "Bangladesh-US defence dialogue ends",
+      "priority": "MEDIUM",
+      "topic": "Bangladesh-US",
+      "what": "The 12th Bangladesh-US Bilateral Defence Dialogue concluded in Dhaka after starting on 10 December, according to ISPR reporting. Brigadier General Sarah Roos led the US delegation.",
+      "why": "It keeps military-to-military contact active while regional security issues, including the CHT and Myanmar border, remain sensitive.",
+      "watchLabel": "Watch",
+      "watch": "Any joint statement or follow-up cooperation announced by either side.",
+      "source": "The Asian Age, December 2026, reporting ISPR",
+      "links": [
+        "https://dailyasianage.com/news/345618/bangladesh-us-bilateral-defence-dialogue-ends"
+      ]
+    },
+    {
+      "n": 7,
+      "headline": "Cyclone Kani far from coast",
+      "priority": "LOW",
+      "topic": "Weather",
+      "what": "Cyclonic Storm Kani was far out over the Bay of Bengal, about 2,400 km from Bangladeshi ports, moving away. Ports were told to monitor it; no warning signal was reported hoisted.",
+      "why": "No immediate weather change over Bangladesh was expected, apart from possible fog over river basins.",
+      "watchLabel": "Watch",
+      "watch": "Met Office updates if the track changes.",
+      "source": "Daily Voice of Asia, updated 11 December 2026, 07:30 Dhaka time",
+      "links": [
+        "https://www.dailyvoa.com/bangladesh/cyclone-kani-forms-far-out-in-the-bay-four-ports-put-on-watch"
+      ]
+    }
+  ],
+  "bottomLine": [
+    "Politics and border security dominate: Jamaat programmes, CHT hostages and the Ganges deadline all need watching.",
+    "The economy faces slower growth and higher inflation in ADB's new forecast, with dollar pressure still present."
+  ],
+  "fullText": "============================================================\n[M] NEWS UPDATE\nBangladesh\n============================================================\n\nDhaka: Friday, 11 December 2026, 7:58am\nTexas: Thursday, 10 December 2026, 7:58pm CST\n\n------------------------------------------------------------\nTL;DR\n------------------------------------------------------------\n1. Jamaat announced nationwide programmes to\n   31 December, including border rallies.\n2. Talks continue for three people abducted in\n   the Chittagong Hill Tracts; no release yet.\n3. The Ganges water treaty with India expires\n   on 12 December with no renewal announced.\n4. ADB cut FY27 growth forecast to 3.5% and\n   raised inflation forecast to 9.5%.\n\n------------------------------------------------------------\nCONTENTS\n------------------------------------------------------------\nA. Bangladesh\n   1. Jamaat announces programmes to 31 Dec\n   2. Government warns talks on CHT hostages\n      will not drag on\n   3. Ganges treaty expires 12 December\n   4. ADB lowers growth, raises inflation\n   5. Bangladesh Bank offers dollars for\n      private import payments\n   6. Bangladesh-US defence dialogue ends\n   7. Cyclone Kani far from coast\n\n============================================================\nA. BANGLADESH\n============================================================\n\n[1] Jamaat announces programmes to 31 Dec\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Politics / border\n\nWhat happened:\n  Jamaat-e-Islami announced nationwide\n  programmes from 11 to 31 December.\n  Rallies are planned at six India border\n  points, and activists will be active at\n  borders from 13 to 31 December.\n\nWhy it matters:\n  The party says it wants to stop alleged\n  illegal entry by Awami League leaders.\n  Protests also cover CHT violence and\n  implementation of the referendum mandate.\n\nWatch:\n  Rallies in Dhaka and 12 metropolitan\n  cities on 11 December, and any border\n  incidents from 13 December.\n\nSource:\n  The Business Standard, 10 December 2026;\n  The Daily Star, 10 December 2026, 18:25\n\nLink:\n  https://www.tbsnews.net/bangladesh/politics/jamaat-announces-nationwide-progs-11-23-dec-protest-rallies-six-border-points\n  https://www.thedailystar.net/news/politics/news/jamaat-deploy-activists-along-border-prevent-al-leaders-return-taher-4357641\n\n[2] Government warns talks on CHT hostages\n    will not drag on\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Public safety / CHT\n\nWhat happened:\n  Home Minister Salahuddin Ahmed said on\n  10 December that dialogue for a BGB member\n  and two civilians abducted in the CHT\n  would not continue indefinitely.\n  A negotiating committee met on 9 December,\n  with talks due to continue on 10 December.\n\nWhy it matters:\n  Four security personnel were killed in\n  the 3 December ambush. The minister said\n  the issue concerns sovereignty and\n  territorial integrity.\n\nWatch:\n  Any release, deadline, or security\n  operation in Bandarban and Rangamati.\n\nSource:\n  The Business Standard, 10 December 2026\n\nLink:\n  https://www.tbsnews.net/bangladesh/govt-wont-allow-prolonged-negotiations-release-3-hostages-held-knf-salahuddin-1629131\n\n[3] Ganges treaty expires 12 December\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Diplomacy / water\n\nWhat happened:\n  The 30-year Ganges Water Sharing Treaty\n  with India expires on 12 December.\n  Bangladesh proposed a new agreement with\n  a guarantee clause modelled on 1977,\n  instead of a simple renewal.\n\nWhy it matters:\n  Without a new or interim arrangement,\n  dry-season sharing at Farakka from\n  January would have no binding framework.\n  This affects the south-western region.\n\nWatch:\n  Any announcement from Dhaka or Delhi\n  before or just after 12 December.\n\nSource:\n  The Daily Star, 9 December 2026;\n  Prothom Alo, 9 December 2026, 13:09\n\nLink:\n  https://www.thedailystar.net/news/news/dhaka-seeks-new-ganges-treaty-1977-style-guarantee-clause-4356411\n  https://en.prothomalo.com/amp/story/bangladesh/qsyt3v5a9o\n\n[4] ADB lowers growth, raises inflation\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Economy\n\nWhat happened:\n  The Asian Development Bank cut its\n  FY2026-27 GDP growth forecast for\n  Bangladesh to 3.5%, from 4.0%.\n  It raised inflation forecast to 9.5%,\n  from 9.0%.\n\nWhy it matters:\n  ADB cited weak private investment,\n  energy constraints, labour unrest and\n  slower export growth. Remittances and\n  exports still support consumption.\n\nWatch:\n  Inflation, energy supply, bank lending\n  and whether reforms lift investment.\n\nSource:\n  New Age, 10 December 2026;\n  The Financial Express, 10 December 2026\n\nLink:\n  https://www.newagebd.net/post/economy/326213/adb-cuts-bangladeshs-growth-forecast-to-35-per-cent\n  https://today.thefinancialexpress.com.bd/print/adb-too-lowers-gdp-growth-ups-inflation-1796839749\n\n[5] Bangladesh Bank offers dollars for\n    private import payments\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Economy / foreign exchange\n\nWhat happened:\n  Bangladesh Bank relaxed its dollar-sale\n  policy so banks struggling to settle\n  private import letters of credit can\n  buy dollars from reserves.\n  The change took effect immediately on\n  10 December.\n\nWhy it matters:\n  The move aims to ease pressure and\n  volatility in the foreign-exchange\n  market amid tight dollar supply.\n\nWatch:\n  The taka rate for remittances and\n  import payments in coming days.\n\nSource:\n  The Financial Express, 10 December 2026\n\nLink:\n  https://thefinancialexpress.com.bd/economy/bb-offers-dollar-to-banks-to-settle-pvt-import-lcs\n\n[6] Bangladesh-US defence dialogue ends\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Bangladesh-US\n\nWhat happened:\n  The 12th Bangladesh-US Bilateral\n  Defence Dialogue concluded in Dhaka\n  after starting on 10 December,\n  according to ISPR reporting.\n  Brigadier General Sarah Roos led\n  the US delegation.\n\nWhy it matters:\n  It keeps military-to-military contact\n  active while regional security issues,\n  including the CHT and Myanmar border,\n  remain sensitive.\n\nWatch:\n  Any joint statement or follow-up\n  cooperation announced by either side.\n\nSource:\n  The Asian Age, December 2026,\n  reporting ISPR\n\nLink:\n  https://dailyasianage.com/news/345618/bangladesh-us-bilateral-defence-dialogue-ends\n\n[7] Cyclone Kani far from coast\n------------------------------------------------------------\nPriority:       LOW\nTopic:          Weather\n\nWhat happened:\n  Cyclonic Storm Kani was far out over\n  the Bay of Bengal, about 2,400 km\n  from Bangladeshi ports, moving away.\n  Ports were told to monitor it; no\n  warning signal was reported hoisted.\n\nWhy it matters:\n  No immediate weather change over\n  Bangladesh was expected, apart from\n  possible fog over river basins.\n\nWatch:\n  Met Office updates if the track changes.\n\nSource:\n  Daily Voice of Asia, updated\n  11 December 2026, 07:30 Dhaka time\n\nLink:\n  https://www.dailyvoa.com/bangladesh/cyclone-kani-forms-far-out-in-the-bay-four-ports-put-on-watch\n\n============================================================\nBOTTOM LINE\n------------------------------------------------------------\n- Politics and border security dominate:\n  Jamaat programmes, CHT hostages and the\n  Ganges deadline all need watching.\n- The economy faces slower growth and\n  higher inflation in ADB's new forecast,\n  with dollar pressure still present.\n\n------------------------------------------------------------"
+}

@@ -1,0 +1,129 @@
+{
+  "section": "cyber",
+  "sectionLabel": "Cyber security",
+  "date": "2026-12-13",
+  "publishedLabel": "Monday, 14 December 2026",
+  "kind": "full",
+  "tldr": [
+    "F5 BIG-IP APM and AI Guardrails zero-days were exploited; the BIG-IP federal deadline has passed.",
+    "Monash IVF confirmed stolen patient data was published online after an extortion deadline.",
+    "Mississippi transport officials, with the FBI, are investigating a possible data breach.",
+    "Australia's breach wave widened: Origin's 1Bill went offline and Woolworths put losses near A$180 million."
+  ],
+  "contents": [
+    "F5 zero-days exploited, deadline passed",
+    "Vite exploitation wider than first reported",
+    "Mississippi DOT investigates possible breach",
+    "Monash IVF patient data published online",
+    "Origin Energy's 1Bill taken offline",
+    "Woolworths loss estimate; Australia Post data advertised for sale",
+    "Sgcarmart and MyCarForum member breach"
+  ],
+  "items": [
+    {
+      "n": 1,
+      "headline": "F5 zero-days exploited, deadline passed",
+      "priority": "HIGH",
+      "topic": "Exploited vulnerabilities",
+      "what": "F5 says CVE-2026-145717 in BIG-IP APM with a VDI profile allows unauthenticated code execution and was exploited before hotfixes shipped on 9 Dec. CVE-2026-144435, an SSRF in F5 AI Guardrails and AI Red Team, was also exploited.",
+      "why": "CISA set 12 Dec for the BIG-IP fix, so unpatched systems are now past the federal deadline. The AI Guardrails deadline is 23 Dec.",
+      "watchLabel": "Action",
+      "watch": "Install the matching BIG-IP engineering hotfix or F5's iRule mitigation, hunt for compromise, and upgrade AI Guardrails / Red Team to 10.160.5.1.",
+      "source": "Socket Journal, 13 December 2026",
+      "links": [
+        "https://socketjournal.com/f5-big-ip-apm-zero-day-exploited/"
+      ]
+    },
+    {
+      "n": 2,
+      "headline": "Vite exploitation wider than first reported",
+      "priority": "HIGH",
+      "topic": "Developer-tool vulnerability update",
+      "what": "VulnCheck says exploitation of CVE-2026-140097 began 1 Dec, under a day after the CVE issued, with mass scanning from 5 Dec from over 700 IPs. Attackers targeted AI, cloud and Git credentials on exposed Vite dev servers.",
+      "why": "This updates yesterday's item: the window to hunt is longer, and CISA's fix deadline is 14 Dec.",
+      "watchLabel": "Action",
+      "watch": "Update Vite (8.3.7 / 8.2.5 / 8.1.7 / 7.3.8 / 6.4.6) or vite-plus 1.5.1, never expose dev servers, and rotate keys if one was exposed.",
+      "source": "The Hacker News, December 2026 (VulnCheck / Unit 42 reporting)",
+      "links": [
+        "http://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
+      ]
+    },
+    {
+      "n": 3,
+      "headline": "Mississippi DOT investigates possible breach",
+      "priority": "HIGH",
+      "topic": "Government / extortion claim",
+      "what": "On 13 Dec the Mississippi Department of Transportation said it is investigating a cyber threat and potential data breach with state IT, Homeland Security and the FBI. Systems remain operational. The Pear extortion group listed the agency claiming 164 TB; that claim is unverified and MDOT has not confirmed ransomware.",
+      "why": "A state transport agency is a high-value target; whether personal or vendor data was taken is still unknown.",
+      "watchLabel": "Action",
+      "watch": "Watch: for MDOT's findings on data exposure.",
+      "source": "Alcorn News MS, 13 December 2026, 2:28 pm CT",
+      "links": [
+        "https://alcornnewsms.com/alcorn-county-news/fbi-assisting-mdot-after-cybersecurity-incident-no-transportation-shutdown-reported/"
+      ]
+    },
+    {
+      "n": 4,
+      "headline": "Monash IVF patient data published online",
+      "priority": "HIGH",
+      "topic": "Healthcare data leak",
+      "what": "On 13 Dec Monash IVF confirmed stolen patient data was published online after an extortion deadline passed. Attackers had claimed records linked to over 18,000 patients; that figure is not confirmed. Financial details of 53 patients were earlier confirmed affected. The company holds a NSW Supreme Court interim injunction against further sharing.",
+      "why": "Fertility records are among the most sensitive health data; publication cannot be undone by an injunction.",
+      "watchLabel": "Action",
+      "watch": "Watch: do not access or share the leaked data; affected patients should use Monash IVF's support channels and beware scams.",
+      "source": "Hospital + Healthcare, 14 December 2026, reporting Monash IVF's 13 December statement",
+      "links": [
+        "https://www.hospitalhealth.com.au/content/facility-admin/news/stolen-patient-data-published-online-monash-ivf-confirms-1776579117"
+      ]
+    },
+    {
+      "n": 5,
+      "headline": "Origin Energy's 1Bill taken offline",
+      "priority": "MEDIUM",
+      "topic": "Energy subsidiary breach",
+      "what": "On 14 Dec (Australian time) Origin Energy said its own security testing found unauthorised access to customer systems at subsidiary 1Bill, a bill-management service. Systems were taken offline; scope and data affected are unknown. The ACSC was notified.",
+      "why": "Another major Australian brand joins December's breach wave, found by testing rather than by its own monitoring.",
+      "watchLabel": "Action",
+      "watch": "Watch: 1Bill customers should stay alert for scam emails, texts and calls.",
+      "source": "Trust Nothing, 14 December 2026, reporting Origin's ASX announcement that morning",
+      "links": [
+        "https://trustnothing.au/blog/origin-energy-1bill-december-2026"
+      ]
+    },
+    {
+      "n": 6,
+      "headline": "Woolworths loss estimate; Australia Post data",
+      "priority": "MEDIUM",
+      "topic": "Breach fallout",
+      "what": "Woolworths told the ASX its cyber incidents cut group sales by about A$180 million to 13 Dec, eCommerce remains closed with no restore date, and insurers were notified. Separately, ABC reported Australia Post customer data, over five million records, advertised for US$15,000; Australia Post is investigating the claim.",
+      "why": "Business interruption, not just privacy, is now the measurable cost, and stolen data is being monetised.",
+      "watchLabel": "Action",
+      "watch": "Watch: affected customers should expect targeted phishing using real names and addresses.",
+      "source": "Insurance Business Australia, 14 December 2026",
+      "links": [
+        "https://www.insurancebusinessmag.com/au/news/cyber/woolworths-cyber-loss-hits-180-million-as-insurers-notified-600916.aspx"
+      ]
+    },
+    {
+      "n": 7,
+      "headline": "Sgcarmart and MyCarForum member breach",
+      "priority": "MEDIUM",
+      "topic": "Consumer data breach",
+      "what": "On 13 Dec Singapore's Sgcarmart told members unauthorised access detected on 5 Dec may have exposed names, emails, mobile numbers, dates of birth, home addresses and vehicle registration numbers. All shared Sgcarmart / MyCarForum passwords were reset; no misuse found yet.",
+      "why": "Address plus vehicle plate plus date of birth is strong material for impersonation scams.",
+      "watchLabel": "Action",
+      "watch": "Watch: members must set a new password via the official site and beware impersonation.",
+      "source": "Channel News Asia, 13 December 2026",
+      "links": [
+        "https://www.channelnewsasia.com/singapore/sgcarmart-mycarforum-cyber-breach-data-cybersecurity-6713281"
+      ]
+    }
+  ],
+  "bottomLine": [
+    "============================================================",
+    "Patch-first items: F5 BIG-IP / AI Guardrails and exposed Vite dev servers.",
+    "Extortion is escalating from theft to publication, as Monash IVF shows.",
+    "Watch MDOT's breach findings and Australia's widening December breach wave."
+  ],
+  "fullText": "============================================================\n[M] NEWS UPDATE\nCyber security\n============================================================\n\nDhaka: Monday, 14 December 2026, 8:00 am\nTexas: Sunday, 13 December 2026, 8:00 pm\n\n------------------------------------------------------------\nTL;DR\n------------------------------------------------------------\n1. F5 BIG-IP APM and AI Guardrails zero-days were\n   exploited; the BIG-IP federal deadline has passed.\n2. Monash IVF confirmed stolen patient data was\n   published online after an extortion deadline.\n3. Mississippi transport officials, with the FBI,\n   are investigating a possible data breach.\n4. Australia's breach wave widened: Origin's 1Bill\n   went offline and Woolworths put losses near\n   A$180 million.\n\n------------------------------------------------------------\nCONTENTS\n------------------------------------------------------------\nA. Cyber security\n   1. F5 zero-days exploited, deadline passed\n   2. Vite exploitation wider than first reported\n   3. Mississippi DOT investigates possible breach\n   4. Monash IVF patient data published online\n   5. Origin Energy's 1Bill taken offline\n   6. Woolworths loss estimate; Australia Post data\n      advertised for sale\n   7. Sgcarmart and MyCarForum member breach\n\n============================================================\nA. CYBER SECURITY\n============================================================\n\n[1] F5 zero-days exploited, deadline passed\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Exploited vulnerabilities\n\nWhat happened:\n  F5 says CVE-2026-145717 in BIG-IP APM with a VDI\n  profile allows unauthenticated code execution and\n  was exploited before hotfixes shipped on 9 Dec.\n  CVE-2026-144435, an SSRF in F5 AI Guardrails and\n  AI Red Team, was also exploited.\n\nWhy it matters:\n  CISA set 12 Dec for the BIG-IP fix, so unpatched\n  systems are now past the federal deadline. The AI\n  Guardrails deadline is 23 Dec.\n\nAction:\n  Install the matching BIG-IP engineering hotfix or\n  F5's iRule mitigation, hunt for compromise, and\n  upgrade AI Guardrails / Red Team to 10.160.5.1.\n\nSource:\n  Socket Journal, 13 December 2026\n\nLink:\n  https://socketjournal.com/f5-big-ip-apm-zero-day-exploited/\n\n[2] Vite exploitation wider than first reported\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Developer-tool vulnerability update\n\nWhat happened:\n  VulnCheck says exploitation of CVE-2026-140097\n  began 1 Dec, under a day after the CVE issued,\n  with mass scanning from 5 Dec from over 700 IPs.\n  Attackers targeted AI, cloud and Git credentials\n  on exposed Vite dev servers.\n\nWhy it matters:\n  This updates yesterday's item: the window to hunt\n  is longer, and CISA's fix deadline is 14 Dec.\n\nAction:\n  Update Vite (8.3.7 / 8.2.5 / 8.1.7 / 7.3.8 /\n  6.4.6) or vite-plus 1.5.1, never expose dev\n  servers, and rotate keys if one was exposed.\n\nSource:\n  The Hacker News, December 2026 (VulnCheck /\n  Unit 42 reporting)\n\nLink:\n  http://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html\n\n[3] Mississippi DOT investigates possible breach\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Government / extortion claim\n\nWhat happened:\n  On 13 Dec the Mississippi Department of\n  Transportation said it is investigating a cyber\n  threat and potential data breach with state IT,\n  Homeland Security and the FBI. Systems remain\n  operational. The Pear extortion group listed the\n  agency claiming 164 TB; that claim is unverified\n  and MDOT has not confirmed ransomware.\n\nWhy it matters:\n  A state transport agency is a high-value target;\n  whether personal or vendor data was taken is\n  still unknown.\n\nAction:\n  Watch: for MDOT's findings on data exposure.\n\nSource:\n  Alcorn News MS, 13 December 2026, 2:28 pm CT\n\nLink:\n  https://alcornnewsms.com/alcorn-county-news/fbi-assisting-mdot-after-cybersecurity-incident-no-transportation-shutdown-reported/\n\n[4] Monash IVF patient data published online\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Healthcare data leak\n\nWhat happened:\n  On 13 Dec Monash IVF confirmed stolen patient\n  data was published online after an extortion\n  deadline passed. Attackers had claimed records\n  linked to over 18,000 patients; that figure is\n  not confirmed. Financial details of 53 patients\n  were earlier confirmed affected. The company\n  holds a NSW Supreme Court interim injunction\n  against further sharing.\n\nWhy it matters:\n  Fertility records are among the most sensitive\n  health data; publication cannot be undone by an\n  injunction.\n\nAction:\n  Watch: do not access or share the leaked data;\n  affected patients should use Monash IVF's\n  support channels and beware scams.\n\nSource:\n  Hospital + Healthcare, 14 December 2026,\n  reporting Monash IVF's 13 December statement\n\nLink:\n  https://www.hospitalhealth.com.au/content/facility-admin/news/stolen-patient-data-published-online-monash-ivf-confirms-1776579117\n\n[5] Origin Energy's 1Bill taken offline\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Energy subsidiary breach\n\nWhat happened:\n  On 14 Dec (Australian time) Origin Energy said\n  its own security testing found unauthorised\n  access to customer systems at subsidiary 1Bill,\n  a bill-management service. Systems were taken\n  offline; scope and data affected are unknown.\n  The ACSC was notified.\n\nWhy it matters:\n  Another major Australian brand joins December's\n  breach wave, found by testing rather than by\n  its own monitoring.\n\nAction:\n  Watch: 1Bill customers should stay alert for\n  scam emails, texts and calls.\n\nSource:\n  Trust Nothing, 14 December 2026, reporting\n  Origin's ASX announcement that morning\n\nLink:\n  https://trustnothing.au/blog/origin-energy-1bill-december-2026\n\n[6] Woolworths loss estimate; Australia Post data\n    advertised for sale\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Breach fallout\n\nWhat happened:\n  Woolworths told the ASX its cyber incidents cut\n  group sales by about A$180 million to 13 Dec,\n  eCommerce remains closed with no restore date,\n  and insurers were notified. Separately, ABC\n  reported Australia Post customer data, over\n  five million records, advertised for US$15,000;\n  Australia Post is investigating the claim.\n\nWhy it matters:\n  Business interruption, not just privacy, is now\n  the measurable cost, and stolen data is being\n  monetised.\n\nAction:\n  Watch: affected customers should expect targeted\n  phishing using real names and addresses.\n\nSource:\n  Insurance Business Australia, 14 December 2026\n\nLink:\n  https://www.insurancebusinessmag.com/au/news/cyber/woolworths-cyber-loss-hits-180-million-as-insurers-notified-600916.aspx\n\n[7] Sgcarmart and MyCarForum member breach\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Consumer data breach\n\nWhat happened:\n  On 13 Dec Singapore's Sgcarmart told members\n  unauthorised access detected on 5 Dec may have\n  exposed names, emails, mobile numbers, dates of\n  birth, home addresses and vehicle registration\n  numbers. All shared Sgcarmart / MyCarForum\n  passwords were reset; no misuse found yet.\n\nWhy it matters:\n  Address plus vehicle plate plus date of birth is\n  strong material for impersonation scams.\n\nAction:\n  Watch: members must set a new password via the\n  official site and beware impersonation.\n\nSource:\n  Channel News Asia, 13 December 2026\n\nLink:\n  https://www.channelnewsasia.com/singapore/sgcarmart-mycarforum-cyber-breach-data-cybersecurity-6713281\n\n============================================================\nBOTTOM LINE\n============================================================\n- Patch-first items: F5 BIG-IP / AI Guardrails\n  and exposed Vite dev servers.\n- Extortion is escalating from theft to\n  publication, as Monash IVF shows.\n- Watch MDOT's breach findings and Australia's\n  widening December breach wave.\n\n------------------------------------------------------------"
+}

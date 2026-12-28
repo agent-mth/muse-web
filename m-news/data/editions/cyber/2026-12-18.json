@@ -1,0 +1,176 @@
+{
+  "section": "cyber",
+  "sectionLabel": "Cyber security",
+  "date": "2026-12-18",
+  "publishedLabel": "Saturday, 19 December 2026",
+  "kind": "full",
+  "tldr": [
+    "CISA added 10 exploited flaws on 18 Dec: eight in Mitel MiCollab and two in Acronis Backup.",
+    "SonicWall warned a critical SMA1000 auth bypass is being targeted; patch or lock down management.",
+    "Big data exposures: HMRC 8.5m people, Quest Diagnostics 2.45m patients, Deloitte 389,450 staff.",
+    "Poland's Tauron also hit; FreshBooks offline over 24 hours after a security threat."
+  ],
+  "contents": [
+    "CISA adds 10 exploited Mitel and Acronis flaws",
+    "SonicWall SMA1000 flaw targeted in attacks",
+    "Polish energy: Tauron also hit, data at risk",
+    "HMRC hack left 8.5 million people uninformed",
+    "Quest Diagnostics breach: 2.45 million patients",
+    "Deloitte breach: nearly 390,000 employees",
+    "FreshBooks offline after security threat",
+    "1Password leak research and breach root cause",
+    "Crypto thefts top $10bn; FBI warns of CITA Lab",
+    "Microsoft speeds post-quantum encryption move"
+  ],
+  "items": [
+    {
+      "n": 1,
+      "headline": "CISA adds 10 exploited Mitel and Acronis flaws",
+      "priority": "HIGH",
+      "topic": "Actively exploited vulnerabilities",
+      "what": "CISA added eight Mitel MiCollab flaws and two Acronis Backup flaws on 18 Dec. Issues include auth bypass, command injection and traversal.",
+      "why": "KEV listing means known exploitation. Several Mitel entries are flagged for forensic triage.",
+      "watchLabel": "Action",
+      "watch": "Patch per vendor guidance. Federal deadlines: Mitel 21 Dec 2026, Acronis 1 Jan 2027.",
+      "source": "CISA Known Exploited Vulnerabilities Catalog, added 18 December 2026",
+      "links": [
+        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      ]
+    },
+    {
+      "n": 2,
+      "headline": "SonicWall SMA1000 flaw targeted in attacks",
+      "priority": "HIGH",
+      "topic": "Remote-access gateway vulnerability",
+      "what": "CVE-2026-152654 is an auth bypass in the SMA1000 management REST API. SonicWall saw suspected exploitation; customer compromise is unconfirmed. About 400 appliances were tracked as exposed.",
+      "why": "Internet-facing gateways are high-value entry points into internal networks.",
+      "watchLabel": "Action",
+      "watch": "Upgrade to 12.4.3-04052 or higher. If delayed, restrict management, block inbound SSH, and hunt for odd API requests, root logins and new keys.",
+      "source": "BleepingComputer, 18 December 2026, 04:16",
+      "links": [
+        "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/"
+      ]
+    },
+    {
+      "n": 3,
+      "headline": "Polish energy: Tauron also hit, data at risk",
+      "priority": "HIGH",
+      "topic": "Energy sector attacks, Poland",
+      "what": "After the Orlen attack reported yesterday, electricity utility Tauron said attackers reached IT systems of its sales subsidiaries. Customer service went offline. Personal data of a significant number of customers may be taken.",
+      "why": "Two major energy firms disrupted at once. No evidence links the attacks; attribution claims about Orlen remain unverified.",
+      "watchLabel": "Watch",
+      "watch": "Tauron advised customers to lock PESEL national ID numbers and watch for phishing.",
+      "source": "BleepingComputer, 18 December 2026, 15:12",
+      "links": [
+        "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/"
+      ]
+    },
+    {
+      "n": 4,
+      "headline": "HMRC hack left 8.5 million people uninformed",
+      "priority": "HIGH",
+      "topic": "Breach disclosure failure, UK",
+      "what": "The UK Information Commission reprimanded HMRC. It had decided in March 2023 not to patch CVE-2017-10271 in Oracle WebLogic. Attackers later stole names and addresses of 8.5 million people, who still had not been notified.",
+      "why": "A known, easily exploited flaw plus silence left people exposed to phishing and data misuse.",
+      "watchLabel": "Watch",
+      "watch": "HMRC accepted the findings, said no accounts were accessed and no financial loss was found. Affected people should watch for phishing.",
+      "source": "The Record, 18 December 2026",
+      "links": [
+        "https://therecord.media/british-tax-agency-hacked-and-never-told-victims"
+      ]
+    },
+    {
+      "n": 5,
+      "headline": "Quest Diagnostics breach: 2.45 million patients",
+      "priority": "HIGH",
+      "topic": "Healthcare data breach",
+      "what": "Quest confirmed in an SEC filing that an intrusion found in October exposed data for about 2.45 million people. Data may include names, dates of birth, Social Security numbers, lab tests, results and insurance identifiers.",
+      "why": "Sensitive health data combined with identity data, at large scale.",
+      "watchLabel": "Watch",
+      "watch": "Notices were mailed with Kroll identity monitoring. Operations were not materially disrupted, the company said.",
+      "source": "BleepingComputer, 18 December 2026, 17:41",
+      "links": [
+        "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/"
+      ]
+    },
+    {
+      "n": 6,
+      "headline": "Deloitte breach: nearly 390,000 employees",
+      "priority": "MEDIUM",
+      "topic": "Payroll data breach",
+      "what": "Deloitte notified 389,450 people about a 21 September 2026 incident. Exposed US payroll data included names, Social Security numbers, dates of birth, pay, and bank or corporate card numbers without expiry or security code.",
+      "why": "Payroll and banking data creates fraud and identity-theft risk.",
+      "watchLabel": "Watch",
+      "watch": "Deloitte said no clients were affected and data had not been misused or leaked. Affected staff should monitor accounts.",
+      "source": "BleepingComputer, 18 December 2026, 17:20",
+      "links": [
+        "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/"
+      ]
+    },
+    {
+      "n": 7,
+      "headline": "FreshBooks offline after security threat",
+      "priority": "MEDIUM",
+      "topic": "Accounting platform outage",
+      "what": "FreshBooks found a security threat on 17 Dec, isolated systems, and stayed offline over 24 hours, affecting accounting, invoicing, payments, payroll and apps.",
+      "why": "A long outage hits businesses that rely on it for daily finance work.",
+      "watchLabel": "Watch",
+      "watch": "FreshBooks said it had no indication customer account information was impacted. The nature of the threat was not disclosed; do not assume a data breach.",
+      "source": "BleepingComputer, 18 December 2026, 16:11",
+      "links": [
+        "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/"
+      ]
+    },
+    {
+      "n": 8,
+      "headline": "1Password leak research and breach root cause",
+      "priority": "MEDIUM",
+      "topic": "Password manager security",
+      "what": "A researcher said the Chromium extension's autofill menu could let sites infer names, emails and card digits from an unlocked vault. 1Password fixed card digits and names; the researcher said emails could still leak, though BleepingComputer's test saw no leak. Separately, its November breach began with a fake LinkedIn job challenge, then SSH pivot and stolen GitHub and CI/CD credentials.",
+      "why": "Password-manager trust, and developer access as a supply-chain weak point.",
+      "watchLabel": "Action",
+      "watch": "Update the extension to 8.12.50.20 or later. Consider disabling email/username autofill matching.",
+      "source": "BleepingComputer, 18 December 2026",
+      "links": [
+        "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+        "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/"
+      ]
+    },
+    {
+      "n": 9,
+      "headline": "Crypto thefts top $10bn; FBI warns of CITA Lab",
+      "priority": "MEDIUM",
+      "topic": "Crypto theft, North Korea",
+      "what": "Chainalysis put 2026 crypto thefts above $10 billion, a record, with suspected North Korean hackers linked to nearly $8 billion. The FBI warned TraderTraitor used fake firm CITA Lab to lure crypto DevOps staff into fake interviews that installed malware.",
+      "why": "State-linked theft at record scale, using fake-job social engineering. AI tools may keep attack rates high, Chainalysis warned.",
+      "watchLabel": "Watch",
+      "watch": "Vet job and code-review downloads rigorously. Anyone who dealt with CITA Lab should report it to the FBI.",
+      "source": "The Record, 18 December 2026",
+      "links": [
+        "https://therecord.media/crypto-thefts-hit-record-ten-billion",
+        "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front"
+      ]
+    },
+    {
+      "n": 10,
+      "headline": "Microsoft speeds post-quantum encryption move",
+      "priority": "LOW",
+      "topic": "Post-quantum cryptography, AI risk",
+      "what": "Microsoft moved its migration of critical products to post-quantum cryptography up to end of 2027, joined the Linux Foundation alliance, and backed a joint statement with Amazon, Anthropic, Apple, Cloudflare, Google, Meta, OpenAI and Oracle.",
+      "why": "AI-accelerated threats are compressing the timeline for replacing current encryption.",
+      "watchLabel": "Watch",
+      "watch": "Inventory cryptography now and plan hybrid classical plus post-quantum migration well before end of 2027.",
+      "source": "CyberScoop, 18 December 2026",
+      "links": [
+        "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/"
+      ]
+    }
+  ],
+  "bottomLine": [
+    "============================================================",
+    "Patch first: Mitel MiCollab, Acronis Backup and SonicWall SMA1000 are the urgent items.",
+    "Breach scale was the day's theme: HMRC, Quest and Deloitte together affect over 11 million.",
+    "Fake-job lures keep working, against both 1Password staff and crypto DevOps workers."
+  ],
+  "fullText": "============================================================\n[M] NEWS UPDATE\nCyber security\n============================================================\nDhaka: Saturday, 19 December 2026, 8:00 am\nTexas: Friday, 18 December 2026, 8:00 pm\n------------------------------------------------------------\nTL;DR\n------------------------------------------------------------\n1. CISA added 10 exploited flaws on 18 Dec: eight in\n   Mitel MiCollab and two in Acronis Backup.\n2. SonicWall warned a critical SMA1000 auth bypass is\n   being targeted; patch or lock down management.\n3. Big data exposures: HMRC 8.5m people, Quest\n   Diagnostics 2.45m patients, Deloitte 389,450 staff.\n4. Poland's Tauron also hit; FreshBooks offline over\n   24 hours after a security threat.\n------------------------------------------------------------\nCONTENTS\n------------------------------------------------------------\nA. Cyber security\n   1. CISA adds 10 exploited Mitel and Acronis flaws\n   2. SonicWall SMA1000 flaw targeted in attacks\n   3. Polish energy: Tauron also hit, data at risk\n   4. HMRC hack left 8.5 million people uninformed\n   5. Quest Diagnostics breach: 2.45 million patients\n   6. Deloitte breach: nearly 390,000 employees\n   7. FreshBooks offline after security threat\n   8. 1Password leak research and breach root cause\n   9. Crypto thefts top $10bn; FBI warns of CITA Lab\n   10. Microsoft speeds post-quantum encryption move\n============================================================\nA. CYBER SECURITY\n============================================================\n[1] CISA adds 10 exploited Mitel and Acronis flaws\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Actively exploited vulnerabilities\nWhat happened:\n  CISA added eight Mitel MiCollab flaws and two\n  Acronis Backup flaws on 18 Dec. Issues include\n  auth bypass, command injection and traversal.\nWhy it matters:\n  KEV listing means known exploitation. Several\n  Mitel entries are flagged for forensic triage.\nAction:\n  Patch per vendor guidance. Federal deadlines:\n  Mitel 21 Dec 2026, Acronis 1 Jan 2027.\nSource:\n  CISA Known Exploited Vulnerabilities Catalog,\n  added 18 December 2026\nLink:\n  https://www.cisa.gov/known-exploited-vulnerabilities-catalog\n[2] SonicWall SMA1000 flaw targeted in attacks\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Remote-access gateway vulnerability\nWhat happened:\n  CVE-2026-152654 is an auth bypass in the SMA1000\n  management REST API. SonicWall saw suspected\n  exploitation; customer compromise is unconfirmed.\n  About 400 appliances were tracked as exposed.\nWhy it matters:\n  Internet-facing gateways are high-value entry\n  points into internal networks.\nAction:\n  Upgrade to 12.4.3-04052 or higher. If delayed,\n  restrict management, block inbound SSH, and hunt\n  for odd API requests, root logins and new keys.\nSource:\n  BleepingComputer, 18 December 2026, 04:16\nLink:\n  https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/\n[3] Polish energy: Tauron also hit, data at risk\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Energy sector attacks, Poland\nWhat happened:\n  After the Orlen attack reported yesterday,\n  electricity utility Tauron said attackers reached\n  IT systems of its sales subsidiaries. Customer\n  service went offline. Personal data of a\n  significant number of customers may be taken.\nWhy it matters:\n  Two major energy firms disrupted at once. No\n  evidence links the attacks; attribution claims\n  about Orlen remain unverified.\nWatch:\n  Tauron advised customers to lock PESEL national\n  ID numbers and watch for phishing.\nSource:\n  BleepingComputer, 18 December 2026, 15:12\nLink:\n  https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/\n[4] HMRC hack left 8.5 million people uninformed\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Breach disclosure failure, UK\nWhat happened:\n  The UK Information Commission reprimanded HMRC.\n  It had decided in March 2023 not to patch\n  CVE-2017-10271 in Oracle WebLogic. Attackers\n  later stole names and addresses of 8.5 million\n  people, who still had not been notified.\nWhy it matters:\n  A known, easily exploited flaw plus silence left\n  people exposed to phishing and data misuse.\nWatch:\n  HMRC accepted the findings, said no accounts\n  were accessed and no financial loss was found.\n  Affected people should watch for phishing.\nSource:\n  The Record, 18 December 2026\nLink:\n  https://therecord.media/british-tax-agency-hacked-and-never-told-victims\n[5] Quest Diagnostics breach: 2.45 million patients\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Healthcare data breach\nWhat happened:\n  Quest confirmed in an SEC filing that an\n  intrusion found in October exposed data for\n  about 2.45 million people. Data may include\n  names, dates of birth, Social Security numbers,\n  lab tests, results and insurance identifiers.\nWhy it matters:\n  Sensitive health data combined with identity\n  data, at large scale.\nWatch:\n  Notices were mailed with Kroll identity\n  monitoring. Operations were not materially\n  disrupted, the company said.\nSource:\n  BleepingComputer, 18 December 2026, 17:41\nLink:\n  https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/\n[6] Deloitte breach: nearly 390,000 employees\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Payroll data breach\nWhat happened:\n  Deloitte notified 389,450 people about a\n  21 September 2026 incident. Exposed US payroll\n  data included names, Social Security numbers,\n  dates of birth, pay, and bank or corporate card\n  numbers without expiry or security code.\nWhy it matters:\n  Payroll and banking data creates fraud and\n  identity-theft risk.\nWatch:\n  Deloitte said no clients were affected and data\n  had not been misused or leaked. Affected staff\n  should monitor accounts.\nSource:\n  BleepingComputer, 18 December 2026, 17:20\nLink:\n  https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/\n[7] FreshBooks offline after security threat\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Accounting platform outage\nWhat happened:\n  FreshBooks found a security threat on 17 Dec,\n  isolated systems, and stayed offline over\n  24 hours, affecting accounting, invoicing,\n  payments, payroll and apps.\nWhy it matters:\n  A long outage hits businesses that rely on it\n  for daily finance work.\nWatch:\n  FreshBooks said it had no indication customer\n  account information was impacted. The nature\n  of the threat was not disclosed; do not assume\n  a data breach.\nSource:\n  BleepingComputer, 18 December 2026, 16:11\nLink:\n  https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/\n[8] 1Password leak research and breach root cause\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Password manager security\nWhat happened:\n  A researcher said the Chromium extension's\n  autofill menu could let sites infer names,\n  emails and card digits from an unlocked vault.\n  1Password fixed card digits and names; the\n  researcher said emails could still leak, though\n  BleepingComputer's test saw no leak.\n  Separately, its November breach began with a\n  fake LinkedIn job challenge, then SSH pivot\n  and stolen GitHub and CI/CD credentials.\nWhy it matters:\n  Password-manager trust, and developer access\n  as a supply-chain weak point.\nAction:\n  Update the extension to 8.12.50.20 or later.\n  Consider disabling email/username autofill\n  matching.\nSource:\n  BleepingComputer, 18 December 2026\nLink:\n  https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/\nLink:\n  https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/\n[9] Crypto thefts top $10bn; FBI warns of CITA Lab\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Crypto theft, North Korea\nWhat happened:\n  Chainalysis put 2026 crypto thefts above\n  $10 billion, a record, with suspected North\n  Korean hackers linked to nearly $8 billion.\n  The FBI warned TraderTraitor used fake firm\n  CITA Lab to lure crypto DevOps staff into\n  fake interviews that installed malware.\nWhy it matters:\n  State-linked theft at record scale, using\n  fake-job social engineering. AI tools may\n  keep attack rates high, Chainalysis warned.\nWatch:\n  Vet job and code-review downloads rigorously.\n  Anyone who dealt with CITA Lab should report\n  it to the FBI.\nSource:\n  The Record, 18 December 2026\nLink:\n  https://therecord.media/crypto-thefts-hit-record-ten-billion\nLink:\n  https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front\n[10] Microsoft speeds post-quantum encryption move\n------------------------------------------------------------\nPriority:       LOW\nTopic:          Post-quantum cryptography, AI risk\nWhat happened:\n  Microsoft moved its migration of critical\n  products to post-quantum cryptography up to\n  end of 2027, joined the Linux Foundation\n  alliance, and backed a joint statement with\n  Amazon, Anthropic, Apple, Cloudflare, Google,\n  Meta, OpenAI and Oracle.\nWhy it matters:\n  AI-accelerated threats are compressing the\n  timeline for replacing current encryption.\nWatch:\n  Inventory cryptography now and plan hybrid\n  classical plus post-quantum migration well\n  before end of 2027.\nSource:\n  CyberScoop, 18 December 2026\nLink:\n  https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/\n============================================================\nBOTTOM LINE\n============================================================\n- Patch first: Mitel MiCollab, Acronis Backup and\n  SonicWall SMA1000 are the urgent items.\n- Breach scale was the day's theme: HMRC, Quest\n  and Deloitte together affect over 11 million.\n- Fake-job lures keep working, against both\n  1Password staff and crypto DevOps workers.\n------------------------------------------------------------"
+}

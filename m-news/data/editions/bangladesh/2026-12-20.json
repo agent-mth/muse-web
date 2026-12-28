@@ -1,0 +1,136 @@
+{
+  "section": "bangladesh",
+  "sectionLabel": "Bangladesh",
+  "date": "2026-12-20",
+  "publishedLabel": "Monday, 21 December 2026",
+  "kind": "full",
+  "tldr": [
+    "Awami League five-day lockdown began Sunday. Saturday clash toll is still disputed: 8, 9 or 13, depending on the source.",
+    "Padma Bank is heading for wind-down, but depositors still have no clear terms.",
+    "Defaulted loans reached 33.8% of all bank lending in September.",
+    "KNF hostages remained held on day 18.",
+    "43,607 passed the medical admission test."
+  ],
+  "contents": [
+    "Lockdown day one; clash toll disputed",
+    "Padma Bank wind-down; terms unclear",
+    "Bad loans now a third of bank credit",
+    "KNF hostages held for 18th day",
+    "Medical admission results published",
+    "Measles toll 1,474; dengue toll 561",
+    "Cold wave shrinks; fog continues"
+  ],
+  "items": [
+    {
+      "n": 1,
+      "headline": "Lockdown day one; clash toll disputed",
+      "priority": "HIGH",
+      "topic": "Politics / public safety",
+      "what": "The activity-banned Awami League began a five-day lockdown on Sunday, 20-24 December. Gopalganj shops and buses were largely shut, and Dhaka-Barishal and Dhaka-Khulna highways were blocked around Tekerhat. Home Minister Salahuddin Ahmed put Saturday's deaths at eight. Police later said nine. A local Awami League statement claimed 13. BGB deployed 132 platoons in 11 districts, with three more on standby, reports said.",
+      "why": "The toll and who fired fatal shots are not settled. Autopsies and hospital reports are still awaited, the home minister said. Southwestern buses are using longer routes.",
+      "watchLabel": "Watch",
+      "watch": "Lockdown day two, highway reopening, and a hospital-backed casualty list.",
+      "source": "The Daily Star, 20 December 2026, updated 15:28 and 15:54 Dhaka time; The Hindu, 20 December 2026.",
+      "links": [
+        "https://www.thedailystar.net/news/news/gopalganj-paralysed-amid-als-five-day-lockdown-4365291",
+        "https://www.thedailystar.net/news/news/eight-dead-gopalganj-madaripur-clashes-autopsies-determine-cause-home-minister-4365266",
+        "https://www.thehindu.com/news/international/bangladesh-clashes-sheikh-hasina-death-toll/article71838953.ece"
+      ]
+    },
+    {
+      "n": 2,
+      "headline": "Padma Bank wind-down; terms unclear",
+      "priority": "HIGH",
+      "topic": "Banking",
+      "what": "Bangladesh Bank spokesperson Arief Hossain Khan said Sunday Padma Bank will be shut down and liquidation would take at least a year. A later central bank statement said the administrators will inventory and value assets and liabilities, and that no final decision on the bank's future has yet been taken. About 89.06% of its loans were defaulted in June: Tk4,933 crore of Tk5,539 crore.",
+      "why": "Depositors still do not know what they will recover, or when.",
+      "watchLabel": "Watch",
+      "watch": "Written depositor terms from Bangladesh Bank or the administrators.",
+      "source": "The Business Standard, 20 December 2026, including 18:45 Dhaka time update.",
+      "links": [
+        "https://www.tbsnews.net/economy/banking/padma-bank-be-shut-down-liquidation-process-take-least-year-1638051",
+        "https://www.tbsnews.net/economy/banking/padma-bank-administrators-assess-assets-liabilities-under-resolution-process-1638386"
+      ]
+    },
+    {
+      "n": 3,
+      "headline": "Bad loans now a third of bank credit",
+      "priority": "HIGH",
+      "topic": "Economy / banking reform",
+      "what": "Non-performing loans reached 33.8% of all bank lending at end-September, up from about 9% in August 2024, CPD said Sunday using Bangladesh Bank data. Defaulted loans were Tk627,404 crore of Tk1,856,169 crore in total lending. The sector capital ratio was minus 3.8% in June, CPD said. The prime minister's economic adviser said the Bank Company Act will be amended to curb family and business-group dominance, and forbearance will not continue past December.",
+      "why": "This is the scale behind Padma Bank and the other weak banks, and it limits new lending for recovery.",
+      "watchLabel": "Watch",
+      "watch": "Whether December really ends concessions that concealed bad loans.",
+      "source": "bdnews24 and Dhaka Tribune, 20 December 2026.",
+      "links": [
+        "https://bdnews24.com/economy/hctj1nftww",
+        "https://www.dhakatribune.com/bangladesh/428094/titumir-govt-to-amend-bank-company-act-to-break"
+      ]
+    },
+    {
+      "n": 4,
+      "headline": "KNF hostages held for 18th day",
+      "priority": "HIGH",
+      "topic": "Security / Hill Tracts",
+      "what": "There was no visible progress Sunday on freeing the BGB member and two drivers held by the Kuki-Chin National Front since 3 December. Home Minister Salahuddin Ahmed urged patience and said discussions were under way, without giving a timeline. He also alleged Arakan Army support for the KNF. That is an allegation, not a verified finding in these reports. Tourists and outsiders remain banned from Ruma, Rowangchhari and Thanchi until further notice.",
+      "why": "Talks remain stalled while operations and the travel ban continue.",
+      "watchLabel": "Watch",
+      "watch": "Any mediator or ICRC update, and proof of the hostages' condition.",
+      "source": "Sarabangla and New Age, 20 December 2026.",
+      "links": [
+        "https://en.sarabangla.net/news/post-63639/home-minister-urges-patience-over-release-of-three-hostages/",
+        "https://www.newagebd.net/post/country/327667/outsider-entry-banned-in-three-bandarban-upazilas"
+      ]
+    },
+    {
+      "n": 5,
+      "headline": "Medical admission results published",
+      "priority": "MEDIUM",
+      "topic": "Education / health",
+      "what": "43,607 candidates passed the 2026-27 MBBS and BDS admission test, a 47.3% pass rate. Women were 61.6% of those who passed: 26,838 women and 16,769 men. Total seats are 13,196 in public and private medical and dental colleges.",
+      "why": "Passing is not admission. Most successful candidates will not get a seat.",
+      "watchLabel": "Watch",
+      "watch": "Admission and migration schedules from DGHS and DGME.",
+      "source": "Prothom Alo English, 20 December 2026, 17:05 Dhaka time; The Business Standard, 20 December 2026, 17:50.",
+      "links": [
+        "https://en.prothomalo.com/amp/story/youth/education/zwmlfti30f",
+        "https://www.tbsnews.net/bangladesh/education/473-pass-mbbs-bds-admission-test-female-students-outnumber-males-1638346"
+      ]
+    },
+    {
+      "n": 6,
+      "headline": "Measles toll 1,474; dengue toll 561",
+      "priority": "MEDIUM",
+      "topic": "Public health",
+      "what": "One more child died with measles-like symptoms in the 24 hours to 8:00am Sunday, in Mymensingh division. The combined suspected and confirmed measles toll since 15 March is 1,474: 1,367 suspected and 107 confirmed. Another 939 suspected and 27 confirmed cases were reported in the day. Dengue killed three people and hospitalised 427 in the same 24 hours, taking the 2026 dengue toll to 561.",
+      "why": "Both outbreaks are continuing into winter, with measles cases near 1,000 a day.",
+      "watchLabel": "Watch",
+      "watch": "Daily DGHS bulletins for any sustained fall in new cases.",
+      "source": "Dhaka Tribune, 20 December 2026, 18:02 Dhaka time; The Daily Star, 20 December 2026, citing DGHS.",
+      "links": [
+        "https://www.dhakatribune.com/bangladesh/health/428087/measles-outbreak-death-toll-reaches-1-474-as-one",
+        "https://www.thedailystar.net/news/healthcare/disease/news/three-die-dengue-427-hospitalised-24-hours-4365456"
+      ]
+    },
+    {
+      "n": 7,
+      "headline": "Cold wave shrinks; fog continues",
+      "priority": "LOW",
+      "topic": "Weather",
+      "what": "The mild cold wave shrank to Panchagarh, Kurigram, Moulvibazar and Jashore on Sunday and may subside, BMD said. Tetulia recorded 7.1C up to 6:00am Sunday. BMD said another cold wave before 29 December is unlikely. Dry, partly cloudy weather is expected, with moderate to dense fog late night to morning in river basins and the northwest.",
+      "why": "Travel disruption is now more likely from fog than from severe cold.",
+      "watchLabel": "Watch",
+      "watch": "Morning fog on highways, rivers and at airports.",
+      "source": "bdnews24, 20 December 2026, 13:07 Dhaka time, citing BMD.",
+      "links": [
+        "https://bdnews24.com/bangladesh/5yxfk9powz"
+      ]
+    }
+  ],
+  "bottomLine": [
+    "Politics is the immediate risk: a five-day lockdown, blocked highways, and a disputed death toll with autopsies still pending.",
+    "Banking is the structural risk: Padma Bank depositors await terms while bad loans sit at a third of all bank credit.",
+    "Watch Monday for lockdown day two, a settled casualty list, and any KNF update."
+  ],
+  "fullText": "============================================================\n[M] NEWS UPDATE\nBangladesh\n============================================================\n\nDhaka: Monday, 21 December 2026, 8:00am\nTexas: Sunday, 20 December 2026, 8:00pm\n\n------------------------------------------------------------\nTL;DR\n------------------------------------------------------------\n1. Awami League five-day lockdown began Sunday.\n   Saturday clash toll is still disputed: 8, 9\n   or 13, depending on the source.\n2. Padma Bank is heading for wind-down, but\n   depositors still have no clear terms.\n3. Defaulted loans reached 33.8% of all bank\n   lending in September.\n4. KNF hostages remained held on day 18.\n5. 43,607 passed the medical admission test.\n\n------------------------------------------------------------\nCONTENTS\n------------------------------------------------------------\nA. Bangladesh\n   1. Lockdown day one; clash toll disputed\n   2. Padma Bank wind-down; terms unclear\n   3. Bad loans now a third of bank credit\n   4. KNF hostages held for 18th day\n   5. Medical admission results published\n   6. Measles toll 1,474; dengue toll 561\n   7. Cold wave shrinks; fog continues\n\n============================================================\nA. BANGLADESH\n============================================================\n\n[1] Lockdown day one; clash toll disputed\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Politics / public safety\n\nWhat happened:\n  The activity-banned Awami League began a\n  five-day lockdown on Sunday, 20-24 December.\n  Gopalganj shops and buses were largely shut,\n  and Dhaka-Barishal and Dhaka-Khulna highways\n  were blocked around Tekerhat.\n  Home Minister Salahuddin Ahmed put Saturday's\n  deaths at eight. Police later said nine.\n  A local Awami League statement claimed 13.\n  BGB deployed 132 platoons in 11 districts,\n  with three more on standby, reports said.\n\nWhy it matters:\n  The toll and who fired fatal shots are not\n  settled. Autopsies and hospital reports are\n  still awaited, the home minister said.\n  Southwestern buses are using longer routes.\n\nWatch:\n  Lockdown day two, highway reopening, and a\n  hospital-backed casualty list.\n\nSource:\n  The Daily Star, 20 December 2026, updated\n  15:28 and 15:54 Dhaka time; The Hindu,\n  20 December 2026.\n\nLink:\n  https://www.thedailystar.net/news/news/gopalganj-paralysed-amid-als-five-day-lockdown-4365291\n  https://www.thedailystar.net/news/news/eight-dead-gopalganj-madaripur-clashes-autopsies-determine-cause-home-minister-4365266\n  https://www.thehindu.com/news/international/bangladesh-clashes-sheikh-hasina-death-toll/article71838953.ece\n\n[2] Padma Bank wind-down; terms unclear\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Banking\n\nWhat happened:\n  Bangladesh Bank spokesperson Arief Hossain\n  Khan said Sunday Padma Bank will be shut\n  down and liquidation would take at least\n  a year.\n  A later central bank statement said the\n  administrators will inventory and value\n  assets and liabilities, and that no final\n  decision on the bank's future has yet\n  been taken.\n  About 89.06% of its loans were defaulted\n  in June: Tk4,933 crore of Tk5,539 crore.\n\nWhy it matters:\n  Depositors still do not know what they\n  will recover, or when.\n\nWatch:\n  Written depositor terms from Bangladesh\n  Bank or the administrators.\n\nSource:\n  The Business Standard, 20 December 2026,\n  including 18:45 Dhaka time update.\n\nLink:\n  https://www.tbsnews.net/economy/banking/padma-bank-be-shut-down-liquidation-process-take-least-year-1638051\n  https://www.tbsnews.net/economy/banking/padma-bank-administrators-assess-assets-liabilities-under-resolution-process-1638386\n\n[3] Bad loans now a third of bank credit\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Economy / banking reform\n\nWhat happened:\n  Non-performing loans reached 33.8% of all\n  bank lending at end-September, up from\n  about 9% in August 2024, CPD said Sunday\n  using Bangladesh Bank data.\n  Defaulted loans were Tk627,404 crore of\n  Tk1,856,169 crore in total lending.\n  The sector capital ratio was minus 3.8%\n  in June, CPD said.\n  The prime minister's economic adviser said\n  the Bank Company Act will be amended to\n  curb family and business-group dominance,\n  and forbearance will not continue past\n  December.\n\nWhy it matters:\n  This is the scale behind Padma Bank and\n  the other weak banks, and it limits new\n  lending for recovery.\n\nWatch:\n  Whether December really ends concessions\n  that concealed bad loans.\n\nSource:\n  bdnews24 and Dhaka Tribune, 20 December\n  2026.\n\nLink:\n  https://bdnews24.com/economy/hctj1nftww\n  https://www.dhakatribune.com/bangladesh/428094/titumir-govt-to-amend-bank-company-act-to-break\n\n[4] KNF hostages held for 18th day\n------------------------------------------------------------\nPriority:       HIGH\nTopic:          Security / Hill Tracts\n\nWhat happened:\n  There was no visible progress Sunday on\n  freeing the BGB member and two drivers\n  held by the Kuki-Chin National Front\n  since 3 December.\n  Home Minister Salahuddin Ahmed urged\n  patience and said discussions were under\n  way, without giving a timeline.\n  He also alleged Arakan Army support for\n  the KNF. That is an allegation, not a\n  verified finding in these reports.\n  Tourists and outsiders remain banned from\n  Ruma, Rowangchhari and Thanchi until\n  further notice.\n\nWhy it matters:\n  Talks remain stalled while operations and\n  the travel ban continue.\n\nWatch:\n  Any mediator or ICRC update, and proof\n  of the hostages' condition.\n\nSource:\n  Sarabangla and New Age, 20 December 2026.\n\nLink:\n  https://en.sarabangla.net/news/post-63639/home-minister-urges-patience-over-release-of-three-hostages/\n  https://www.newagebd.net/post/country/327667/outsider-entry-banned-in-three-bandarban-upazilas\n\n[5] Medical admission results published\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Education / health\n\nWhat happened:\n  43,607 candidates passed the 2026-27 MBBS\n  and BDS admission test, a 47.3% pass rate.\n  Women were 61.6% of those who passed:\n  26,838 women and 16,769 men.\n  Total seats are 13,196 in public and\n  private medical and dental colleges.\n\nWhy it matters:\n  Passing is not admission. Most successful\n  candidates will not get a seat.\n\nWatch:\n  Admission and migration schedules from\n  DGHS and DGME.\n\nSource:\n  Prothom Alo English, 20 December 2026,\n  17:05 Dhaka time; The Business Standard,\n  20 December 2026, 17:50.\n\nLink:\n  https://en.prothomalo.com/amp/story/youth/education/zwmlfti30f\n  https://www.tbsnews.net/bangladesh/education/473-pass-mbbs-bds-admission-test-female-students-outnumber-males-1638346\n\n[6] Measles toll 1,474; dengue toll 561\n------------------------------------------------------------\nPriority:       MEDIUM\nTopic:          Public health\n\nWhat happened:\n  One more child died with measles-like\n  symptoms in the 24 hours to 8:00am Sunday,\n  in Mymensingh division.\n  The combined suspected and confirmed\n  measles toll since 15 March is 1,474:\n  1,367 suspected and 107 confirmed.\n  Another 939 suspected and 27 confirmed\n  cases were reported in the day.\n  Dengue killed three people and hospitalised\n  427 in the same 24 hours, taking the 2026\n  dengue toll to 561.\n\nWhy it matters:\n  Both outbreaks are continuing into winter,\n  with measles cases near 1,000 a day.\n\nWatch:\n  Daily DGHS bulletins for any sustained\n  fall in new cases.\n\nSource:\n  Dhaka Tribune, 20 December 2026, 18:02\n  Dhaka time; The Daily Star, 20 December\n  2026, citing DGHS.\n\nLink:\n  https://www.dhakatribune.com/bangladesh/health/428087/measles-outbreak-death-toll-reaches-1-474-as-one\n  https://www.thedailystar.net/news/healthcare/disease/news/three-die-dengue-427-hospitalised-24-hours-4365456\n\n[7] Cold wave shrinks; fog continues\n------------------------------------------------------------\nPriority:       LOW\nTopic:          Weather\n\nWhat happened:\n  The mild cold wave shrank to Panchagarh,\n  Kurigram, Moulvibazar and Jashore on\n  Sunday and may subside, BMD said.\n  Tetulia recorded 7.1C up to 6:00am Sunday.\n  BMD said another cold wave before\n  29 December is unlikely.\n  Dry, partly cloudy weather is expected,\n  with moderate to dense fog late night to\n  morning in river basins and the northwest.\n\nWhy it matters:\n  Travel disruption is now more likely from\n  fog than from severe cold.\n\nWatch:\n  Morning fog on highways, rivers and at\n  airports.\n\nSource:\n  bdnews24, 20 December 2026, 13:07 Dhaka\n  time, citing BMD.\n\nLink:\n  https://bdnews24.com/bangladesh/5yxfk9powz\n\n============================================================\nBOTTOM LINE\n------------------------------------------------------------\n- Politics is the immediate risk: a five-day\n  lockdown, blocked highways, and a disputed\n  death toll with autopsies still pending.\n- Banking is the structural risk: Padma Bank\n  depositors await terms while bad loans sit\n  at a third of all bank credit.\n- Watch Monday for lockdown day two, a\n  settled casualty list, and any KNF update.\n\n------------------------------------------------------------"
+}
